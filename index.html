@@ -7,7 +7,7 @@
   <meta name="description" content="Cosa succede a Milano nelle prossime 24 ore: concerti, cinema d'essai, teatro, talk, mostre e aperture speciali ordinati ora per ora." />
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
-  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/main.css?v=2.1.8" />
 </head>
 <body class="editorial-surface antialiased selection:bg-orange-500 selection:text-black min-h-screen">
 
@@ -150,6 +150,14 @@
             <button type="button" data-source-filter="DICE" class="source-pill shrink-0 px-2.5 py-1 rounded-md font-bold border border-[#23272f] bg-[#131519] text-zinc-300 hover:text-white transition cursor-pointer text-[11px] flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span><span>DICE</span><span id="src-count-dice" class="text-[10px] text-zinc-400 mono-num">(0)</span></button>
             <button type="button" data-source-filter="ViviMilano" class="source-pill shrink-0 px-2.5 py-1 rounded-md font-bold border border-[#23272f] bg-[#131519] text-zinc-300 hover:text-white transition cursor-pointer text-[11px] flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-red-500"></span><span>VIVIMILANO</span><span id="src-count-vivimilano" class="text-[10px] text-zinc-400 mono-num">(0)</span></button>
           </div>
+        </div>
+
+        <!-- Hourly Quick-Jump Bar -->
+        <div id="hour-jump-bar" class="flex items-center gap-1.5 pt-1.5 border-t border-[#1f232b] text-[11px]">
+          <span class="font-bold text-zinc-400 uppercase tracking-wider shrink-0 mr-0.5">🕐 Salta a:</span>
+          <button id="hour-jump-scroll-left" type="button" aria-label="Scorri fasce orarie indietro" class="hidden sm:inline-flex items-center justify-center shrink-0 w-6 h-6 rounded-md border border-[#23272f] bg-[#131519] text-zinc-400 hover:text-white hover:border-zinc-500 transition cursor-pointer">‹</button>
+          <div id="hour-jump-buttons" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 flex-1" role="navigation" aria-label="Salta a una fascia oraria successiva"></div>
+          <button id="hour-jump-scroll-right" type="button" aria-label="Scorri fasce orarie avanti" class="hidden sm:inline-flex items-center justify-center shrink-0 w-6 h-6 rounded-md border border-[#23272f] bg-[#131519] text-zinc-400 hover:text-white hover:border-zinc-500 transition cursor-pointer">›</button>
         </div>
       </div>
     </section>
@@ -387,6 +395,6 @@
   </section>
 
   <!-- Module Entrypoint -->
-  <script type="module" src="src/main.js?v=2.1.7"></script>
+  <script type="module" src="src/main.js?v=2.1.8"></script>
 </body>
 </html>

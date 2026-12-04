@@ -5,8 +5,8 @@
  */
 
 import { store } from './state/store.js';
-import { Timeline } from './components/Timeline.js';
-import { FilterBar } from './components/FilterBar.js';
+import { Timeline } from './components/Timeline.js?v=2.1.8';
+import { FilterBar } from './components/FilterBar.js?v=2.1.8';
 import { storageProvider } from './services/storageProvider.js';
 import { generateRolling24hFeed, getRomeDateParts, getNextHourStartMs } from './data/milanEventsGenerator.js';
 import { seenEventsService } from './services/seenEventsService.js';

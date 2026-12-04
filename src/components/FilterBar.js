@@ -1,17 +1,73 @@
 /**
  * FilterBar Component (`src/components/FilterBar.js`)
- * Handles price, category, source, cinema venue filters, search debounce (150ms), and UI pill synchronization.
+ * Handles price, category, source, cinema venue filters, hourly quick-jump navigation,
+ * search debounce (150ms), and UI pill synchronization.
  */
+
+const ROME_HOUR_FORMATTER = new Intl.DateTimeFormat('it-IT', {
+  timeZone: 'Europe/Rome',
+  day: '2-digit',
+  hour: '2-digit',
+  hour12: false
+});
+
+/**
+ * Builds the 24 upcoming hourly slots starting from `nextHourStartMs` in Europe/Rome.
+ * For example, if the current Rome time is 19:xx, `nextHourStartMs` corresponds to 20:00,
+ * so the returned slots begin at 20:00, 21:00, 22:00, ...
+ */
+export function buildUpcomingHourSlots(nextHourStartMs, anchorMs = nextHourStartMs - 1) {
+  const getRomeDayAndHour = (ms) => {
+    const parts = ROME_HOUR_FORMATTER.formatToParts(new Date(ms));
+    const map = {};
+    parts.forEach(p => { map[p.type] = p.value; });
+    return {
+      day: map.day,
+      hourNum: parseInt(map.hour, 10) % 24
+    };
+  };
+
+  const anchorRome = getRomeDayAndHour(anchorMs);
+  const slots = [];
+  let seenTomorrow = false;
+
+  for (let i = 0; i < 24; i++) {
+    const slotStartMs = nextHourStartMs + i * 3600000;
+    const slotRome = getRomeDayAndHour(slotStartMs);
+    const isTomorrow = slotRome.day !== anchorRome.day;
+    const isFirstTomorrow = isTomorrow && !seenTomorrow;
+    if (isTomorrow) seenTomorrow = true;
+
+    slots.push({
+      index: i,
+      hourNum: slotRome.hourNum,
+      label: `${String(slotRome.hourNum).padStart(2, '0')}:00`,
+      slotStartMs,
+      slotEndMs: slotStartMs + 3600000,
+      isTomorrow,
+      isFirstTomorrow
+    });
+  }
+
+  return slots;
+}
 
 export class FilterBar {
   constructor(store) {
     this.store = store;
     this.debounceTimer = null;
+    this.activeJumpSlotIndex = null;
+    this.isProgrammaticScroll = false;
+    this.scrollSpyTimer = null;
+    this.scrollRafId = null;
     this.init();
   }
 
   init() {
     this.bindEvents();
+    this.initStickyOffsetObserver();
+    this.initHourScrollSpy();
+    this.renderHourJumpButtons(this.store.getState());
     this.store.subscribe((state, eventKey) => {
       this.updateUI(state);
     });
@@ -107,6 +163,26 @@ export class FilterBar {
       if (searchInput) searchInput.value = '';
       clearBtn?.classList.add('hidden');
       this.store.resetAllFilters();
+    });
+
+    // 7. Hourly Quick-Jump Controls
+    const hourJumpContainer = document.getElementById('hour-jump-buttons');
+    hourJumpContainer?.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-jump-slot-index]');
+      if (!btn || btn.disabled) return;
+      const slotIndex = parseInt(btn.getAttribute('data-jump-slot-index'), 10);
+      const hourNum = parseInt(btn.getAttribute('data-jump-hour'), 10);
+      if (!Number.isNaN(slotIndex)) {
+        this.jumpToHourSlot(slotIndex, hourNum);
+      }
+    });
+
+    document.getElementById('hour-jump-scroll-left')?.addEventListener('click', () => {
+      hourJumpContainer?.scrollBy({ left: -240, behavior: 'smooth' });
+    });
+
+    document.getElementById('hour-jump-scroll-right')?.addEventListener('click', () => {
+      hourJumpContainer?.scrollBy({ left: 240, behavior: 'smooth' });
     });
   }
 
@@ -253,7 +329,10 @@ export class FilterBar {
       }
     }
 
-    // 6. Active Filter Banner
+    // 6. Hourly Quick-Jump Buttons
+    this.renderHourJumpButtons(state);
+
+    // 7. Active Filter Banner
     this.updateActiveFilterBanner(state);
   }
 
@@ -350,5 +429,177 @@ export class FilterBar {
     tagsContainer.innerHTML = tags.map(t => `
       <span class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-200 border border-zinc-700 font-medium">${t}</span>
     `).join('');
+  }
+
+  renderHourJumpButtons(state) {
+    const container = document.getElementById('hour-jump-buttons');
+    if (!container) return;
+
+    const slots = buildUpcomingHourSlots(state.nextHourStartMs, state.pageLoadAnchorMs);
+    const filteredHourlyEvents = (state.filteredEvents || []).filter(ev => !ev.isContinuous);
+
+    container.innerHTML = slots.map(slot => {
+      const section = document.querySelector(`.hourly-slot-section[data-slot-index="${slot.index}"]`);
+      let visibleCount = 0;
+      let isSectionHidden = false;
+
+      if (section) {
+        visibleCount = section.querySelectorAll('.event-card-item:not(.hidden)').length;
+        isSectionHidden = section.classList.contains('hidden');
+      } else {
+        visibleCount = filteredHourlyEvents.filter(ev => {
+          const evStartMs = ev._fixedStartMs || Date.parse(ev.startTime);
+          return evStartMs >= slot.slotStartMs && evStartMs < slot.slotEndMs;
+        }).length;
+      }
+
+      const isActive = this.activeJumpSlotIndex === slot.index && !isSectionHidden;
+      const dayBadge = slot.isFirstTomorrow
+        ? `<span class="shrink-0 px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-400 border border-amber-500/30 text-[10px] font-bold uppercase mono-num">Domani</span>`
+        : '';
+
+      let btnClass;
+      if (isActive) {
+        btnClass = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-extrabold border border-orange-500 bg-orange-500 text-black shadow-sm transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+      } else if (isSectionHidden) {
+        btnClass = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-semibold border border-[#1c2028] bg-[#0e1014] text-zinc-600 opacity-45 cursor-not-allowed text-[11px] mono-num flex items-center gap-1';
+      } else if (visibleCount > 0) {
+        btnClass = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-bold border border-[#272b36] bg-[#131519] text-zinc-200 hover:border-orange-500/60 hover:text-orange-300 transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+      } else {
+        btnClass = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-medium border border-[#1f232b] bg-[#101216] text-zinc-500 hover:text-zinc-300 hover:border-zinc-600 transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+      }
+
+      const countSpan = visibleCount > 0
+        ? `<span class="text-[10px] ${isActive ? 'text-black/75 font-bold' : 'text-orange-400'}">(${visibleCount})</span>`
+        : '';
+
+      const titleAttr = isSectionHidden
+        ? `Nessun evento alle ${slot.label} con i filtri attivi`
+        : `Salta alla fascia ${slot.label}${slot.isTomorrow ? ' (domani)' : ''}`;
+
+      return `${dayBadge}<button
+        type="button"
+        data-jump-slot-index="${slot.index}"
+        data-jump-hour="${slot.hourNum}"
+        data-visible-count="${visibleCount}"
+        ${isSectionHidden ? 'disabled' : ''}
+        title="${titleAttr}"
+        class="${btnClass}"
+      ><span>${slot.label}</span>${countSpan}</button>`;
+    }).join('');
+  }
+
+  jumpToHourSlot(slotIndex, hourNum) {
+    const section = document.querySelector(`.hourly-slot-section[data-slot-index="${slotIndex}"]`)
+      || document.getElementById(`slot-${hourNum}`);
+    if (!section || section.classList.contains('hidden')) return;
+
+    const stickyBar = document.getElementById('sticky-filter-bar');
+    const stickyHeight = stickyBar ? stickyBar.getBoundingClientRect().height : 190;
+    const targetTop = section.getBoundingClientRect().top + window.scrollY - stickyHeight - 12;
+
+    this.activeJumpSlotIndex = slotIndex;
+    this.syncActiveHourPillStyles(true);
+
+    this.isProgrammaticScroll = true;
+    clearTimeout(this.scrollSpyTimer);
+    this.scrollSpyTimer = setTimeout(() => {
+      this.isProgrammaticScroll = false;
+    }, 800);
+
+    window.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: 'smooth'
+    });
+
+    const header = section.querySelector('.hourly-slot-header');
+    if (header) {
+      header.classList.add('ring-2', 'ring-orange-500/80', 'border-orange-500/70');
+      setTimeout(() => {
+        header.classList.remove('ring-2', 'ring-orange-500/80', 'border-orange-500/70');
+      }, 1600);
+    }
+  }
+
+  syncActiveHourPillStyles(centerActive = false) {
+    const container = document.getElementById('hour-jump-buttons');
+    if (!container) return;
+
+    container.querySelectorAll('.hour-jump-pill').forEach(btn => {
+      const idx = parseInt(btn.getAttribute('data-jump-slot-index'), 10);
+      const count = parseInt(btn.getAttribute('data-visible-count') || '0', 10);
+      const isActive = idx === this.activeJumpSlotIndex && !btn.disabled;
+
+      if (btn.disabled) {
+        btn.className = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-semibold border border-[#1c2028] bg-[#0e1014] text-zinc-600 opacity-45 cursor-not-allowed text-[11px] mono-num flex items-center gap-1';
+      } else if (isActive) {
+        btn.className = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-extrabold border border-orange-500 bg-orange-500 text-black shadow-sm transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+        if (centerActive) {
+          btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
+      } else if (count > 0) {
+        btn.className = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-bold border border-[#272b36] bg-[#131519] text-zinc-200 hover:border-orange-500/60 hover:text-orange-300 transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+      } else {
+        btn.className = 'hour-jump-pill shrink-0 px-2.5 py-1 rounded-md font-medium border border-[#1f232b] bg-[#101216] text-zinc-500 hover:text-zinc-300 hover:border-zinc-600 transition cursor-pointer text-[11px] mono-num flex items-center gap-1';
+      }
+
+      const countSpan = btn.querySelectorAll('span')[1];
+      if (countSpan) {
+        countSpan.className = `text-[10px] ${isActive ? 'text-black/75 font-bold' : 'text-orange-400'}`;
+      }
+    });
+  }
+
+  initStickyOffsetObserver() {
+    const stickyBar = document.getElementById('sticky-filter-bar');
+    if (!stickyBar || typeof document === 'undefined') return;
+
+    const syncHeight = () => {
+      const h = Math.ceil(stickyBar.getBoundingClientRect().height);
+      if (h > 0) {
+        document.documentElement.style.setProperty('--sticky-bar-height', `${h}px`);
+      }
+    };
+
+    syncHeight();
+    if (typeof ResizeObserver !== 'undefined') {
+      const observer = new ResizeObserver(syncHeight);
+      observer.observe(stickyBar);
+    }
+    window.addEventListener('resize', syncHeight, { passive: true });
+  }
+
+  initHourScrollSpy() {
+    if (typeof window === 'undefined') return;
+
+    const updateActiveOnScroll = () => {
+      this.scrollRafId = null;
+      if (this.isProgrammaticScroll) return;
+
+      const stickyBar = document.getElementById('sticky-filter-bar');
+      const threshold = (stickyBar ? stickyBar.getBoundingClientRect().height : 190) + 40;
+      const visibleSections = document.querySelectorAll('.hourly-slot-section:not(.hidden)');
+
+      let currentIdx = null;
+      for (const section of visibleSections) {
+        const rect = section.getBoundingClientRect();
+        if (rect.top <= threshold) {
+          currentIdx = parseInt(section.getAttribute('data-slot-index'), 10);
+        } else {
+          break;
+        }
+      }
+
+      if (currentIdx !== this.activeJumpSlotIndex) {
+        this.activeJumpSlotIndex = currentIdx;
+        this.syncActiveHourPillStyles(false);
+      }
+    };
+
+    window.addEventListener('scroll', () => {
+      if (this.scrollRafId === null) {
+        this.scrollRafId = window.requestAnimationFrame(updateActiveOnScroll);
+      }
+    }, { passive: true });
   }
 }

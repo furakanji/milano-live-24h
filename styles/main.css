@@ -57,3 +57,12 @@ html {
   font-variant-numeric: tabular-nums;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
+
+.hourly-slot-header {
+  top: calc(var(--sticky-bar-height, 190px) + 6px);
+}
+
+.hourly-slot-section {
+  scroll-margin-top: calc(var(--sticky-bar-height, 190px) + 12px);
+}
+

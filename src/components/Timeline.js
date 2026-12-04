@@ -130,12 +130,13 @@ export class Timeline {
       hourlyHtml += `
         <section
           id="slot-${slotRome.hourNum}"
+          data-slot-index="${i}"
           data-slot-hour="${slotRome.hourNum}"
           data-total-events="${slotEvents.length}"
           class="hourly-slot-section space-y-4 pt-2 ${!hasEvents ? 'hourly-slot-empty' : ''}"
         >
           <!-- Hour Header -->
-          <div class="sticky top-[148px] z-20 flex items-center justify-between py-2 px-3.5 rounded-lg bg-[#0e1014]/90 backdrop-blur-md border border-[#23272f]">
+          <div class="hourly-slot-header sticky z-20 flex items-center justify-between py-2 px-3.5 rounded-lg bg-[#0e1014]/90 backdrop-blur-md border border-[#23272f] transition-all duration-300">
             <div class="flex items-center gap-2.5">
               <span class="w-2.5 h-2.5 rounded-full ${hasEvents ? 'bg-orange-500' : 'bg-zinc-600'}"></span>
               <h2 class="text-sm font-black text-white mono-num tracking-wide flex items-center gap-2">
@@ -333,8 +334,17 @@ export class Timeline {
           : 'Nessun evento con i filtri attivi';
       }
 
-      // If all filters are default ('all') and slot originally had 0 events, keep empty indicator
-      if (visibleInSlot === 0 && (s.activePriceFilter !== 'all' || s.activeCategoryFilter !== 'all' || s.activeSourceFilter !== 'all' || query !== '')) {
+      // If any filter is active and slot has 0 matching events, hide the empty slot section
+      const hasAnyActiveFilter = (
+        s.activePriceFilter !== 'all' ||
+        s.activeLocationFilter !== 'all' ||
+        s.activeCategoryFilter !== 'all' ||
+        s.disabledCategories.size > 0 ||
+        s.activeSourceFilter !== 'all' ||
+        s.activeCinemaVenueFilter !== 'all' ||
+        query !== ''
+      );
+      if (visibleInSlot === 0 && hasAnyActiveFilter) {
         section.classList.add('hidden');
       } else {
         section.classList.remove('hidden');
