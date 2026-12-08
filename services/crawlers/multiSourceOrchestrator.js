@@ -380,7 +380,7 @@ export async function runMultiSourceCrawlers({
   }
 
   // Deduplication 2.0 with Smart Merge
-  const deduplicated = deduplicateEventsList(allRawEvents);
+  const deduplicated = deduplicateEventsList(allRawEvents, { nowMs });
 
   // Save to localStorage if in browser
   if (typeof localStorage !== 'undefined') {

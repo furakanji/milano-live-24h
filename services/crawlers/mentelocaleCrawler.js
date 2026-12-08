@@ -10,6 +10,10 @@ import {
   cleanDescription,
   decodeHtml,
   hashString,
+  getRomeDateStrings,
+  buildRomeTimestampMs,
+  parseItalianDateRange,
+  isDateRangeActiveOnDay,
   classifyMilanCategory,
   detectFreeEntry,
   resolveVenueInstagram
@@ -21,6 +25,9 @@ export async function crawlMentelocale({ nowMs = Date.now(), fetcher = universal
     'https://www.mentelocale.it/milano/eventi/domani/'
   ];
 
+  const { today, tomorrow } = getRomeDateStrings(nowMs);
+  const nowYear = parseInt(today.slice(0, 4), 10);
+  const windowEndMs = nowMs + 24 * 3600 * 1000;
   const events = [];
   const seenIds = new Set();
 
@@ -28,6 +35,7 @@ export async function crawlMentelocale({ nowMs = Date.now(), fetcher = universal
     try {
       const html = await fetcher(url);
       const isTomorrow = url.includes('/domani/');
+      const targetDate = isTomorrow ? tomorrow : today;
 
       // Scope card extraction strictly to `.lab-sec` sections (the actual daily agenda categories: musica, teatro, mostre, cinema, etc.)
       // This strictly prevents pulling editorial news from `.redrail` / `.redstrip` (e.g. far-future 2027 stadium tour announcements).
@@ -52,20 +60,24 @@ export async function crawlMentelocale({ nowMs = Date.now(), fetcher = universal
         if (!title || title.length < 4) continue;
 
         // Temporal Guard: Exclude future years that do not match the current rolling 24h window
-        const nowYear = new Date(nowMs).getFullYear();
         const futureYearMatch = title.match(/\b(202[7-9]|20[3-9]\d)\b/);
         if (futureYearMatch && parseInt(futureYearMatch[1], 10) > nowYear) {
           continue;
         }
 
-        const id = `mentelocale-${hashString(sourceUrl + title)}`;
-        if (seenIds.has(id)) continue;
-        seenIds.add(id);
-
         // Excerpt / Description
         const descMatch = inner.match(/class="[^"]*(?:lab-lead-estratto|descrizione|excerpt|lead)[^"]*"[^>]*>([\s\S]*?)<\/[a-z]+>/i);
         const descRaw = descMatch ? descMatch[1] : '';
         const description = cleanDescription(descRaw) || `Appuntamento in programma a Milano selezionato da Mentelocale.`;
+
+        // If the excerpt explicitly specifies a date/range with a year, ensure targetDate falls inside it
+        const excerptRange = parseItalianDateRange(descRaw, { fallbackYear: nowYear, allowYearless: false });
+        if (excerptRange && !isDateRangeActiveOnDay(excerptRange, targetDate)) {
+          continue;
+        }
+
+        const id = `mentelocale-${hashString(sourceUrl + title)}`;
+        if (seenIds.has(id)) continue;
 
         // Venue
         const placeMatch = inner.match(/class="[^"]*(?:lab-lead-place|luogo|place)[^"]*"[^>]*>([\s\S]*?)<\/[a-z]+>/i);
@@ -77,14 +89,14 @@ export async function crawlMentelocale({ nowMs = Date.now(), fetcher = universal
         const startHour = hourMatch ? parseInt(hourMatch[1], 10) : (category === 'mostre' ? 10 : 20);
         const startMin = hourMatch ? parseInt(hourMatch[2], 10) : (hourMatch ? 0 : 30);
 
-        const eventDate = new Date(nowMs);
-        if (isTomorrow) {
-          eventDate.setDate(eventDate.getDate() + 1);
-        }
-        eventDate.setHours(startHour, startMin, 0, 0);
-
-        const startMs = eventDate.getTime();
+        const startMs = buildRomeTimestampMs(targetDate, startHour, startMin);
         const endMs = startMs + 2 * 3600 * 1000;
+
+        if (Number.isNaN(startMs) || endMs <= nowMs || startMs > windowEndMs) {
+          continue;
+        }
+
+        seenIds.add(id);
 
         const isFree = detectFreeEntry(`${title} ${inner}`);
 
@@ -123,3 +135,4 @@ export async function crawlMentelocale({ nowMs = Date.now(), fetcher = universal
 }
 
 export default { crawlMentelocale };
+

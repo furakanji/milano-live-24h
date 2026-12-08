@@ -8,16 +8,51 @@ import {
   cleanDescription,
   decodeHtml,
   hashString,
+  getRomeDateStrings,
+  buildRomeTimestampMs,
+  parseItalianDateRange,
+  isDateRangeActiveOnDay,
   classifyMilanCategory,
   detectFreeEntry,
   resolveCanonicalVenue
 } from './crawlerUtils.js';
+
+/**
+ * Extracts `{ startYMD, endYMD }` from YesMilano event detail HTML (`<time datetime="...">` tags
+ * or fallback Italian/numeric dates in card/detail info). Returns null if no verifiable date is found.
+ */
+export function extractYesMilanoDateRange(detailHtml = '', fallbackText = '', fallbackYear = new Date().getUTCFullYear()) {
+  const timeMatches = [...String(detailHtml).matchAll(/<time\b[^>]*datetime="([^"]+)"[^>]*>/gi)];
+  const ymds = [];
+
+  for (const tm of timeMatches) {
+    const rawDt = tm[1].trim();
+    const parsedMs = Date.parse(rawDt);
+    if (!Number.isNaN(parsedMs)) {
+      const ymd = getRomeDateStrings(parsedMs).today;
+      if (!ymds.includes(ymd)) ymds.push(ymd);
+    } else if (/^\d{4}-\d{2}-\d{2}/.test(rawDt)) {
+      const ymd = rawDt.slice(0, 10);
+      if (!ymds.includes(ymd)) ymds.push(ymd);
+    }
+  }
+
+  if (ymds.length > 0) {
+    ymds.sort();
+    return { startYMD: ymds[0], endYMD: ymds[ymds.length - 1] };
+  }
+
+  return parseItalianDateRange(fallbackText, { fallbackYear, allowYearless: false });
+}
 
 export async function crawlYesMilano({ nowMs = Date.now(), fetcher = universalFetch } = {}) {
   const targetUrl = 'https://www.yesmilano.it/eventi/tutti-gli-eventi';
   const html = await fetcher(targetUrl);
   const events = [];
   const seenIds = new Set();
+  const { today, tomorrow } = getRomeDateStrings(nowMs);
+  const fallbackYear = parseInt(today.slice(0, 4), 10);
+  const windowEndMs = nowMs + 24 * 3600 * 1000;
 
   // Match article cards in YesMilano
   const cardMatches = [...html.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/gi)];
@@ -112,6 +147,25 @@ export async function crawlYesMilano({ nowMs = Date.now(), fetcher = universalFe
       const fullText = `${title} ${description} ${otherInfoMatch ? otherInfoMatch[1] : ''}`;
       const isContinuous = category === 'mostre' || category === 'aperture';
 
+      // Extract real event date range from YesMilano <time datetime="..."> tags (or explicit text date)
+      const dateRange = extractYesMilanoDateRange(
+        detailHtml,
+        `${otherInfoMatch ? otherInfoMatch[1] : ''} ${chunk}`,
+        fallbackYear
+      );
+
+      // Never fabricate today's date when YesMilano does not provide a verifiable date
+      if (!dateRange) {
+        continue;
+      }
+
+      const activeToday = isDateRangeActiveOnDay(dateRange, today);
+      const activeTomorrow = isDateRangeActiveOnDay(dateRange, tomorrow);
+      if (!activeToday && !activeTomorrow) {
+        // Already ended (e.g. yesterday) or scheduled for future days beyond tomorrow
+        continue;
+      }
+
       // Detect explicit hour if mentioned in description (e.g. "ore 20.00" or "ore 19:30")
       const timeMatch = fullText.match(/\bore\s*([0-2]?[0-9])[:.]([0-5][0-9])\b/i);
       let eventHour = isContinuous ? 10 : 19;
@@ -121,28 +175,33 @@ export async function crawlYesMilano({ nowMs = Date.now(), fetcher = universalFe
         eventMin = parseInt(timeMatch[2], 10);
       }
 
-      // Check if event is scheduled for today/tomorrow or future
-      const dateMatch = (otherInfoMatch ? otherInfoMatch[1] : '').match(/(\d{1,2})[\/\.-](\d{1,2})[\/\.-](\d{4})/);
-      let eventStartMs;
-      if (dateMatch) {
-        const d = parseInt(dateMatch[1], 10);
-        const m = parseInt(dateMatch[2], 10) - 1;
-        const y = parseInt(dateMatch[3], 10);
-        const parsedDate = new Date(y, m, d, eventHour, eventMin, 0);
-        eventStartMs = parsedDate.getTime();
-      } else {
-        const eventDate = new Date(nowMs);
-        eventDate.setHours(eventHour, eventMin, 0, 0);
-        eventStartMs = eventDate.getTime();
+      const durationMs = isContinuous ? 9.5 * 3600 * 1000 : 2 * 3600 * 1000;
+      let eventStartMs = NaN;
+
+      if (activeToday) {
+        const todayStartMs = buildRomeTimestampMs(today, eventHour, eventMin);
+        if (isContinuous || (todayStartMs + durationMs) > nowMs) {
+          eventStartMs = todayStartMs;
+        } else if (activeTomorrow) {
+          eventStartMs = buildRomeTimestampMs(tomorrow, eventHour, eventMin);
+        } else {
+          continue;
+        }
+      } else if (activeTomorrow) {
+        eventStartMs = buildRomeTimestampMs(tomorrow, eventHour, eventMin);
       }
 
-      // Filter events outside rolling 24-hour window (+ 12h grace for daytime museum hours)
-      const maxWindowMs = nowMs + 36 * 3600 * 1000;
-      if (eventStartMs < (nowMs - 3600000) || eventStartMs > maxWindowMs) {
+      if (Number.isNaN(eventStartMs)) continue;
+
+      const endMs = eventStartMs + durationMs;
+
+      // Strict rolling 24-hour window filter (continuous exhibitions open today remain included)
+      if (!isContinuous && (endMs <= nowMs || eventStartMs > windowEndMs)) {
         continue;
       }
-
-      const endMs = eventStartMs + (isContinuous ? 9.5 * 3600 * 1000 : 2 * 3600 * 1000);
+      if (isContinuous && eventStartMs > windowEndMs) {
+        continue;
+      }
 
       events.push({
         id,
@@ -176,4 +235,5 @@ export async function crawlYesMilano({ nowMs = Date.now(), fetcher = universalFe
   return events;
 }
 
-export default { crawlYesMilano };
+export default { crawlYesMilano, extractYesMilanoDateRange };
+

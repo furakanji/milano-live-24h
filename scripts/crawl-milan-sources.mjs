@@ -38,7 +38,7 @@ async function main() {
 
   // Merge & Deduplicate all events across all sources (Zero, MilanoToday, YesMilano, Mentelocale, DICE)
   const combinedRawEvents = [...multiResult.events, ...diceEvents];
-  const allEvents = deduplicateEventsList(combinedRawEvents);
+  const allEvents = deduplicateEventsList(combinedRawEvents, { nowMs });
 
   const payload = {
     generatedAt: new Date(nowMs).toISOString(),

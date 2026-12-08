@@ -419,6 +419,205 @@ export function getRomeDateStrings(baseMs = Date.now()) {
   return { today, tomorrow };
 }
 
+const ROME_PARTS_FMT = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Europe/Rome',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+  hour: '2-digit',
+  minute: '2-digit',
+  hour12: false
+});
+
+/**
+ * Converts a YYYY-MM-DD calendar date and wall-clock hour:minute in Europe/Rome
+ * into an exact UTC timestamp (ms), properly handling CET (+01:00) and CEST (+02:00).
+ */
+export function buildRomeTimestampMs(ymd, hour = 0, minute = 0) {
+  const m = String(ymd || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return NaN;
+  const y = parseInt(m[1], 10);
+  const mo = parseInt(m[2], 10);
+  const d = parseInt(m[3], 10);
+  const guess = Date.UTC(y, mo - 1, d, hour, minute, 0, 0);
+
+  for (const offsetHours of [1, 2]) {
+    const candidate = guess - offsetHours * 3600000;
+    const parts = {};
+    ROME_PARTS_FMT.formatToParts(new Date(candidate)).forEach(p => { parts[p.type] = p.value; });
+    if (
+      parseInt(parts.year, 10) === y &&
+      parseInt(parts.month, 10) === mo &&
+      parseInt(parts.day, 10) === d &&
+      (parseInt(parts.hour, 10) % 24) === hour &&
+      parseInt(parts.minute, 10) === minute
+    ) {
+      return candidate;
+    }
+  }
+  return guess - 3600000;
+}
+
+const ITALIAN_MONTH_MAP = {
+  gennaio: 1, gen: 1,
+  febbraio: 2, feb: 2,
+  marzo: 3, mar: 3,
+  aprile: 4, apr: 4,
+  maggio: 5, mag: 5,
+  giugno: 6, giu: 6,
+  luglio: 7, lug: 7,
+  agosto: 8, ago: 8,
+  settembre: 9, set: 9,
+  ottobre: 10, ott: 10,
+  novembre: 11, nov: 11,
+  dicembre: 12, dic: 12
+};
+
+const IT_MONTH_PATTERN = 'gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|gen|feb|mar|apr|mag|giu|lug|ago|set|ott|nov|dic';
+const IT_WEEKDAY_OPT = '(?:(?:lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica)\\s+)?';
+
+function formatYMD(y, mo, d) {
+  if (!Number.isInteger(y) || !Number.isInteger(mo) || !Number.isInteger(d)) return null;
+  if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+  const check = new Date(Date.UTC(y, mo - 1, d));
+  if (check.getUTCFullYear() !== y || check.getUTCMonth() !== mo - 1 || check.getUTCDate() !== d) return null;
+  return `${String(y).padStart(4, '0')}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+}
+
+/**
+ * Parses Italian event dates and date ranges into `{ startYMD, endYMD }` (YYYY-MM-DD).
+ * Supports single dates ("12 dicembre 2026", "12/12/2026"), same-month ranges
+ * ("dal 12 al 13 dicembre 2026", "5-8 dicembre 2026"), cross-month/cross-year ranges
+ * ("dal 20 ottobre al 17 dicembre 2026", "dal 4 dicembre 2026 al 28 febbraio 2027"),
+ * and upper-bounded dates ("fino al 7 dicembre 2026").
+ */
+export function parseItalianDateRange(rawText = '', { fallbackYear = new Date().getUTCFullYear(), allowYearless = false } = {}) {
+  if (!rawText) return null;
+  const norm = decodeHtml(String(rawText))
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[°º]/g, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (!norm) return null;
+
+  // 1. Two-month range: "dal 4 dicembre 2026 al 28 febbraio 2027" / "dal 20 ottobre al 17 dicembre 2026"
+  const twoMonthRe = new RegExp(
+    `(?:dal(?:l'|\\s+)|da\\s+)?${IT_WEEKDAY_OPT}(\\d{1,2})\\s+(${IT_MONTH_PATTERN})(?:\\s+(20\\d{2}))?\\s*(?:al(?:l'|\\s+)|a\\s+|[-–—])\\s*${IT_WEEKDAY_OPT}(\\d{1,2})\\s+(${IT_MONTH_PATTERN})(?:\\s+(20\\d{2}))?\\b`,
+    'i'
+  );
+  const mTwoMonth = norm.match(twoMonthRe);
+  if (mTwoMonth) {
+    const d1 = parseInt(mTwoMonth[1], 10);
+    const mo1 = ITALIAN_MONTH_MAP[mTwoMonth[2]];
+    const y1Raw = mTwoMonth[3] ? parseInt(mTwoMonth[3], 10) : null;
+    const d2 = parseInt(mTwoMonth[4], 10);
+    const mo2 = ITALIAN_MONTH_MAP[mTwoMonth[5]];
+    const y2Raw = mTwoMonth[6] ? parseInt(mTwoMonth[6], 10) : null;
+
+    if (y1Raw || y2Raw || allowYearless) {
+      let y2 = y2Raw || y1Raw || fallbackYear;
+      let y1 = y1Raw;
+      if (!y1) {
+        y1 = mo1 > mo2 ? y2 - 1 : y2;
+      } else if (!y2Raw && mo2 < mo1) {
+        y2 = y1 + 1;
+      }
+      const startYMD = formatYMD(y1, mo1, d1);
+      const endYMD = formatYMD(y2, mo2, d2);
+      if (startYMD && endYMD) return { startYMD, endYMD };
+    }
+  }
+
+  // 2. Same-month range: "dal 12 al 13 dicembre 2026" / "da lunedi 7 a lunedi 14 dicembre 2026" / "5-8 dicembre 2026"
+  const sameMonthRe = new RegExp(
+    `(?:dal(?:l'|\\s+)|da\\s+)?${IT_WEEKDAY_OPT}(\\d{1,2})\\s*(?:al(?:l'|\\s+)|a\\s+|[-–—])\\s*${IT_WEEKDAY_OPT}(\\d{1,2})\\s+(${IT_MONTH_PATTERN})(?:\\s+(20\\d{2}))?\\b`,
+    'i'
+  );
+  const mSameMonth = norm.match(sameMonthRe);
+  if (mSameMonth) {
+    const d1 = parseInt(mSameMonth[1], 10);
+    const d2 = parseInt(mSameMonth[2], 10);
+    const mo = ITALIAN_MONTH_MAP[mSameMonth[3]];
+    const yRaw = mSameMonth[4] ? parseInt(mSameMonth[4], 10) : null;
+    if (yRaw || allowYearless) {
+      const y = yRaw || fallbackYear;
+      const startYMD = formatYMD(y, mo, d1);
+      const endYMD = formatYMD(y, mo, d2);
+      if (startYMD && endYMD) return { startYMD, endYMD };
+    }
+  }
+
+  // 3. Upper-bounded range: "fino al 7 dicembre 2026"
+  const untilRe = new RegExp(
+    `fino\\s+(?:al(?:l'|\\s+)|a\\s+)${IT_WEEKDAY_OPT}(\\d{1,2})\\s+(${IT_MONTH_PATTERN})(?:\\s+(20\\d{2}))?\\b`,
+    'i'
+  );
+  const mUntil = norm.match(untilRe);
+  if (mUntil) {
+    const d = parseInt(mUntil[1], 10);
+    const mo = ITALIAN_MONTH_MAP[mUntil[2]];
+    const yRaw = mUntil[3] ? parseInt(mUntil[3], 10) : null;
+    if (yRaw || allowYearless) {
+      const endYMD = formatYMD(yRaw || fallbackYear, mo, d);
+      if (endYMD) return { startYMD: null, endYMD };
+    }
+  }
+
+  // 4. Numeric range: "dal 03/12/2026 al 07/12/2026" or "03/12/2026 - 07/12/2026"
+  const numRangeRe = /(?:dal\s+)?(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})\s*(?:al\s+|[-–—])\s*(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})\b/;
+  const mNumRange = norm.match(numRangeRe);
+  if (mNumRange) {
+    const startYMD = formatYMD(parseInt(mNumRange[3], 10), parseInt(mNumRange[2], 10), parseInt(mNumRange[1], 10));
+    const endYMD = formatYMD(parseInt(mNumRange[6], 10), parseInt(mNumRange[5], 10), parseInt(mNumRange[4], 10));
+    if (startYMD && endYMD) return { startYMD, endYMD };
+  }
+
+  // 5. Single Italian date: "12 dicembre 2026" / "sabato 12 dicembre 2026"
+  const singleItRe = new RegExp(
+    `\\b${IT_WEEKDAY_OPT}(\\d{1,2})\\s+(${IT_MONTH_PATTERN})(?:\\s+(20\\d{2}))?\\b`,
+    'i'
+  );
+  const mSingleIt = norm.match(singleItRe);
+  if (mSingleIt) {
+    const d = parseInt(mSingleIt[1], 10);
+    const mo = ITALIAN_MONTH_MAP[mSingleIt[2]];
+    const yRaw = mSingleIt[3] ? parseInt(mSingleIt[3], 10) : null;
+    if (yRaw || allowYearless) {
+      const ymd = formatYMD(yRaw || fallbackYear, mo, d);
+      if (ymd) return { startYMD: ymd, endYMD: ymd };
+    }
+  }
+
+  // 6. Single numeric date: "12/12/2026"
+  const mSingleNum = norm.match(/\b(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d{2})\b/);
+  if (mSingleNum) {
+    const ymd = formatYMD(parseInt(mSingleNum[3], 10), parseInt(mSingleNum[2], 10), parseInt(mSingleNum[1], 10));
+    if (ymd) return { startYMD: ymd, endYMD: ymd };
+  }
+
+  // 7. Single ISO date: "2026-12-12"
+  const mIso = norm.match(/\b(20\d{2})-(\d{2})-(\d{2})\b/);
+  if (mIso) {
+    const ymd = formatYMD(parseInt(mIso[1], 10), parseInt(mIso[2], 10), parseInt(mIso[3], 10));
+    if (ymd) return { startYMD: ymd, endYMD: ymd };
+  }
+
+  return null;
+}
+
+/**
+ * Checks whether a parsed `{ startYMD, endYMD }` date range includes `targetYMD` (YYYY-MM-DD).
+ */
+export function isDateRangeActiveOnDay(range, targetYMD) {
+  if (!range || !targetYMD) return true;
+  if (range.startYMD && targetYMD < range.startYMD) return false;
+  if (range.endYMD && targetYMD > range.endYMD) return false;
+  return true;
+}
+
 /**
  * Decodes standard HTML entities
  */
@@ -776,6 +975,22 @@ export function verifyEventTemporalConsistency(event = {}, nowMs = Date.now()) {
     if (yearMentioned > scheduledYear) {
       isValidForScheduledDate = false;
       issues.push(`Anno non corrispondente: il titolo fa riferimento all'anno ${yearMentioned}, mentre l'evento è programmato per il ${scheduledYear}.`);
+    }
+  }
+
+  // 1c. Check explicit calendar date / date-range in description or title against scheduled Rome date
+  // Catches events stamped with today's date whose own text explicitly states a past or future date (e.g. "12 dicembre 2026" on Dec 8)
+  const scheduledYMD = getRomeDateStrings(startMs).today;
+  const dateSourceText = `${event.description || ''} ${event.title || ''}`;
+  const explicitRange = parseItalianDateRange(dateSourceText, { fallbackYear: scheduledYear, allowYearless: false });
+  if (explicitRange) {
+    const refYear = parseInt((explicitRange.startYMD || explicitRange.endYMD || '').slice(0, 4), 10);
+    const isNearCurrentEra = !Number.isNaN(refYear) && refYear >= scheduledYear - 1 && refYear <= scheduledYear + 2;
+    if (isNearCurrentEra && !isDateRangeActiveOnDay(explicitRange, scheduledYMD)) {
+      isValidForScheduledDate = false;
+      issues.push(
+        `Data calendario non corrispondente: il testo indica ${explicitRange.startYMD || '...'} → ${explicitRange.endYMD || '...'}, ma l'evento è schedulato per ${scheduledYMD}.`
+      );
     }
   }
 
