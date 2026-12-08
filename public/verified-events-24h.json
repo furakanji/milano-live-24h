@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:05:58.116Z",
+  "generatedAt": "2026-12-08T17:04:18.289Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-08T16:05:58.116Z",
+      "checkedAt": "2026-12-08T17:04:18.289Z",
       "status": "ok",
       "found": 8,
       "published": 8
@@ -16,7 +16,7 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-08T16:05:58.116Z",
+      "checkedAt": "2026-12-08T17:04:18.289Z",
       "status": "ok",
       "found": 33,
       "published": 6
@@ -25,7 +25,7 @@
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-08T16:05:58.116Z",
+      "checkedAt": "2026-12-08T17:04:18.289Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-08",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-08T16:05:58.116Z",
+      "checkedAt": "2026-12-08T17:04:18.289Z",
       "status": "ok",
       "found": 8,
       "published": 1
@@ -44,7 +44,7 @@
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 40,
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     }
   ],
   "stats": {
@@ -55,76 +55,6 @@
     "rejectedCount": 22
   },
   "verifiedEvents": [
-    {
-      "id": "dice-6b0ffd9207f5610001049636",
-      "title": "Fjord",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-08T16:00:00.000Z",
-      "endTime": "2026-12-08T18:15:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/2oww3o-fjord-8th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-feltrinelli-fondazione",
-      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
-      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
-      "startTime": "2026-12-08T17:30:00.000Z",
-      "endTime": "2026-12-08T19:15:00.000Z",
-      "venueName": "Fondazione Giangiacomo Feltrinelli",
-      "neighborhood": "Porta Volta",
-      "address": "Viale Pasubio 5, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Accesso libero con registrazione",
-      "category": "libri",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
-      "sourceName": "fondazionefeltrinelli.it — Partecipa",
-      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-triennale-design-talk",
-      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
-      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
-      "startTime": "2026-12-08T17:30:00.000Z",
-      "endTime": "2026-12-08T19:05:00.000Z",
-      "venueName": "Triennale Milano",
-      "neighborhood": "Parco Sempione / Cadorna",
-      "address": "Viale Emilio Alemagna 6, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
-      "category": "libri",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
-      "sourceName": "zero.eu — Triennale di Milano",
-      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
     {
       "id": "cinemino-20261208-1900-dio-ride",
       "title": "Dio Ride",
@@ -792,6 +722,32 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b0d790109762b000198b8fe",
+      "title": "Succederà questa notte",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-09T16:40:00.000Z",
+      "endTime": "2026-12-09T18:30:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/x9v86m-succeder-questa-notte-9th-dec-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
       "id": "evt-feltrinelli-fondazione",
       "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
       "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
@@ -1296,6 +1252,50 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "evt-feltrinelli-fondazione",
+      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
+      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
+      "startTime": "2026-12-10T17:30:00.000Z",
+      "endTime": "2026-12-10T19:15:00.000Z",
+      "venueName": "Fondazione Giangiacomo Feltrinelli",
+      "neighborhood": "Porta Volta",
+      "address": "Viale Pasubio 5, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Accesso libero con registrazione",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
+      "sourceName": "fondazionefeltrinelli.it — Partecipa",
+      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-triennale-design-talk",
+      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
+      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
+      "startTime": "2026-12-10T17:30:00.000Z",
+      "endTime": "2026-12-10T19:05:00.000Z",
+      "venueName": "Triennale Milano",
+      "neighborhood": "Parco Sempione / Cadorna",
+      "address": "Viale Emilio Alemagna 6, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
+      "sourceName": "zero.eu — Triennale di Milano",
+      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1354,17 +1354,6 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "venueName": "Casa delle Donne di Milano",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
-    },
-    {
       "id": "evt-elfo-puccini-contemp",
       "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
       "venueName": "Teatro Elfo Puccini",
@@ -1373,7 +1362,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1384,7 +1373,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1395,7 +1384,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1406,7 +1395,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1417,7 +1406,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1428,7 +1417,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1439,7 +1428,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1450,7 +1439,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1461,7 +1450,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1472,7 +1461,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1483,7 +1472,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1494,7 +1483,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1505,7 +1494,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1516,7 +1505,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1527,7 +1516,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1538,7 +1527,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1549,7 +1538,18 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T16:05:58.116Z"
+      "checkedAt": "2026-12-08T17:04:18.289Z"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "venueName": "Casa delle Donne di Milano",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-08T17:04:18.289Z"
     }
   ]
 }
