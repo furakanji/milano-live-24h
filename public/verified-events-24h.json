@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:56:41.477Z",
+  "generatedAt": "2026-12-09T03:57:30.631Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-08T23:56:41.477Z",
+      "checkedAt": "2026-12-09T03:57:30.631Z",
       "status": "ok",
       "found": 19,
       "published": 19
@@ -16,7 +16,7 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-08T23:56:41.477Z",
+      "checkedAt": "2026-12-09T03:57:30.631Z",
       "status": "ok",
       "found": 31,
       "published": 4
@@ -25,7 +25,7 @@
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-08T23:56:41.477Z",
+      "checkedAt": "2026-12-09T03:57:30.631Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-09",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-08T23:56:41.477Z",
+      "checkedAt": "2026-12-09T03:57:30.631Z",
       "status": "ok",
       "found": 8,
       "published": 1
@@ -44,7 +44,7 @@
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 40,
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     }
   ],
   "stats": {
@@ -786,6 +786,32 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b128f14a26ba50001af5c2c",
+      "title": "QUEER PANIC!",
+      "description": "Evento dal vivo in programma a Milano presso Ostello Bello Milano Duomo. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-09T20:00:00.000Z",
+      "endTime": "2026-12-09T22:00:00.000Z",
+      "venueName": "Ostello Bello Milano Duomo",
+      "neighborhood": "Milano",
+      "address": "Via Medici, 4, 20123 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/w8wv6n-queer-panic-9th-dec-ostello-bello-milano-duomo-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ostello%20Bello%20Milano%20Duomo%20Via%20Medici%2C%204%2C%2020123%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/explore/tags/ostellobellomilanoduomo/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
       "id": "dice-6b1041e3e2cab3000167a8fc",
       "title": "The Seekers live",
       "description": "THESE.EKERS è un progetto Rock nato a Milano nel 2024 dall’incontro spontaneo di Andrea (voce), Matteo (basso), Eugenio (batteria) e Federico (chitarra), uniti dalla passione per la musica e dalla voglia di fare Rock senza compromessi. Il nome nasce...",
@@ -862,32 +888,6 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "dice-6b128f14a26ba50001af5c2c",
-      "title": "QUEER PANIC!",
-      "description": "Evento dal vivo in programma a Milano presso Ostello Bello Milano Duomo. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-09T20:00:00.000Z",
-      "endTime": "2026-12-09T22:00:00.000Z",
-      "venueName": "Ostello Bello Milano Duomo",
-      "neighborhood": "Milano",
-      "address": "Via Medici, 4, 20123 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/w8wv6n-queer-panic-9th-dec-ostello-bello-milano-duomo-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ostello%20Bello%20Milano%20Duomo%20Via%20Medici%2C%204%2C%2020123%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/explore/tags/ostellobellomilanoduomo/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
       "id": "cinemino-20261209-2100-l-essere-amato",
@@ -1604,7 +1604,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1615,7 +1615,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1626,7 +1626,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1637,7 +1637,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1648,7 +1648,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1659,7 +1659,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1670,7 +1670,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1681,7 +1681,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1692,7 +1692,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1703,7 +1703,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1714,7 +1714,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1725,7 +1725,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1736,7 +1736,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1747,7 +1747,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1758,7 +1758,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1769,7 +1769,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1780,7 +1780,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1791,7 +1791,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-08T23:56:41.477Z"
+      "checkedAt": "2026-12-09T03:57:30.631Z"
     }
   ]
 }
