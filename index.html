@@ -34,6 +34,10 @@
           <span id="user-seen-status-dot" class="w-2 h-2 rounded-full bg-zinc-500"></span>
           <span id="user-seen-label">Sincronizza Visti</span>
         </button>
+        <a href="#admin" id="open-admin-panel-btn" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#161921] hover:bg-zinc-800 text-zinc-300 hover:text-orange-300 border border-[#272b36] hover:border-orange-500/40 font-semibold text-xs transition cursor-pointer" title="Apri sezione Admin e elenco fonti eventi">
+          <span>🛡️</span>
+          <span>Admin &amp; Fonti</span>
+        </a>
         <button id="open-submit-panel-btn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-orange-500 hover:bg-orange-400 text-black font-bold transition cursor-pointer">
           <span>➕ Segnala Evento (Link / Locandina)</span>
         </button>
@@ -250,23 +254,132 @@
   <!-- DIRECT ADMIN PAGE (Lazy Loaded & Managed by AdminStudio.js) -->
   <section id="hidden-admin-page" class="hidden min-h-[85vh] max-w-5xl mx-auto px-4 py-8">
     <div class="mb-6 flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#23272f]">
-      <div class="flex items-center gap-2.5">
-        <span class="px-2.5 py-1 rounded bg-orange-500/20 text-orange-400 border border-orange-500/40 font-extrabold text-xs uppercase mono-num">🛡️ CONSOLE ADMIN</span>
+      <div class="space-y-1">
+        <div class="flex items-center gap-2.5">
+          <span class="px-2.5 py-1 rounded bg-orange-500/20 text-orange-400 border border-orange-500/40 font-extrabold text-xs uppercase mono-num">🛡️ CONSOLE ADMIN</span>
+          <span id="admin-feed-sync-badge" class="px-2.5 py-1 rounded bg-[#161920] text-zinc-300 border border-[#262b36] text-[11px] mono-num">Feed live in caricamento...</span>
+        </div>
+        <h2 class="text-lg sm:text-xl font-black text-white tracking-tight">Fonti Eventi, Pipeline di Ricerca &amp; Controllo Qualità</h2>
       </div>
       <button id="back-to-public-view-btn" type="button" class="px-3.5 py-1.5 rounded-lg bg-zinc-100 hover:bg-white text-black font-bold text-xs cursor-pointer transition">← Torna alla Vista Pubblica</button>
     </div>
 
-    <div class="mb-6 flex items-center gap-2 border-b border-[#23272f] pb-3">
-      <button id="admin-tab-btn-overview" type="button" class="px-3.5 py-2 rounded-lg bg-orange-500 text-black font-extrabold text-xs cursor-pointer transition">📊 Cruscotto &amp; Fonti Ufficiali</button>
-      <button id="admin-tab-btn-domains" type="button" class="px-3.5 py-2 rounded-lg bg-[#161920] text-zinc-300 font-bold text-xs cursor-pointer border border-[#262b36] transition">🌐 Tutti i Domini Fonti Eventi <span id="admin-domains-total-badge" class="px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-mono">0</span></button>
+    <!-- Admin Navigation Tabs -->
+    <div class="mb-6 flex flex-wrap items-center gap-2 border-b border-[#23272f] pb-3">
+      <button id="admin-tab-btn-overview" type="button" class="px-3.5 py-2 rounded-lg bg-orange-500 text-black font-extrabold text-xs cursor-pointer transition">📡 Fonti di Ricerca Eventi</button>
+      <button id="admin-tab-btn-domains" type="button" class="px-3.5 py-2 rounded-lg bg-[#161920] text-zinc-300 font-bold text-xs cursor-pointer border border-[#262b36] transition">🌐 Domini Attivi &amp; Aggiungi Fonte <span id="admin-domains-total-badge" class="px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-mono">0</span></button>
+      <button id="admin-tab-btn-diagnostics" type="button" class="px-3.5 py-2 rounded-lg bg-[#161920] text-zinc-300 font-bold text-xs cursor-pointer border border-[#262b36] transition">🛡️ Verifica &amp; Moderazione <span id="admin-diagnostics-badge" class="px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 text-[10px] font-mono">0</span></button>
     </div>
 
-    <!-- View 2: Domains -->
+    <!-- Tab 1: Fonti di Ricerca Eventi (Default View) -->
+    <div id="admin-console-content" class="space-y-6 text-xs">
+      <!-- KPI Summary Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="p-4 rounded-xl bg-[#131519] border border-orange-500/40">
+          <div class="text-zinc-400 uppercase font-semibold text-[11px]">Crawler Live (2h)</div>
+          <div class="flex items-baseline gap-2 mt-1">
+            <span id="admin-primary-crawlers-count" class="text-2xl font-black text-orange-400 mono-num">5</span>
+            <span class="text-[11px] text-zinc-400">pipeline attive</span>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl bg-[#131519] border border-sky-500/40">
+          <div class="text-zinc-400 uppercase font-semibold text-[11px]">Adapter Diretti</div>
+          <div class="flex items-baseline gap-2 mt-1">
+            <span id="admin-adapters-count" class="text-2xl font-black text-sky-400 mono-num">4</span>
+            <span class="text-[11px] text-zinc-400">sale &amp; portali</span>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl bg-[#131519] border border-emerald-500/40">
+          <div class="text-zinc-400 uppercase font-semibold text-[11px]">Venue Censite</div>
+          <div class="flex items-baseline gap-2 mt-1">
+            <span id="sources-count-btn-label" class="text-2xl font-black text-emerald-400 mono-num">25</span>
+            <span class="text-[11px] text-zinc-400">fonti ufficiali</span>
+          </div>
+        </div>
+        <div class="p-4 rounded-xl bg-[#131519] border border-purple-500/40">
+          <div class="text-zinc-400 uppercase font-semibold text-[11px]">Eventi nel Feed 24h</div>
+          <div class="flex items-baseline gap-2 mt-1">
+            <span id="admin-live-events-total" class="text-2xl font-black text-purple-300 mono-num">0</span>
+            <span class="text-[11px] text-zinc-400">attivi ora</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. Primary Multi-Source Crawlers (Live every 2h -> Firestore) -->
+      <div class="p-5 rounded-xl bg-[#111318] border border-orange-500/35 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#23272f] pb-3">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+              <span>📡</span>
+              <span>1. Crawler Multi-Fonte Automatici (Feed Primario Live)</span>
+            </h3>
+            <p class="text-zinc-400 text-[11px] mt-0.5">
+              Queste 5 sorgenti vengono interrogate automaticamente ogni 2 ore via GitHub Actions (<code class="text-zinc-300">update-events.yml</code>), normalizzate, deduplicate e sincronizzate su Firestore.
+            </p>
+          </div>
+          <span id="telemetry-last-sync" class="px-2.5 py-1 rounded bg-[#161920] border border-[#262b36] text-zinc-300 mono-num text-[11px] shrink-0">Sync ogni 2h</span>
+        </div>
+        <div id="crawlers-telemetry-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <!-- Populated by AdminStudio -->
+        </div>
+      </div>
+
+      <!-- 2. Direct Verifier Adapters & Editorial Portals -->
+      <div class="p-5 rounded-xl bg-[#111318] border border-sky-500/35 space-y-4">
+        <div class="border-b border-[#23272f] pb-3">
+          <h3 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+            <span>🎯</span>
+            <span>2. Adapter Diretti &amp; Portali Verificati (EventVerifierAgent)</span>
+          </h3>
+          <p class="text-zinc-400 text-[11px] mt-0.5">
+            Fonti specializzate eseguite 3 volte al giorno (<code class="text-zinc-300">event-verifier-agent.yml</code>) con controlli di completezza orari e verifica link.
+          </p>
+        </div>
+        <div id="admin-verifier-adapters-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <!-- Populated by AdminStudio -->
+        </div>
+      </div>
+
+      <!-- 3. Official Milanese Institutional Venues & Custom Sources -->
+      <div class="p-5 rounded-xl bg-[#111318] border border-emerald-500/30 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#23272f] pb-3">
+          <div>
+            <h3 class="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+              <span>📚</span>
+              <span>3. Catalogo Fonti Istituzionali, Musei, Teatri &amp; Sale Censite</span>
+            </h3>
+            <p class="text-zinc-400 text-[11px] mt-0.5">
+              Elenco completo dei portali culturali milanesi censiti (inclusi eventuali domini aggiunti manualmente dall'admin).
+            </p>
+          </div>
+          <button id="admin-jump-to-add-domain-btn" type="button" class="px-3 py-1.5 rounded-lg bg-orange-500/15 hover:bg-orange-500/25 text-orange-300 border border-orange-500/40 font-bold text-xs cursor-pointer transition shrink-0">
+            ➕ Aggiungi Nuova Fonte
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <input type="text" id="admin-sources-search-input" placeholder="Filtra fonti per nome, URL o categoria..." class="flex-1 min-w-[200px] px-3 py-2 rounded-lg bg-[#0c0e12] border border-[#2a2f3a] text-zinc-100 text-xs outline-none focus:border-emerald-500/50" />
+          <div class="flex flex-wrap items-center gap-1.5" id="admin-sources-group-filters">
+            <button type="button" data-source-group="all" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-emerald-500 text-black font-bold text-xs cursor-pointer">Tutte</button>
+            <button type="button" data-source-group="mostre" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🖼️ Mostre</button>
+            <button type="button" data-source-group="cinema" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🎬 Cinema</button>
+            <button type="button" data-source-group="teatro" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🎭 Teatro</button>
+            <button type="button" data-source-group="concerti" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🎵 Concerti</button>
+            <button type="button" data-source-group="libri" class="admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">📚 Libri &amp; Sociale</button>
+          </div>
+        </div>
+
+        <div id="sources-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+    </div>
+
+    <!-- Tab 2: Domains & Add Source -->
     <div id="admin-domains-content" class="hidden space-y-6 text-xs">
       <div class="p-5 rounded-xl bg-[#111318] border border-emerald-500/30 space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#23272f] pb-3">
           <div>
             <h3 class="text-sm sm:text-base font-bold text-white">🌐 Registro Completo dei Domini di Origine degli Eventi</h3>
+            <p class="text-zinc-400 text-[11px] mt-0.5">Domini attualmente presenti nel feed live 24h e domini personalizzati aggiunti dall'admin.</p>
           </div>
           <div class="flex items-center gap-2">
             <span class="px-3 py-1.5 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 font-mono font-bold text-xs"><span id="admin-domains-stats-count" class="font-black text-sm">0</span> domini</span>
@@ -276,10 +389,10 @@
         <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
           <input type="text" id="admin-domains-search-input" placeholder="Cerca dominio..." class="flex-1 px-3.5 py-2 rounded-lg bg-[#0c0e12] border border-[#2a2f3a] text-zinc-100 text-xs" />
           <div class="flex items-center gap-2">
-            <button id="admin-domains-filter-all" type="button" class="px-2.5 py-1.5 rounded bg-emerald-500 text-black font-bold text-xs">Tutti</button>
-            <button id="admin-domains-filter-cinema" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs">🎬 Cinema</button>
-            <button id="admin-domains-filter-teatro" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs">🎭 Teatri</button>
-            <button id="admin-domains-filter-mostre" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs">🏛️ Mostre</button>
+            <button id="admin-domains-filter-all" type="button" class="px-2.5 py-1.5 rounded bg-emerald-500 text-black font-bold text-xs cursor-pointer">Tutti</button>
+            <button id="admin-domains-filter-cinema" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🎬 Cinema</button>
+            <button id="admin-domains-filter-teatro" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🎭 Teatri</button>
+            <button id="admin-domains-filter-mostre" type="button" class="px-2.5 py-1.5 rounded bg-[#161920] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer">🏛️ Mostre</button>
           </div>
         </div>
       </div>
@@ -311,13 +424,9 @@
       <div id="admin-domains-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
     </div>
 
-    <!-- View 1: Overview -->
-    <div id="admin-console-content" class="space-y-8 text-xs">
-      <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
-        <div class="p-4 rounded-xl bg-[#131519] border border-emerald-500/40">
-          <div class="text-zinc-400 uppercase font-semibold">Fonti Verificate</div>
-          <span id="sources-count-btn-label" class="text-2xl font-black text-emerald-400 mono-num">25</span>
-        </div>
+    <!-- Tab 3: Diagnostics, Verifier & Moderation -->
+    <div id="admin-diagnostics-content" class="hidden space-y-6 text-xs">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <div class="p-4 rounded-xl bg-[#131519] border border-sky-500/40">
           <div class="text-zinc-400 uppercase font-semibold">Scartati Verifier</div>
           <span id="rejected-agent-count-pill" class="text-2xl font-black text-sky-400 mono-num">4</span>
@@ -336,42 +445,22 @@
       <div class="p-5 rounded-xl bg-[#111318] border border-sky-500/40 space-y-4">
         <h3 class="text-sm font-bold text-white">🔍 Agente di Ricerca &amp; Verifica Natura Occasioni</h3>
         <div class="flex flex-wrap gap-1.5">
-          <button type="button" data-agent-preset="milanoguida" class="px-2.5 py-1 rounded bg-red-500/15 text-red-300 border border-red-500/30 text-xs">Test MilanoGuida</button>
-          <button type="button" data-agent-preset="soldout" class="px-2.5 py-1 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs">Test Sold Out</button>
-          <button type="button" data-agent-preset="valid" class="px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs">Test Valido</button>
+          <button type="button" data-agent-preset="milanoguida" class="px-2.5 py-1 rounded bg-red-500/15 text-red-300 border border-red-500/30 text-xs cursor-pointer">Test MilanoGuida</button>
+          <button type="button" data-agent-preset="soldout" class="px-2.5 py-1 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 text-xs cursor-pointer">Test Sold Out</button>
+          <button type="button" data-agent-preset="valid" class="px-2.5 py-1 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs cursor-pointer">Test Valido</button>
         </div>
         <form id="agent-verifier-test-form" class="flex gap-2">
           <input id="agent-test-input" type="text" placeholder="Incolla URL o titolo da testare..." class="flex-1 px-3 py-2 rounded-lg bg-[#131519] border border-[#2c313c] text-white text-xs" />
-          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-500 text-black font-extrabold text-xs">Testa con Verifier</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-sky-500 text-black font-extrabold text-xs cursor-pointer">Testa con Verifier</button>
         </form>
         <div id="agent-test-result-box" class="hidden p-3.5 rounded-lg border text-xs"></div>
-      </div>
-
-      <!-- Crawler Health Telemetry Status Bar -->
-      <div class="p-5 rounded-xl bg-[#111318] border border-orange-500/30 space-y-3">
-        <div class="flex items-center justify-between">
-          <div>
-            <h4 class="text-xs font-bold uppercase tracking-wider text-orange-400">📡 Telemetria &amp; Self-Healing Crawlers Live</h4>
-            <p class="text-zinc-400 text-[11px] mt-0.5">Stato di salute in tempo reale di Zero, MilanoToday, YesMilano, Mentelocale e DICE con retention automatica Stale-While-Degraded.</p>
-          </div>
-          <span id="telemetry-last-sync" class="text-zinc-500 mono-num text-[11px]">Controllo automatico</span>
-        </div>
-        <div id="crawlers-telemetry-grid" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
-          <!-- Populated by AdminStudio -->
-        </div>
-      </div>
-
-      <!-- Active Sources Grid -->
-      <div class="p-5 rounded-xl bg-[#111318] border border-emerald-500/30 space-y-4">
-        <h3 class="text-sm font-bold text-white">📚 1. Elenco delle Fonti Milanesi Ufficiali</h3>
-        <div id="sources-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
       </div>
 
       <!-- Scheduled Future Events Queue (>24h) -->
       <div class="p-5 rounded-xl bg-[#111318] border border-purple-500/40 space-y-4">
         <div class="flex items-center justify-between border-b border-[#23272f] pb-3">
           <div>
-            <h3 class="text-sm font-bold text-white flex items-center gap-2"><span>🗓️</span><span>2. Coda Eventi Futuri Programmati (&gt;24h)</span></h3>
+            <h3 class="text-sm font-bold text-white flex items-center gap-2"><span>🗓️</span><span>Coda Eventi Futuri Programmati (&gt;24h)</span></h3>
             <p class="text-zinc-400 mt-0.5 text-[11px]">Locandine e manifesti fotografati dagli utenti che pubblicizzano date future oltre le 24 ore. Vengono promossi automaticamente nel radar 24h prima dell'inizio.</p>
           </div>
           <span id="scheduled-events-count-badge" class="px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/40 font-mono text-[11px]">0 programmati</span>
@@ -381,25 +470,25 @@
 
       <!-- Quarantine list -->
       <div class="p-5 rounded-xl bg-[#111318] border border-[#282d39] space-y-4">
-        <div class="font-bold text-red-400">🛡️ 3. Coda Backend Fonti Sospette (Safeguard)</div>
+        <div class="font-bold text-red-400">🛡️ Coda Backend Fonti Sospette (Safeguard)</div>
         <div id="quarantine-list-container" class="space-y-3"></div>
       </div>
 
       <!-- Learned sources -->
       <div class="p-5 rounded-xl bg-[#111318] border border-[#282d39] space-y-4">
-        <h3 class="text-sm font-bold text-white">🧠 4. Database Fonti Apprese</h3>
+        <h3 class="text-sm font-bold text-white">🧠 Database Fonti Apprese</h3>
         <div id="learned-sources-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
       </div>
 
       <!-- JSON Preview -->
       <div class="p-5 rounded-xl bg-[#111318] border border-[#282d39] space-y-3">
-        <h4 class="text-xs font-bold uppercase text-zinc-300">5. Schema JSON Evento Normalizzato</h4>
+        <h4 class="text-xs font-bold uppercase text-zinc-300">Schema JSON Evento Normalizzato</h4>
         <pre id="live-json-preview" class="p-3.5 rounded-lg bg-[#090a0d] border border-[#23272f] text-zinc-300 overflow-x-auto mono-num text-xs"></pre>
       </div>
     </div>
   </section>
 
   <!-- Module Entrypoint -->
-  <script type="module" src="src/main.js?v=2.1.8"></script>
+  <script type="module" src="src/main.js?v=2.1.9"></script>
 </body>
 </html>

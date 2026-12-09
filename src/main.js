@@ -4,7 +4,7 @@
  * StorageProvider, and Lazy Loading of Admin Studio & Vision OCR Modal.
  */
 
-import { store } from './state/store.js';
+import { store } from './state/store.js?v=2.1.9';
 import { Timeline } from './components/Timeline.js?v=2.1.8';
 import { FilterBar } from './components/FilterBar.js?v=2.1.8';
 import { storageProvider } from './services/storageProvider.js';
@@ -38,6 +38,7 @@ async function loadLiveFeed() {
   try {
     const snapshot = await storageProvider.fetchLiveSnapshot();
     if (snapshot && Array.isArray(snapshot.events) && snapshot.events.length > 0) {
+      store.setSnapshotMeta({ source: snapshot.source, fetchedAt: snapshot.fetchedAt });
       return snapshot.events;
     }
   } catch (err) {
@@ -49,13 +50,13 @@ async function loadLiveFeed() {
 // Lazy load Admin Studio
 async function ensureAdminStudioLoaded() {
   if (!adminStudioInstance) {
-    const { mountAdminStudio } = await import(`./admin/AdminStudio.js?v=2.1.2`);
+    const { mountAdminStudio } = await import(`./admin/AdminStudio.js?v=2.1.9`);
     adminStudioInstance = mountAdminStudio(store);
   }
   return adminStudioInstance;
 }
 
-// Route handler for Admin URL (?admin=1 or #admin or #admin-domains)
+// Route handler for Admin URL (?admin=1 or #admin or #admin-domains or #admin-diagnostics)
 async function syncAdminRoute() {
   const params = new URLSearchParams(window.location.search);
   const isAdmin = window.location.hash.startsWith('#admin') || params.has('admin');

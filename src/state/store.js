@@ -19,7 +19,8 @@ class Store {
       seenEventIds: new Set(),
       pageLoadAnchorMs: Date.now(),
       nextHourStartMs: (Math.floor(Date.now() / 3600000) + 1) * 3600000,
-      crawlerStats: { zero: 0, milanotoday: 0, yesmilano: 0, mentelocale: 0, dice: 0 }
+      crawlerStats: { zero: 0, milanotoday: 0, yesmilano: 0, mentelocale: 0, dice: 0 },
+      snapshotMeta: { source: null, fetchedAt: null }
     };
     this.listeners = new Set();
   }
@@ -37,6 +38,13 @@ class Store {
     for (const listener of this.listeners) {
       listener(this.state, eventKey);
     }
+  }
+
+  setSnapshotMeta(meta = {}) {
+    this.state.snapshotMeta = {
+      source: meta.source || null,
+      fetchedAt: meta.fetchedAt || null
+    };
   }
 
   setEvents(events) {

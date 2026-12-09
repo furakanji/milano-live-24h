@@ -11,34 +11,14 @@
 import { storageProvider } from '../services/storageProvider.js';
 import { scanDomainForMilanEvents } from '../services/domainCrawlerService.js';
 import { deduplicateEventsList } from '../../services/crawlers/multiSourceOrchestrator.js';
+import {
+  PRIMARY_CRAWLER_SOURCES,
+  VERIFIER_ADAPTER_SOURCES,
+  INSTITUTIONAL_VENUE_SOURCES,
+  computeLiveSourceStats
+} from './sourcesCatalog.js';
 
-export const MILAN_SOURCES_REGISTRY = [
-  { name: 'Santeria Toscana 31 — Calendario Eventi', category: 'Concerti & Club', method: 'HTML Calendar + Liveurope', url: 'https://www.santeria.milano.it/eventi/' },
-  { name: 'Pirelli HangarBicocca — Mostra Temporanea Luciano Fabro', category: 'Mostre & Musei', method: 'Structured HTML', url: 'https://pirellihangarbicocca.org/mostra/luciano-fabro/' },
-  { name: 'Gallerie d’Italia Piazza Scala — Mostra "LIBERE! 1946-2026"', category: 'Mostre & Musei', method: 'Temporary Exhibition Feed', url: 'https://gallerieditalia.com/it/milano/mostre-e-iniziative/mostre/2026/09/24/mostra-libere-1946-2026-le-conquiste-delle-donne-milano/' },
-  { name: 'Palazzo Reale Milano — Mostra Temporanea "Dalí e la Moda"', category: 'Mostre & Musei', method: 'Civic Exhibition Portal', url: 'https://www.palazzorealemilano.it/-/dali-e-la-moda' },
-  { name: 'GAM Galleria d’Arte Moderna — Mostra Pellizza da Volpedo', category: 'Mostre & Musei', method: 'Civic Exhibition Portal', url: 'https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori' },
-  { name: 'Palazzo Reale Milano — Mostra Temporanea "I Brueghel"', category: 'Mostre & Musei', method: 'Civic Exhibition Portal', url: 'https://www.palazzorealemilano.it/-/brueghel' },
-  { name: 'Fondazione Prada — Calendario & Cinema Godard', category: 'Mostre & Cinema', method: 'Calendar Feed', url: 'https://www.fondazioneprada.org/calendario/?period=current&tmpl=1' },
-  { name: 'MUDEC — Mostre Temporanee in Corso', category: 'Mostre & Musei', method: 'WP REST + HTML', url: 'https://www.mudec.it/mostre-in-corso-2/' },
-  { name: 'Villa Necchi Campiglio — FAI Eventi Speciali', category: 'Aperture Speciali', method: 'JSON-LD Events', url: 'https://fondoambiente.it/luoghi/villa-necchi-campiglio/eventi' },
-  { name: 'Cineteca Milano Arlecchino', category: 'Cinema & Rassegne', method: 'Calendar Scraper', url: 'https://www.cinetecamilano.it/luogo/cineteca-milano-arlecchino/' },
-  { name: 'SpazioCinema Anteo Palazzo del Cinema', category: 'Cinema & Rassegne', method: 'Showtime Parser', url: 'https://www.spaziocinema.info/milano' },
-  { name: 'Cinema Beltrade — Programmazione MilanoCinema', category: 'Cinema & Rassegne', method: 'Daily Showtime API', url: 'https://milanocinema.com/it/cinema/beltrade' },
-  { name: 'Cinema Mexico — Programmazione MilanoCinema', category: 'Cinema & Rassegne', method: 'Daily Showtime API', url: 'https://milanocinema.com/cinema/mexico' },
-  { name: 'Il Cinemino — Programmazione Sala & Classics', category: 'Cinema & Rassegne', method: 'Schedule Table Parser', url: 'https://www.ilcinemino.it/programmazione/' },
-  { name: 'Piccolo Teatro Strehler', category: 'Teatro', method: 'Calendar API', url: 'https://www.piccoloteatro.org/it/theaters/piccolo-teatro-strehler' },
-  { name: 'Teatro Franco Parenti — Cartellone Spettacoli', category: 'Teatro', method: 'HTML + JSON-LD', url: 'https://teatrofrancoparenti.it/cartellone/spettacoli-teatro-milano/' },
-  { name: 'Teatro Elfo Puccini — Teatro Contemporaneo', category: 'Teatro', method: 'Season Schedule Parser', url: 'https://www.elfo.org/' },
-  { name: 'Teatro Manzoni — Programma Spettacoli', category: 'Teatro', method: 'Structured HTML', url: 'https://www.teatromanzoni.it/programma/' },
-  { name: 'Casa della Cultura Milano (Via Borgogna 3)', category: 'Politica, Attivismo & Sociale', method: 'WP REST + Calendar', url: 'https://www.casadellacultura.it/' },
-  { name: 'Camera del Lavoro / CGIL Milano — Stagione Culturale 2026', category: 'Politica, Attivismo & Sociale', method: 'WP REST + Agenda', url: 'https://www.cgil.milano.it/stagione-culturale-2026/' },
-  { name: 'Casa delle Donne di Milano — Calendario Eventi', category: 'Politica, Attivismo & Sociale', method: 'WP Calendar Parser', url: 'https://www.casadonnemilano.it/calendario-eventi-nella-casa/' },
-  { name: 'Fondazione Giangiacomo Feltrinelli — Partecipa', category: 'Libri, Talk & Conferenze', method: 'WP REST API', url: 'https://fondazionefeltrinelli.it/partecipa-home/' },
-  { name: 'Libreria Verso — Calendario Appuntamenti', category: 'Libri, Talk & Conferenze', method: 'WP Events Parser', url: 'http://www.libreriaverso.com/appuntamenti/' },
-  { name: 'Triennale Milano — Scheda & Programmazione Zero.eu', category: 'Libri, Talk & Mostre', method: 'Zero.eu Structured Feed', url: 'https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/' },
-  { name: 'ViviMilano Corriere della Sera — Agenda Eventi & Locali', category: 'Agenda Cittadina, Spettacoli & Cinema', method: 'Editorial Agenda & Daily Listing', url: 'https://vivimilano.corriere.it/' }
-];
+export const MILAN_SOURCES_REGISTRY = INSTITUTIONAL_VENUE_SOURCES;
 
 export function verifyEventCandidateWithAgent(candidate = {}) {
   const text = `${candidate.title || ''} ${candidate.description || ''} ${candidate.sourceUrl || ''} ${candidate.rawText || ''}`;
@@ -99,6 +79,8 @@ export class AdminStudio {
     this.currentTab = 'overview';
     this.domainSearchQuery = '';
     this.domainCategoryFilter = 'all';
+    this.sourceSearchQuery = '';
+    this.sourceGroupFilter = 'all';
     this.STORAGE_KEY_CUSTOM_DOMAINS = 'milano_live_custom_search_domains_v1';
     this.STORAGE_KEY_QUARANTINE = 'milano_live_quarantine_queue_v1';
     this.STORAGE_KEY_LEARNED = 'milano_live_learned_sources_v1';
@@ -114,6 +96,11 @@ export class AdminStudio {
 
   async init() {
     this.bindEvents();
+    this.store?.subscribe((_state, eventKey) => {
+      if (eventKey === 'events' || eventKey === 'init') {
+        this.render();
+      }
+    });
     await this.refreshCloudData();
     this.render();
   }
@@ -228,6 +215,35 @@ export class AdminStudio {
     document.getElementById('admin-tab-btn-domains')?.addEventListener('click', () => {
       window.location.hash = '#admin-domains';
       this.setActiveTab('domains');
+    });
+
+    document.getElementById('admin-tab-btn-diagnostics')?.addEventListener('click', () => {
+      window.location.hash = '#admin-diagnostics';
+      this.setActiveTab('diagnostics');
+    });
+
+    document.getElementById('admin-jump-to-add-domain-btn')?.addEventListener('click', () => {
+      window.location.hash = '#admin-domains';
+      this.setActiveTab('domains');
+      setTimeout(() => document.getElementById('input-new-domain-host')?.focus(), 50);
+    });
+
+    document.getElementById('admin-sources-search-input')?.addEventListener('input', (e) => {
+      this.sourceSearchQuery = e.target.value;
+      this.renderInstitutionalSources();
+    });
+
+    document.querySelectorAll('.admin-source-group-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        this.sourceGroupFilter = btn.getAttribute('data-source-group') || 'all';
+        document.querySelectorAll('.admin-source-group-btn').forEach(b => {
+          const isAct = b.getAttribute('data-source-group') === this.sourceGroupFilter;
+          b.className = isAct
+            ? 'admin-source-group-btn px-2.5 py-1.5 rounded bg-emerald-500 text-black font-bold text-xs cursor-pointer'
+            : 'admin-source-group-btn px-2.5 py-1.5 rounded bg-[#161920] hover:bg-[#202530] text-zinc-300 border border-[#2a2f3a] text-xs cursor-pointer';
+        });
+        this.renderInstitutionalSources();
+      });
     });
 
     document.getElementById('admin-domains-search-input')?.addEventListener('input', (e) => {
@@ -478,30 +494,30 @@ export class AdminStudio {
 
   setActiveTab(tabName) {
     this.currentTab = tabName;
-    const overviewBtn = document.getElementById('admin-tab-btn-overview');
-    const domainsBtn = document.getElementById('admin-tab-btn-domains');
-    const overviewContent = document.getElementById('admin-console-content');
-    const domainsContent = document.getElementById('admin-domains-content');
+    const tabs = [
+      { key: 'overview', btn: document.getElementById('admin-tab-btn-overview'), content: document.getElementById('admin-console-content') },
+      { key: 'domains', btn: document.getElementById('admin-tab-btn-domains'), content: document.getElementById('admin-domains-content') },
+      { key: 'diagnostics', btn: document.getElementById('admin-tab-btn-diagnostics'), content: document.getElementById('admin-diagnostics-content') }
+    ];
+
+    const activeCls = ['bg-orange-500', 'text-black', 'font-extrabold', 'shadow-sm'];
+    const inactiveCls = ['bg-[#161920]', 'hover:bg-[#1f242d]', 'text-zinc-300', 'font-bold', 'border', 'border-[#262b36]'];
+
+    for (const t of tabs) {
+      const isAct = t.key === tabName;
+      if (isAct) {
+        t.btn?.classList.remove(...inactiveCls);
+        t.btn?.classList.add(...activeCls);
+        t.content?.classList.remove('hidden');
+      } else {
+        t.btn?.classList.remove(...activeCls);
+        t.btn?.classList.add(...inactiveCls);
+        t.content?.classList.add('hidden');
+      }
+    }
 
     if (tabName === 'domains') {
-      overviewBtn?.classList.remove('bg-orange-500', 'text-black', 'font-extrabold', 'shadow-sm');
-      overviewBtn?.classList.add('bg-[#161920]', 'hover:bg-[#1f242d]', 'text-zinc-300', 'font-bold', 'border', 'border-[#262b36]');
-
-      domainsBtn?.classList.remove('bg-[#161920]', 'hover:bg-[#1f242d]', 'text-zinc-300', 'font-bold', 'border', 'border-[#262b36]');
-      domainsBtn?.classList.add('bg-orange-500', 'text-black', 'font-extrabold', 'shadow-sm');
-
-      overviewContent?.classList.add('hidden');
-      domainsContent?.classList.remove('hidden');
       this.renderDomainsPage();
-    } else {
-      domainsBtn?.classList.remove('bg-orange-500', 'text-black', 'font-extrabold', 'shadow-sm');
-      domainsBtn?.classList.add('bg-[#161920]', 'hover:bg-[#1f242d]', 'text-zinc-300', 'font-bold', 'border', 'border-[#262b36]');
-
-      overviewBtn?.classList.remove('bg-[#161920]', 'hover:bg-[#1f242d]', 'text-zinc-300', 'font-bold', 'border', 'border-[#262b36]');
-      overviewBtn?.classList.add('bg-orange-500', 'text-black', 'font-extrabold', 'shadow-sm');
-
-      domainsContent?.classList.add('hidden');
-      overviewContent?.classList.remove('hidden');
     }
   }
 
@@ -515,8 +531,13 @@ export class AdminStudio {
     if (isAdmin) {
       publicView?.classList.add('hidden');
       adminPage?.classList.remove('hidden');
-      const isDomains = window.location.hash === '#admin-domains' || params.get('admin') === 'domains';
-      this.setActiveTab(isDomains ? 'domains' : 'overview');
+      let initialTab = 'overview';
+      if (window.location.hash === '#admin-domains' || params.get('admin') === 'domains') {
+        initialTab = 'domains';
+      } else if (window.location.hash === '#admin-diagnostics' || params.get('admin') === 'diagnostics') {
+        initialTab = 'diagnostics';
+      }
+      this.setActiveTab(initialTab);
       await this.refreshCloudData();
       this.render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -527,58 +548,233 @@ export class AdminStudio {
   }
 
   render() {
+    this.renderHeaderStats();
+    this.renderTelemetry();
+    this.renderVerifierAdapters();
     this.renderOverview();
     this.renderDomainsPage();
-    this.renderTelemetry();
     this.renderScheduledEvents();
+  }
+
+  renderHeaderStats() {
+    const state = this.store.getState();
+    const events = state.allEvents || [];
+    const liveStats = computeLiveSourceStats(events);
+
+    const elCrawlers = document.getElementById('admin-primary-crawlers-count');
+    const elAdapters = document.getElementById('admin-adapters-count');
+    const elLiveTotal = document.getElementById('admin-live-events-total');
+    const elSyncBadge = document.getElementById('admin-feed-sync-badge');
+    const elTelemetrySync = document.getElementById('telemetry-last-sync');
+    const elDiagBadge = document.getElementById('admin-diagnostics-badge');
+
+    if (elCrawlers) elCrawlers.textContent = String(PRIMARY_CRAWLER_SOURCES.length);
+    if (elAdapters) elAdapters.textContent = String(VERIFIER_ADAPTER_SOURCES.length);
+    if (elLiveTotal) elLiveTotal.textContent = String(liveStats.total);
+    if (elDiagBadge) elDiagBadge.textContent = String(this.quarantineQueue.length + this.scheduledEvents.length);
+
+    const meta = state.snapshotMeta || {};
+    let syncText = `${liveStats.total} eventi live`;
+    if (meta.fetchedAt) {
+      const formatted = new Date(meta.fetchedAt).toLocaleString('it-IT', {
+        timeZone: 'Europe/Rome',
+        day: '2-digit',
+        month: '2-digit',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+      const sourceLabel = meta.source === 'firestore' ? 'Firestore' : (meta.source || 'Feed locale');
+      syncText = `${sourceLabel} • Aggiornato ${formatted}`;
+    }
+    if (elSyncBadge) elSyncBadge.textContent = syncText;
+    if (elTelemetrySync && meta.fetchedAt) {
+      elTelemetrySync.textContent = `Ultimo sync: ${new Date(meta.fetchedAt).toLocaleTimeString('it-IT', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit' })}`;
+    }
   }
 
   renderTelemetry() {
     const container = document.getElementById('crawlers-telemetry-grid');
     if (!container) return;
 
-    const sources = [
-      { id: 'zero', label: 'ZERO' },
-      { id: 'milanotoday', label: 'MILANOTODAY' },
-      { id: 'yesmilano', label: 'YESMILANO' },
-      { id: 'mentelocale', label: 'MENTELOCALE' },
-      { id: 'dice', label: 'DICE.FM' }
-    ];
+    const state = this.store.getState();
+    const liveStats = computeLiveSourceStats(state.allEvents || []);
 
-    container.innerHTML = sources.map(s => {
-      const info = this.crawlerTelemetry[s.id] || { status: 'HEALTHY', latencyMs: 120, eventsCount: 'Live' };
-      const status = (info.status || 'HEALTHY').toUpperCase();
+    const ACCENT_MAP = {
+      emerald: { dot: 'bg-emerald-400', bar: 'bg-emerald-400', chip: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35' },
+      sky: { dot: 'bg-sky-400', bar: 'bg-sky-400', chip: 'bg-sky-500/15 text-sky-300 border-sky-500/35' },
+      rose: { dot: 'bg-rose-400', bar: 'bg-rose-400', chip: 'bg-rose-500/15 text-rose-300 border-rose-500/35' },
+      purple: { dot: 'bg-purple-400', bar: 'bg-purple-400', chip: 'bg-purple-500/15 text-purple-300 border-purple-500/35' },
+      amber: { dot: 'bg-amber-400', bar: 'bg-amber-400', chip: 'bg-amber-500/15 text-amber-300 border-amber-500/35' }
+    };
 
-      let badgeBg = 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300';
-      let dotColor = 'bg-emerald-400';
-      let statusLabel = '🟢 HEALTHY';
+    container.innerHTML = PRIMARY_CRAWLER_SOURCES.map(src => {
+      const info = this.crawlerTelemetry[src.id] || {};
+      const liveCount = liveStats.counts[src.id] || 0;
+      const liveShare = liveStats.shares[src.id] || 0;
+      const status = (info.status || (liveCount > 0 ? 'HEALTHY' : 'IDLE')).toUpperCase();
+      const accent = ACCENT_MAP[src.accent] || ACCENT_MAP.emerald;
 
+      let statusBadgeCls = 'bg-emerald-500/15 border-emerald-500/40 text-emerald-300';
+      let statusLabel = '🟢 ATTIVO';
       if (status.includes('DEGRADED')) {
-        badgeBg = 'bg-amber-500/15 border-amber-500/40 text-amber-300';
-        dotColor = 'bg-amber-400';
-        statusLabel = '🟡 DEGRADED (CACHED)';
+        statusBadgeCls = 'bg-amber-500/15 border-amber-500/40 text-amber-300';
+        statusLabel = '🟡 DEGRADED (CACHE)';
       } else if (status === 'DOWN' || status === 'ERROR') {
-        badgeBg = 'bg-red-500/15 border-red-500/40 text-red-300';
-        dotColor = 'bg-red-400';
+        statusBadgeCls = 'bg-red-500/15 border-red-500/40 text-red-300';
         statusLabel = '🔴 DOWN';
+      } else if (status === 'IDLE') {
+        statusBadgeCls = 'bg-zinc-800 border-zinc-700 text-zinc-300';
+        statusLabel = '⚪ 0 EVENTI ORA';
       }
 
+      const endpointsHtml = src.endpoints.map(ep => `
+        <a href="${ep.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#0c0e12] hover:bg-zinc-800 border border-[#242934] text-orange-400 hover:text-orange-300 text-[10px] mono-num transition">
+          <span>🔗 ${ep.label}</span>
+          <span>↗</span>
+        </a>
+      `).join('');
+
+      const categoriesHtml = src.categories.map(c => `
+        <span class="px-1.5 py-0.5 rounded bg-[#0e1015] border border-[#222732] text-zinc-300 text-[10px]">${c}</span>
+      `).join('');
+
       return `
-        <div class="p-3 rounded-lg bg-[#161920] border border-[#252a34] flex flex-col justify-between gap-1.5">
-          <div class="flex items-center justify-between">
-            <span class="font-black text-white text-[11px]">${s.label}</span>
-            <span class="w-2 h-2 rounded-full ${dotColor}"></span>
+        <div class="p-4 rounded-xl bg-[#161920] border border-[#262c38] hover:border-orange-500/40 transition flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full ${accent.dot} shrink-0"></span>
+                  <h4 class="font-black text-white text-sm leading-tight">${src.name}</h4>
+                  <span class="px-1.5 py-0.5 rounded border text-[9px] font-extrabold uppercase mono-num ${accent.chip}">${src.badge}</span>
+                </div>
+                <div class="text-[11px] text-zinc-400 mt-1">${src.pipeline} • <code class="text-zinc-300">${src.modulePath}</code></div>
+              </div>
+              <span class="px-2 py-0.5 rounded border text-[10px] font-bold mono-num shrink-0 ${statusBadgeCls}">
+                ${statusLabel}
+              </span>
+            </div>
+
+            <p class="text-[11px] text-zinc-300 leading-relaxed">${src.notes}</p>
+            <div class="text-[11px] text-zinc-400">
+              <span class="text-zinc-500 font-semibold">Metodo:</span> ${src.method}
+            </div>
+
+            <div class="flex flex-wrap gap-1 pt-0.5">${categoriesHtml}</div>
           </div>
-          <div class="px-1.5 py-0.5 rounded border text-[9px] font-bold mono-num truncate ${badgeBg}">
-            ${statusLabel}
-          </div>
-          <div class="text-[10px] text-zinc-400 mono-num flex items-center justify-between">
-            <span>${info.eventsCount !== undefined ? `${info.eventsCount} eventi` : 'Live'}</span>
-            <span class="text-zinc-500">${info.latencyMs ? `${info.latencyMs}ms` : ''}</span>
+
+          <div class="space-y-2 pt-2.5 border-t border-[#222733]">
+            <div class="flex items-center justify-between text-[11px] mono-num">
+              <span class="text-white font-bold">${liveCount} ${liveCount === 1 ? 'evento attivo' : 'eventi attivi'} nel feed</span>
+              <span class="text-zinc-400">${liveShare}% del totale${info.latencyMs ? ` • ${info.latencyMs}ms` : ''}</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-[#0c0e12] overflow-hidden">
+              <div class="h-full rounded-full ${accent.bar}" style="width: ${Math.max(liveCount > 0 ? 4 : 0, liveShare)}%"></div>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5 pt-1">
+              ${endpointsHtml}
+            </div>
           </div>
         </div>
       `;
     }).join('');
+  }
+
+  renderVerifierAdapters() {
+    const container = document.getElementById('admin-verifier-adapters-grid');
+    if (!container) return;
+
+    const state = this.store.getState();
+    const liveStats = computeLiveSourceStats(state.allEvents || []);
+
+    container.innerHTML = VERIFIER_ADAPTER_SOURCES.map(ad => {
+      const liveCount = liveStats.counts[ad.id] || 0;
+      return `
+        <div class="p-3.5 rounded-xl bg-[#161920] border border-[#252a34] hover:border-sky-500/40 transition flex flex-col justify-between gap-2.5">
+          <div class="space-y-1.5">
+            <div class="flex items-start justify-between gap-2">
+              <span class="font-bold text-white text-xs leading-snug">${ad.name}</span>
+              <span class="px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/35 text-[9px] font-bold mono-num shrink-0">${ad.badge}</span>
+            </div>
+            <div class="text-[11px] text-zinc-400">${ad.category} • <span class="text-zinc-300">${ad.schedule}</span></div>
+            <div class="text-[11px] text-zinc-300">${ad.notes}</div>
+            <div class="text-[10px] text-zinc-500 mono-num">Adapter: <code class="text-zinc-300">${ad.modulePath}</code> • ${ad.method}</div>
+          </div>
+          <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#222731] text-[11px]">
+            <a href="${ad.url}" target="_blank" rel="noopener noreferrer" class="text-orange-400 hover:text-orange-300 mono-num truncate">
+              🔗 ${ad.url} ↗
+            </a>
+            <span class="px-1.5 py-0.5 rounded bg-[#0c0e12] border border-[#262b36] text-zinc-300 mono-num text-[10px] shrink-0">
+              ${liveCount} live
+            </span>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  renderInstitutionalSources() {
+    const sourcesGrid = document.getElementById('sources-grid');
+    const sourcesCountLabel = document.getElementById('sources-count-btn-label');
+
+    const allActiveSources = [
+      ...this.customDomains.map(cd => ({
+        name: `${cd.venueName || cd.domain} [Dominio Personalizzato]`,
+        category: cd.category || 'Eventi & Programmazione',
+        group: 'custom',
+        method: 'DOMINIO RICERCA ATTIVO (Auto-Ingestion)',
+        url: cd.url || `https://${cd.domain}`,
+        isCustom: true
+      })),
+      ...MILAN_SOURCES_REGISTRY
+    ];
+
+    if (sourcesCountLabel) {
+      sourcesCountLabel.textContent = String(allActiveSources.length);
+    }
+
+    if (!sourcesGrid) return;
+
+    const q = (this.sourceSearchQuery || '').trim().toLowerCase();
+    const group = this.sourceGroupFilter || 'all';
+
+    const filtered = allActiveSources.filter(src => {
+      if (group !== 'all' && !src.isCustom && src.group !== group) {
+        return false;
+      }
+      if (q) {
+        const hay = `${src.name} ${src.category} ${src.method} ${src.url}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (filtered.length === 0) {
+      sourcesGrid.innerHTML = `
+        <div class="col-span-full p-4 rounded-xl bg-[#161920] border border-[#252a34] text-zinc-400 text-center text-xs">
+          Nessuna fonte trovata con i filtri di ricerca inseriti.
+        </div>
+      `;
+      return;
+    }
+
+    sourcesGrid.innerHTML = filtered.map((src, idx) => `
+      <a
+        href="${src.url}"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="p-3 rounded-lg bg-[#161920] hover:bg-[#1c2029] border ${src.isCustom ? 'border-orange-500/50' : 'border-[#252a34]'} hover:border-emerald-500/40 transition flex flex-col justify-between gap-1.5"
+      >
+        <div class="flex items-start justify-between gap-2">
+          <span class="font-bold text-white text-xs leading-snug">${idx + 1}. ${src.name}</span>
+          <span class="px-1.5 py-0.5 rounded ${src.isCustom ? 'bg-orange-500/20 text-orange-300' : 'bg-emerald-500/15 text-emerald-300'} text-[10px] font-bold mono-num shrink-0">${src.isCustom ? 'PERSONALIZZATA' : 'CENSITA'}</span>
+        </div>
+        <div class="text-zinc-400 text-[11px]">${src.category} • <span class="text-zinc-300">${src.method}</span></div>
+        <div class="text-[11px] text-orange-400 mono-num truncate pt-1 border-t border-[#222731]">
+          🔗 ${src.url}
+        </div>
+      </a>
+    `).join('');
   }
 
   renderScheduledEvents() {
@@ -624,44 +820,7 @@ export class AdminStudio {
   }
 
   renderOverview() {
-    const sourcesGrid = document.getElementById('sources-grid');
-    const sourcesCountLabel = document.getElementById('sources-count-btn-label');
-
-    // Combine verified registry and custom domains
-    const allActiveSources = [
-      ...this.customDomains.map(cd => ({
-        name: `${cd.venueName || cd.domain} [Dominio Ricerca Attivo]`,
-        category: cd.category || 'Eventi & Programmazione',
-        method: 'DOMINIO RICERCA ATTIVO (Auto-Ingestion)',
-        url: cd.url || `https://${cd.domain}`,
-        isCustom: true
-      })),
-      ...MILAN_SOURCES_REGISTRY
-    ];
-
-    if (sourcesCountLabel) {
-      sourcesCountLabel.textContent = String(allActiveSources.length);
-    }
-
-    if (sourcesGrid) {
-      sourcesGrid.innerHTML = allActiveSources.map((src, idx) => `
-        <a
-          href="${src.url}"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="p-3 rounded-lg bg-[#161920] hover:bg-[#1c2029] border ${src.isCustom ? 'border-orange-500/50' : 'border-[#252a34]'} hover:border-emerald-500/40 transition flex flex-col justify-between gap-1.5"
-        >
-          <div class="flex items-start justify-between gap-2">
-            <span class="font-bold text-white text-xs leading-snug">${idx + 1}. ${src.name}</span>
-            <span class="px-1.5 py-0.5 rounded ${src.isCustom ? 'bg-orange-500/20 text-orange-300' : 'bg-emerald-500/15 text-emerald-300'} text-[10px] font-bold mono-num shrink-0">${src.isCustom ? 'PERSONALIZZATA' : 'ATTIVA'}</span>
-          </div>
-          <div class="text-zinc-400 text-[11px]">${src.category} • <span class="text-zinc-300">${src.method}</span></div>
-          <div class="text-[11px] text-orange-400 mono-num truncate pt-1 border-t border-[#222731]">
-            🔗 ${src.url}
-          </div>
-        </a>
-      `).join('');
-    }
+    this.renderInstitutionalSources();
 
     const qContainer = document.getElementById('quarantine-list-container');
     const qCountPill = document.getElementById('quarantine-count-pill');
