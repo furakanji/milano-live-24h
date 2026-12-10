@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:57:58.611Z",
+  "generatedAt": "2026-12-10T07:58:33.748Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-10T03:57:58.611Z",
+      "checkedAt": "2026-12-10T07:58:33.748Z",
       "status": "ok",
       "found": 15,
       "published": 15
@@ -16,16 +16,16 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-10T03:57:58.611Z",
+      "checkedAt": "2026-12-10T07:58:33.748Z",
       "status": "ok",
       "found": 27,
-      "published": 3
+      "published": 5
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-10T03:57:58.611Z",
+      "checkedAt": "2026-12-10T07:58:33.748Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-10",
       "published": 0
@@ -34,25 +34,25 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-10T03:57:58.611Z",
+      "checkedAt": "2026-12-10T07:58:33.748Z",
       "status": "ok",
       "found": 7,
-      "published": 1
+      "published": 2
     },
     {
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 40,
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "published": 41,
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     }
   ],
   "stats": {
-    "approvedCount": 59,
-    "adapterEvents": 4,
-    "curatedEvents": 40,
+    "approvedCount": 63,
+    "adapterEvents": 7,
+    "curatedEvents": 41,
     "soldOutWithBadgeCount": 1,
-    "rejectedCount": 22
+    "rejectedCount": 21
   },
   "verifiedEvents": [
     {
@@ -338,6 +338,28 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "description": "Rassegna di presentazioni editoriali, concerti, mostre e tavole rotonde promossa dalla Camera del Lavoro Metropolitana di Milano in Corso di Porta Vittoria.",
+      "startTime": "2026-12-10T16:30:00.000Z",
+      "endTime": "2026-12-10T18:00:00.000Z",
+      "venueName": "Camera del Lavoro di Milano",
+      "neighborhood": "Porta Vittoria / Cinque Giornate",
+      "address": "Corso di Porta Vittoria 43, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "politica",
+      "eventType": "PUBLIC_TALK",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Camera%20del%20Lavoro%20di%20Milano%20Corso%20di%20Porta%20Vittoria%2043+Milano",
+      "sourceName": "cgil.milano.it — Stagione Culturale 2026",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
     },
     {
       "id": "dice-6b0d70b5b2c0370001f5be32",
@@ -908,28 +930,6 @@
       "origin": "curated"
     },
     {
-      "id": "evt-biko-live-showcase",
-      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
-      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
-      "startTime": "2026-12-10T21:00:00.000Z",
-      "endTime": "2026-12-11T00:00:00.000Z",
-      "venueName": "Biko Milano",
-      "neighborhood": "Naviglio Pavese / Barona",
-      "address": "Via Ettore Ponti 40, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
-      "sourceName": "zero.eu — ARCI Biko Milano",
-      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "evt-tempio-futuro-perduto",
       "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
       "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
@@ -1106,6 +1106,28 @@
       "origin": "curated"
     },
     {
+      "id": "cinemino-20261211-1700-dio-ride",
+      "title": "Dio Ride",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA.",
+      "startTime": "2026-12-11T16:00:00.000Z",
+      "endTime": "2026-12-11T17:40:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-palazzo-reale-brueghel",
       "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
       "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
@@ -1125,6 +1147,28 @@
       "facebookUrl": null,
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "description": "Rassegna di presentazioni editoriali, concerti, mostre e tavole rotonde promossa dalla Camera del Lavoro Metropolitana di Milano in Corso di Porta Vittoria.",
+      "startTime": "2026-12-11T16:30:00.000Z",
+      "endTime": "2026-12-11T18:00:00.000Z",
+      "venueName": "Camera del Lavoro di Milano",
+      "neighborhood": "Porta Vittoria / Cinque Giornate",
+      "address": "Corso di Porta Vittoria 43, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "politica",
+      "eventType": "PUBLIC_TALK",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Camera%20del%20Lavoro%20di%20Milano%20Corso%20di%20Porta%20Vittoria%2043+Milano",
+      "sourceName": "cgil.milano.it — Stagione Culturale 2026",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
       "origin": "curated"
     },
     {
@@ -1172,6 +1216,28 @@
       "origin": "curated"
     },
     {
+      "id": "verso-1797012000000-supernova-book-club-il-tempo-e",
+      "title": "SUPERNOVA BOOK CLUB Il tempo e l'acqua - Andri Snær Magnason con Gaia Tarini e Ferdinando Cotugno",
+      "description": "Nuovo appuntamento con il bookclub di Supernova&#8230;",
+      "startTime": "2026-12-11T18:00:00.000Z",
+      "endTime": "2026-12-11T19:30:00.000Z",
+      "venueName": "Libreria Verso",
+      "neighborhood": "Porta Ticinese / Colonne",
+      "address": "Corso di Porta Ticinese 40, Milano",
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "libri",
+      "eventType": "PUBLIC_TALK",
+      "sourceName": "libreriaverso.com",
+      "sourceUrl": "http://www.libreriaverso.com/appuntamenti/il-tempo-e-lacqua-andri-snaer-magnason/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Libreria%20Verso%20Corso%20di%20Porta%20Ticinese%2040%2C%20Milano+Milano",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-base-vernissage",
       "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
       "description": "Programmazione serale negli spazi dell’ex Ansaldo in Via Bergognone: mostre temporanee, talk indipendenti e live set nel cortile e nella ground hall.",
@@ -1192,6 +1258,28 @@
       "isSoldOut": false,
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
       "origin": "curated"
+    },
+    {
+      "id": "cinemino-20261211-1930-lei-che-brilla-nella-battaglia",
+      "title": "Lei che Brilla nella Battaglia",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
+      "startTime": "2026-12-11T18:30:00.000Z",
+      "endTime": "2026-12-11T20:10:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
     },
     {
       "id": "evt-piccolo-strehler",
@@ -1478,7 +1566,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1489,7 +1577,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1500,18 +1588,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1522,7 +1599,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1533,7 +1610,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1544,7 +1621,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1555,7 +1632,18 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
+    },
+    {
+      "id": "evt-biko-live-showcase",
+      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
+      "venueName": "Biko Milano",
+      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1566,7 +1654,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1577,7 +1665,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1588,7 +1676,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1599,18 +1687,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1621,7 +1698,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1632,7 +1709,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1643,7 +1720,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1654,7 +1731,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1665,7 +1742,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-10T03:57:58.611Z"
+      "checkedAt": "2026-12-10T07:58:33.748Z"
     }
   ]
 }
