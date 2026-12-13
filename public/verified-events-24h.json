@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:06:16.771Z",
+  "generatedAt": "2026-12-13T07:47:25.594Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-13T05:06:16.771Z",
+      "checkedAt": "2026-12-13T07:47:25.594Z",
       "status": "ok",
       "found": 23,
       "published": 23
@@ -16,16 +16,16 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-13T05:06:16.771Z",
+      "checkedAt": "2026-12-13T07:47:25.594Z",
       "status": "ok",
       "found": 17,
-      "published": 7
+      "published": 8
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-13T05:06:16.771Z",
+      "checkedAt": "2026-12-13T07:47:25.594Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-13",
       "published": 0
@@ -34,22 +34,22 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-13T05:06:16.771Z",
+      "checkedAt": "2026-12-13T07:47:25.594Z",
       "status": "ok",
       "found": 4,
-      "published": 0
+      "published": 1
     },
     {
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 34,
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     }
   ],
   "stats": {
-    "approvedCount": 64,
-    "adapterEvents": 7,
+    "approvedCount": 66,
+    "adapterEvents": 9,
     "curatedEvents": 34,
     "soldOutWithBadgeCount": 3,
     "rejectedCount": 22
@@ -444,32 +444,6 @@
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
-      "id": "dice-6b082db83dc5720001345220",
-      "title": "HEAT MOTEL | ETERNAL LOVE",
-      "description": "HEAT MOTEL RELEASE PARTY This Sunday, Eternal Love takes over DURO to celebrate the release of Heat Motel. An afternoon dedicated to record culture, music discovery and the pleasure of sharing the dancefloor, with Budino, Eternal Love and Bulma Brief...",
-      "startTime": "2026-12-13T15:00:00.000Z",
-      "endTime": "2026-12-13T22:00:00.000Z",
-      "venueName": "Duro",
-      "neighborhood": "Milano",
-      "address": "Via Perin del Vaga 8, 20156 Milano città metropolitana di Milano, Italia",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/lqa7gb-heat-motel-eternal-love-13th-dec-duro-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Duro%20Via%20Perin%20del%20Vaga%208%2C%2020156%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
-      "instagramUrl": "https://www.instagram.com/explore/tags/duro/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
       "id": "dice-6b12f29882f23b0001d27d5a",
       "title": "Ultima Festa — Italian Pop Party Xmas Edition",
       "description": "Torna Ultima Festa! Una domenica dal pomeriggio alla sera dedicata al pop italiano, dai grandi classici alle hit più fresche da cantare a squarciagola. Free entry con registrazione su DICE.",
@@ -490,6 +464,32 @@
       "sourceUrl": "https://dice.fm/event/bvbebg-ultima-festa-italian-pop-party-xmas-edition-13th-dec-studionotte-milano-tickets",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Studionotte%20Via%20Feltre%2030%2C%2020132%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
       "instagramUrl": "https://www.instagram.com/explore/tags/studionotte/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
+      "id": "dice-6b082db83dc5720001345220",
+      "title": "HEAT MOTEL | ETERNAL LOVE",
+      "description": "HEAT MOTEL RELEASE PARTY This Sunday, Eternal Love takes over DURO to celebrate the release of Heat Motel. An afternoon dedicated to record culture, music discovery and the pleasure of sharing the dancefloor, with Budino, Eternal Love and Bulma Brief...",
+      "startTime": "2026-12-13T15:00:00.000Z",
+      "endTime": "2026-12-13T22:00:00.000Z",
+      "venueName": "Duro",
+      "neighborhood": "Milano",
+      "address": "Via Perin del Vaga 8, 20156 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/lqa7gb-heat-motel-eternal-love-13th-dec-duro-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Duro%20Via%20Perin%20del%20Vaga%208%2C%2020156%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/duro/",
       "facebookUrl": null,
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
@@ -710,32 +710,6 @@
       "origin": "curated"
     },
     {
-      "id": "dice-6b06f527d1ab8200014fb724",
-      "title": "Omonimo – MATTIA PIRROTTA Release Party",
-      "description": "OMONIMO – Mattia Pirrotta Release Party Il cantautore indie rock di Monza porta sul palco del Nuovo Anfiteatro Martesana i brani del suo nuovo EP per un release party ad altissima energia: chitarre tirate, zero filtri, denuncia e satira sociale, stor...",
-      "startTime": "2026-12-13T18:00:00.000Z",
-      "endTime": "2026-12-13T22:30:00.000Z",
-      "venueName": "NAMA (indoor)",
-      "neighborhood": "Milano",
-      "address": "Parco Dei Martiri Della Liberta' Iracheni Vittime Del Terrorismo, 20127 Milano città metropolitana di Milano, Italia",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/8v3qqw-omonimo-mattia-pirrotta-release-party-13th-dec-nama-indoor-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NAMA%20(indoor)%20Parco%20Dei%20Martiri%20Della%20Liberta'%20Iracheni%20Vittime%20Del%20Terrorismo%2C%2020127%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
-      "instagramUrl": "https://www.instagram.com/nama.milano/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
       "id": "dice-6b085e995ad8cd00012b8831",
       "title": "Salvo Di Paola: Stand-Up Comedy a Milano (ore19)",
       "description": "Evento dal vivo in programma a Milano presso Santeria Toscana 31. Biglietti e dettagli ufficiali su DICE.fm.",
@@ -760,6 +734,32 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b06f527d1ab8200014fb724",
+      "title": "Omonimo – MATTIA PIRROTTA Release Party",
+      "description": "OMONIMO – Mattia Pirrotta Release Party Il cantautore indie rock di Monza porta sul palco del Nuovo Anfiteatro Martesana i brani del suo nuovo EP per un release party ad altissima energia: chitarre tirate, zero filtri, denuncia e satira sociale, stor...",
+      "startTime": "2026-12-13T18:00:00.000Z",
+      "endTime": "2026-12-13T22:30:00.000Z",
+      "venueName": "NAMA (indoor)",
+      "neighborhood": "Milano",
+      "address": "Parco Dei Martiri Della Liberta' Iracheni Vittime Del Terrorismo, 20127 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/8v3qqw-omonimo-mattia-pirrotta-release-party-13th-dec-nama-indoor-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NAMA%20(indoor)%20Parco%20Dei%20Martiri%20Della%20Liberta'%20Iracheni%20Vittime%20Del%20Terrorismo%2C%2020127%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/nama.milano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
       "id": "cinemino-20261213-1900-lei-che-brilla-nella-battaglia",
@@ -1380,6 +1380,50 @@
       "origin": "curated"
     },
     {
+      "id": "cinemino-20261214-1900--andata-cos-",
+      "title": "È Andata Così",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA.",
+      "startTime": "2026-12-14T18:00:00.000Z",
+      "endTime": "2026-12-14T19:40:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
+    },
+    {
+      "id": "verso-1797271200000-open-mic-scrivi-come-senti-chr",
+      "title": "OPEN MIC Scrivi come senti - Christmas Edition con Lorenzo Maragoni",
+      "description": "A conclusione delle prime due edizioni ci incontriamo in una serata open mic&#8230;",
+      "startTime": "2026-12-14T18:00:00.000Z",
+      "endTime": "2026-12-14T19:30:00.000Z",
+      "venueName": "Libreria Verso",
+      "neighborhood": "Porta Ticinese / Colonne",
+      "address": "Corso di Porta Ticinese 40, Milano",
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "libri",
+      "eventType": "PUBLIC_TALK",
+      "sourceName": "libreriaverso.com",
+      "sourceUrl": "http://www.libreriaverso.com/appuntamenti/scrivi-come-senti-christmas-edition/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Libreria%20Verso%20Corso%20di%20Porta%20Ticinese%2040%2C%20Milano+Milano",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-piccolo-strehler",
       "title": "Stagione Piccolo Teatro Strehler — Spettacolo Serale in Largo Greppi",
       "description": "Programmazione di prosa e regia internazionale sul palcoscenico progettato da Marco Zanuso a due passi da Lanza/Brera.",
@@ -1620,7 +1664,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1631,7 +1675,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1642,7 +1686,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1653,7 +1697,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1664,7 +1708,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1675,7 +1719,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1686,7 +1730,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1697,7 +1741,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1708,7 +1752,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1719,7 +1763,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1730,7 +1774,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1741,7 +1785,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1752,7 +1796,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1763,7 +1807,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1774,7 +1818,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1785,7 +1829,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1796,7 +1840,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1807,7 +1851,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-13T05:06:16.771Z"
+      "checkedAt": "2026-12-13T07:47:25.594Z"
     }
   ]
 }
