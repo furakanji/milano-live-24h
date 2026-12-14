@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:10:25.589Z",
+  "generatedAt": "2026-12-14T08:21:39.518Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-14T04:10:25.589Z",
+      "checkedAt": "2026-12-14T08:21:39.518Z",
       "status": "ok",
       "found": 14,
       "published": 14
@@ -16,16 +16,16 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-14T04:10:25.589Z",
+      "checkedAt": "2026-12-14T08:21:39.518Z",
       "status": "ok",
       "found": 12,
-      "published": 6
+      "published": 7
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-14T04:10:25.589Z",
+      "checkedAt": "2026-12-14T08:21:39.518Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-14",
       "published": 0
@@ -34,49 +34,27 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-14T04:10:25.589Z",
+      "checkedAt": "2026-12-14T08:21:39.518Z",
       "status": "ok",
       "found": 4,
-      "published": 1
+      "published": 2
     },
     {
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 42,
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "published": 40,
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     }
   ],
   "stats": {
     "approvedCount": 63,
-    "adapterEvents": 7,
-    "curatedEvents": 42,
+    "adapterEvents": 9,
+    "curatedEvents": 40,
     "soldOutWithBadgeCount": 0,
-    "rejectedCount": 22
+    "rejectedCount": 24
   },
   "verifiedEvents": [
-    {
-      "id": "evt-villa-necchi-fai",
-      "title": "Eventi e Aperture Speciali FAI a Villa Necchi Campiglio & Giardino d’Inverno",
-      "description": "Calendario di appuntamenti speciali, mostre e visite nelle sale storiche degli anni Trenta progettate da Piero Portaluppi custodite dal FAI.",
-      "startTime": "2026-12-14T09:00:00.000Z",
-      "endTime": "2026-12-14T11:00:00.000Z",
-      "venueName": "Villa Necchi Campiglio (FAI)",
-      "neighborhood": "Quadrilatero del Silenzio / Palestro",
-      "address": "Via Mozart 14, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / Gratis Iscritti FAI",
-      "category": "aperture",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villa%20Necchi%20Campiglio%20(FAI)%20Via%20Mozart%2014+Milano",
-      "sourceName": "fondoambiente.it — Eventi Villa Necchi",
-      "sourceUrl": "https://fondoambiente.it/luoghi/villa-necchi-campiglio/eventi",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "evt-vivimilano-camaleonte-market",
       "title": "“Camaleonte Market” alla Cascina Nascosta — ViviMilano Corriere",
@@ -992,28 +970,6 @@
       "origin": "curated"
     },
     {
-      "id": "evt-villa-necchi-fai",
-      "title": "Eventi e Aperture Speciali FAI a Villa Necchi Campiglio & Giardino d’Inverno",
-      "description": "Calendario di appuntamenti speciali, mostre e visite nelle sale storiche degli anni Trenta progettate da Piero Portaluppi custodite dal FAI.",
-      "startTime": "2026-12-15T09:00:00.000Z",
-      "endTime": "2026-12-15T11:00:00.000Z",
-      "venueName": "Villa Necchi Campiglio (FAI)",
-      "neighborhood": "Quadrilatero del Silenzio / Palestro",
-      "address": "Via Mozart 14, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / Gratis Iscritti FAI",
-      "category": "aperture",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villa%20Necchi%20Campiglio%20(FAI)%20Via%20Mozart%2014+Milano",
-      "sourceName": "fondoambiente.it — Eventi Villa Necchi",
-      "sourceUrl": "https://fondoambiente.it/luoghi/villa-necchi-campiglio/eventi",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "evt-vivimilano-camaleonte-market",
       "title": "“Camaleonte Market” alla Cascina Nascosta — ViviMilano Corriere",
       "description": "Al Parco Sempione Cascina Nascosta ospita l’appuntamento mensile con “Camaleonte Market” dalle 10 alle 19: bancarelle di artigianato, autoproduzioni e vintage con mercatino sostenibile e ristoro.",
@@ -1256,6 +1212,28 @@
       "origin": "curated"
     },
     {
+      "id": "verso-1797357600000-uno-spritz-con-alfabeto-milane",
+      "title": "UNO SPRITZ CON Alfabeto milanese con Alberto Saibene e Emi Ligabue",
+      "description": "Uno spritz con Alberto Saibene e Emi Ligabue&#8230;",
+      "startTime": "2026-12-15T18:00:00.000Z",
+      "endTime": "2026-12-15T19:30:00.000Z",
+      "venueName": "Libreria Verso",
+      "neighborhood": "Porta Ticinese / Colonne",
+      "address": "Corso di Porta Ticinese 40, Milano",
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "libri",
+      "eventType": "PUBLIC_TALK",
+      "sourceName": "libreriaverso.com",
+      "sourceUrl": "http://www.libreriaverso.com/appuntamenti/alfabeto-milanese/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Libreria%20Verso%20Corso%20di%20Porta%20Ticinese%2040%2C%20Milano+Milano",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-base-vernissage",
       "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
       "description": "Programmazione serale negli spazi dell’ex Ansaldo in Via Bergognone: mostre temporanee, talk indipendenti e live set nel cortile e nella ground hall.",
@@ -1276,6 +1254,28 @@
       "isSoldOut": false,
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
       "origin": "curated"
+    },
+    {
+      "id": "cinemino-20261215-1930-lei-che-brilla-nella-battaglia",
+      "title": "Lei che Brilla nella Battaglia",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
+      "startTime": "2026-12-15T18:30:00.000Z",
+      "endTime": "2026-12-15T20:10:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
     },
     {
       "id": "evt-piccolo-strehler",
@@ -1554,103 +1554,15 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-gam-pellizza-volpedo",
-      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
-      "venueName": "GAM — Galleria d’Arte Moderna",
-      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-fondazione-prada-torre",
-      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
-      "venueName": "Fondazione Prada",
-      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-mudec-dialogo-arti",
-      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
-      "venueName": "MUDEC — Museo delle Culture",
-      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "id": "evt-villa-necchi-fai",
+      "title": "Eventi e Aperture Speciali FAI a Villa Necchi Campiglio & Giardino d’Inverno",
+      "venueName": "Villa Necchi Campiglio (FAI)",
+      "sourceUrl": "https://fondoambiente.it/luoghi/villa-necchi-campiglio/eventi",
       "verdict": "REJECTED_UNFAITHFUL_LINK",
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "venueName": "Casa delle Donne di Milano",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-elfo-puccini-contemp",
-      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
-      "venueName": "Teatro Elfo Puccini",
-      "sourceUrl": "https://www.elfo.org/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-blue-note-jazz",
-      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
-      "venueName": "Blue Note Milano",
-      "sourceUrl": "https://www.bluenotemilano.com/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-vivimilano-cinema-rassegna",
-      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
-      "venueName": "Cineteca Milano Arlecchino",
-      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
-    },
-    {
-      "id": "evt-magnolia-clubnight",
-      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
-      "venueName": "Circolo Magnolia",
-      "sourceUrl": "https://www.circolomagnolia.it/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
-      ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1661,7 +1573,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1672,7 +1584,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1683,7 +1595,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1694,7 +1606,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1705,7 +1617,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1716,7 +1628,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1727,7 +1639,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1738,7 +1650,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1749,7 +1661,117 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-14T04:10:25.589Z"
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-villa-necchi-fai",
+      "title": "Eventi e Aperture Speciali FAI a Villa Necchi Campiglio & Giardino d’Inverno",
+      "venueName": "Villa Necchi Campiglio (FAI)",
+      "sourceUrl": "https://fondoambiente.it/luoghi/villa-necchi-campiglio/eventi",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-gam-pellizza-volpedo",
+      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
+      "venueName": "GAM — Galleria d’Arte Moderna",
+      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-fondazione-prada-torre",
+      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
+      "venueName": "Fondazione Prada",
+      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-mudec-dialogo-arti",
+      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
+      "venueName": "MUDEC — Museo delle Culture",
+      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "venueName": "Camera del Lavoro di Milano",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "venueName": "Casa delle Donne di Milano",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-elfo-puccini-contemp",
+      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
+      "venueName": "Teatro Elfo Puccini",
+      "sourceUrl": "https://www.elfo.org/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-blue-note-jazz",
+      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
+      "venueName": "Blue Note Milano",
+      "sourceUrl": "https://www.bluenotemilano.com/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-vivimilano-cinema-rassegna",
+      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
+      "venueName": "Cineteca Milano Arlecchino",
+      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
+    },
+    {
+      "id": "evt-magnolia-clubnight",
+      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
+      "venueName": "Circolo Magnolia",
+      "sourceUrl": "https://www.circolomagnolia.it/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+      ],
+      "checkedAt": "2026-12-14T08:21:39.518Z"
     }
   ]
 }
