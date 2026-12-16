@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:22:14.899Z",
+  "generatedAt": "2026-12-16T08:51:36.362Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-16T06:22:14.899Z",
+      "checkedAt": "2026-12-16T08:51:36.362Z",
       "status": "ok",
       "found": 19,
       "published": 19
@@ -16,16 +16,16 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-16T06:22:14.899Z",
+      "checkedAt": "2026-12-16T08:51:36.362Z",
       "status": "ok",
       "found": 31,
-      "published": 7
+      "published": 8
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-16T06:22:14.899Z",
+      "checkedAt": "2026-12-16T08:51:36.362Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-16",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-16T06:22:14.899Z",
+      "checkedAt": "2026-12-16T08:51:36.362Z",
       "status": "ok",
       "found": 2,
       "published": 0
@@ -43,16 +43,16 @@
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 33,
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "published": 38,
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     }
   ],
   "stats": {
-    "approvedCount": 59,
-    "adapterEvents": 7,
-    "curatedEvents": 33,
+    "approvedCount": 65,
+    "adapterEvents": 8,
+    "curatedEvents": 38,
     "soldOutWithBadgeCount": 1,
-    "rejectedCount": 27
+    "rejectedCount": 22
   },
   "verifiedEvents": [
     {
@@ -290,6 +290,28 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "evt-hangar-bicocca",
+      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
+      "description": "Ingresso gratuito alle mostre temporanee retrospettive di Luciano Fabro e Aki Sasamoto nelle Navate e nello Shed di Pirelli HangarBicocca.",
+      "startTime": "2026-12-16T15:30:00.000Z",
+      "endTime": "2026-12-16T18:00:00.000Z",
+      "venueName": "Pirelli HangarBicocca",
+      "neighborhood": "Bicocca",
+      "address": "Via Chiese 2, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso gratuito su prenotazione",
+      "category": "mostre",
+      "eventType": "TEMPORARY_EXHIBITION",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pirelli%20HangarBicocca%20Via%20Chiese%202+Milano",
+      "sourceName": "pirellihangarbicocca.org — Mostra Luciano Fabro",
+      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
     },
     {
       "id": "dice-6b18145dfbee6a00014d3812",
@@ -824,32 +846,6 @@
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
-      "id": "dice-6aa6c763e698de0001a25951",
-      "title": "Simonetta Musitano - CERCO SOLO DIVERTIMENTO",
-      "description": "Evento dal vivo in programma a Milano presso Daste. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-16T20:00:00.000Z",
-      "endTime": "2026-12-16T22:30:00.000Z",
-      "venueName": "Daste",
-      "neighborhood": "Bergamo",
-      "address": "Via Daste e Spalenga, 13, 24125 Bergamo BG, Italy",
-      "isOutOfTown": true,
-      "outOfTownLocation": "Bergamo",
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€15.00",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/7d5ql9-simonetta-musitano-cerco-solo-divertimento-16th-dec-daste-bergamo-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daste%20Bergamo",
-      "instagramUrl": "https://www.instagram.com/explore/tags/daste/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
       "id": "dice-6a8ec840e5487500013b7683",
       "title": "Puntuale Festival 4 - BRIAN ENO'S MUSIC FOR AIRPORTS",
       "description": "PUNTUALE FESTIVAL 4 - BRIAN ENO'S MUSIC FOR AIRPORTS - Il capolavoro della Ambient music Esecutori di Metallo su Carta / Live Drawings by Pietro Puccio “Ambient 1: Music for Airports” di Brian Eno è uscito nel 1979 diventando un album fondamentale ne...",
@@ -870,6 +866,32 @@
       "sourceUrl": "https://dice.fm/event/yo5oev-puntuale-festival-4-brian-enos-music-for-airports-16th-dec-biko-milano-tickets",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=BIKO%20Via%20Ettore%20Ponti%2C%2040%2C%2020143%20Milano%20MI%2C%20Italy",
       "instagramUrl": "https://www.instagram.com/bikoclubmilano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6aa6c763e698de0001a25951",
+      "title": "Simonetta Musitano - CERCO SOLO DIVERTIMENTO",
+      "description": "Evento dal vivo in programma a Milano presso Daste. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-16T20:00:00.000Z",
+      "endTime": "2026-12-16T22:30:00.000Z",
+      "venueName": "Daste",
+      "neighborhood": "Bergamo",
+      "address": "Via Daste e Spalenga, 13, 24125 Bergamo BG, Italy",
+      "isOutOfTown": true,
+      "outOfTownLocation": "Bergamo",
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€15.00",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/7d5ql9-simonetta-musitano-cerco-solo-divertimento-16th-dec-daste-bergamo-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daste%20Bergamo",
+      "instagramUrl": "https://www.instagram.com/explore/tags/daste/",
       "facebookUrl": null,
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
@@ -1166,6 +1188,28 @@
       "origin": "adapter"
     },
     {
+      "id": "evt-hangar-bicocca",
+      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
+      "description": "Ingresso gratuito alle mostre temporanee retrospettive di Luciano Fabro e Aki Sasamoto nelle Navate e nello Shed di Pirelli HangarBicocca.",
+      "startTime": "2026-12-17T15:30:00.000Z",
+      "endTime": "2026-12-17T18:00:00.000Z",
+      "venueName": "Pirelli HangarBicocca",
+      "neighborhood": "Bicocca",
+      "address": "Via Chiese 2, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso gratuito su prenotazione",
+      "category": "mostre",
+      "eventType": "TEMPORARY_EXHIBITION",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pirelli%20HangarBicocca%20Via%20Chiese%202+Milano",
+      "sourceName": "pirellihangarbicocca.org — Mostra Luciano Fabro",
+      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
       "id": "cinemino-20261217-1700-il-rumore-delle-cose-nuove",
       "title": "Il Rumore delle Cose Nuove",
       "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA.",
@@ -1225,6 +1269,28 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
       "sourceName": "fondazionefeltrinelli.it — Partecipa",
       "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-triennale-design-talk",
+      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
+      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
+      "startTime": "2026-12-17T17:30:00.000Z",
+      "endTime": "2026-12-17T19:05:00.000Z",
+      "venueName": "Triennale Milano",
+      "neighborhood": "Parco Sempione / Cadorna",
+      "address": "Viale Emilio Alemagna 6, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
+      "sourceName": "zero.eu — Triennale di Milano",
+      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
       "instagramUrl": null,
       "facebookUrl": null,
       "isSoldOut": false,
@@ -1364,6 +1430,28 @@
       "origin": "curated"
     },
     {
+      "id": "cinemino-20261217-2100-behemoth-una-vita-da-ricomporr",
+      "title": "Behemoth! Una Vita. Da Ricomporre.",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
+      "startTime": "2026-12-17T20:00:00.000Z",
+      "endTime": "2026-12-17T21:40:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-mexico-qa",
       "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
       "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
@@ -1427,6 +1515,50 @@
       "facebookUrl": null,
       "isSoldOut": false,
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-biko-live-showcase",
+      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
+      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
+      "startTime": "2026-12-17T21:00:00.000Z",
+      "endTime": "2026-12-18T00:00:00.000Z",
+      "venueName": "Biko Milano",
+      "neighborhood": "Naviglio Pavese / Barona",
+      "address": "Via Ettore Ponti 40, Milano",
+      "isFree": false,
+      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
+      "sourceName": "zero.eu — ARCI Biko Milano",
+      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-tempio-futuro-perduto",
+      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
+      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
+      "startTime": "2026-12-17T22:30:00.000Z",
+      "endTime": "2026-12-18T02:00:00.000Z",
+      "venueName": "Tempio del Futuro Perduto",
+      "neighborhood": "Cenisio / Monumentale",
+      "address": "Via Luigi Nono 9, Milano",
+      "isFree": false,
+      "priceDetails": "Ingresso secondo programmazione serata",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
+      "sourceName": "zero.eu — Tempio del Futuro Perduto",
+      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
     }
   ],
@@ -1494,7 +1626,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1505,7 +1637,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1516,18 +1648,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
-    },
-    {
-      "id": "evt-hangar-bicocca",
-      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
-      "venueName": "Pirelli HangarBicocca",
-      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1538,7 +1659,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1549,7 +1670,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1560,7 +1681,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1571,7 +1692,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1582,7 +1703,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1593,7 +1714,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1604,7 +1725,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1615,7 +1736,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1626,18 +1747,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
-    },
-    {
-      "id": "evt-hangar-bicocca",
-      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
-      "venueName": "Pirelli HangarBicocca",
-      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1648,7 +1758,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1659,18 +1769,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
-    },
-    {
-      "id": "evt-triennale-design-talk",
-      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
-      "venueName": "Triennale Milano",
-      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1681,7 +1780,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1692,7 +1791,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1703,18 +1802,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
-    },
-    {
-      "id": "evt-biko-live-showcase",
-      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
-      "venueName": "Biko Milano",
-      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1725,18 +1813,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
-    },
-    {
-      "id": "evt-tempio-futuro-perduto",
-      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
-      "venueName": "Tempio del Futuro Perduto",
-      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T06:22:14.899Z"
+      "checkedAt": "2026-12-16T08:51:36.362Z"
     }
   ]
 }
