@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:33:09.146Z",
+  "generatedAt": "2026-12-17T00:40:17.893Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,16 +7,16 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-16T21:33:09.146Z",
+      "checkedAt": "2026-12-17T00:40:17.893Z",
       "status": "ok",
-      "found": 18,
-      "published": 18
+      "found": 20,
+      "published": 20
     },
     {
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-16T21:33:09.146Z",
+      "checkedAt": "2026-12-17T00:40:17.893Z",
       "status": "ok",
       "found": 27,
       "published": 4
@@ -25,16 +25,16 @@
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-16T21:33:09.146Z",
+      "checkedAt": "2026-12-17T00:40:17.893Z",
       "status": "error",
-      "error": "HTTP 403 per 2026-12-16",
+      "error": "HTTP 403 per 2026-12-17",
       "published": 0
     },
     {
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-16T21:33:09.146Z",
+      "checkedAt": "2026-12-17T00:40:17.893Z",
       "status": "ok",
       "found": 2,
       "published": 0
@@ -43,40 +43,18 @@
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 37,
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "published": 35,
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     }
   ],
   "stats": {
     "approvedCount": 59,
     "adapterEvents": 4,
-    "curatedEvents": 37,
+    "curatedEvents": 35,
     "soldOutWithBadgeCount": 0,
-    "rejectedCount": 25
+    "rejectedCount": 27
   },
   "verifiedEvents": [
-    {
-      "id": "evt-tempio-futuro-perduto",
-      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
-      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
-      "startTime": "2026-12-16T22:30:00.000Z",
-      "endTime": "2026-12-17T02:00:00.000Z",
-      "venueName": "Tempio del Futuro Perduto",
-      "neighborhood": "Cenisio / Monumentale",
-      "address": "Via Luigi Nono 9, Milano",
-      "isFree": false,
-      "priceDetails": "Ingresso secondo programmazione serata",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
-      "sourceName": "zero.eu — Tempio del Futuro Perduto",
-      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "evt-villa-necchi-fai",
       "title": "Eventi e Aperture Speciali FAI a Villa Necchi Campiglio & Giardino d’Inverno",
@@ -694,6 +672,28 @@
       "origin": "curated"
     },
     {
+      "id": "evt-manzoni-prosa",
+      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
+      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
+      "startTime": "2026-12-17T19:45:00.000Z",
+      "endTime": "2026-12-17T21:45:00.000Z",
+      "venueName": "Teatro Manzoni",
+      "neighborhood": "Quadrilatero / Montenapoleone",
+      "address": "Via Manzoni 42, Milano",
+      "isFree": false,
+      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
+      "sourceName": "teatromanzoni.it — Programma",
+      "sourceUrl": "https://www.teatromanzoni.it/programma/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
       "id": "evt-anteo-anteprima",
       "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
       "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
@@ -964,6 +964,32 @@
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
+      "id": "dice-6b1032a4e2cab3000177b577",
+      "title": "Hi-Fi Weekends with DISCO FUORIGIOCO *Free Entry*",
+      "description": "Hi-Fi Weekends welcomes back Disco Fuorigioco, a club format born from the unexpected collision between football culture and disco aesthetics. Inspired by the visual language of grassroots calcetto and the timeless groove of Italo disco, the project...",
+      "startTime": "2026-12-17T21:00:00.000Z",
+      "endTime": "2026-12-18T02:00:00.000Z",
+      "venueName": "Bluesquare Milano",
+      "neighborhood": "Milano",
+      "address": "Via Tortona 33, 20144 Milan Milan, Italy, Milano",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/m2xxwr-hi-fi-weekends-with-disco-fuorigioco-free-entry-17th-dec-bluesquare-milano-milan-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bluesquare%20Milano%20Via%20Tortona%2033%2C%2020144%20Milan%20Milan%2C%20Italy%2C%20Milano",
+      "instagramUrl": "https://www.instagram.com/explore/tags/bluesquaremilano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
       "id": "evt-santeria-listening",
       "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
       "description": "Appuntamento gratuito nel Bar di Santeria Toscana 31 (circuito europeo Liveurope): interviste agli artisti emergenti, ascolto nuove uscite, live showcase e vinyl/DJ set (locale cashless).",
@@ -1006,6 +1032,32 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b1c36edbd03500001291f73",
+      "title": "FINGER'S XMAS",
+      "description": "Giovedì 17 dicembre, dalle 23:00, Finger’s Garden vi invita a celebrare il Natale con una notte all’insegna della musica, dei cocktail e del dancefloor, accompagnati dalla selezione musicale di Max Correnti. Ingresso gratuito con prenotazione obbliga...",
+      "startTime": "2026-12-17T22:00:00.000Z",
+      "endTime": "2026-12-18T02:00:00.000Z",
+      "venueName": "Finger's Garden",
+      "neighborhood": "Milano",
+      "address": "Via Giovanni Keplero 2, 20124 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/69d6p8-fingers-xmas-17th-dec-fingers-garden-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Finger's%20Garden%20Via%20Giovanni%20Keplero%202%2C%2020124%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/fingersgarden/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
       "id": "evt-tempio-futuro-perduto",
@@ -1096,28 +1148,6 @@
       "origin": "curated"
     },
     {
-      "id": "evt-palazzo-reale-dali",
-      "title": "Mostra Temporanea \"Dalí e la Moda\" a Palazzo Reale",
-      "description": "In corso a Palazzo Reale (24 settembre 2026 – 31 gennaio 2027): un viaggio nell’universo di Salvador Dalí attraverso il linguaggio della moda e del surrealismo.",
-      "startTime": "2026-12-18T10:00:00.000Z",
-      "endTime": "2026-12-18T12:00:00.000Z",
-      "venueName": "Palazzo Reale Milano",
-      "neighborhood": "Piazza del Duomo",
-      "address": "Piazza del Duomo 12, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
-      "category": "mostre",
-      "eventType": "TEMPORARY_EXHIBITION",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
-      "sourceName": "palazzorealemilano.it — Dalí e la Moda",
-      "sourceUrl": "https://www.palazzorealemilano.it/-/dali-e-la-moda",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "evt-cineteca-arlecchino",
       "title": "PGC 2026 — Piccolo Grande Cinema & Classici Restaurati (v.o. sott. ita)",
       "description": "Proiezione speciale in lingua originale con sottotitoli in italiano nell’ambito del festival Piccolo Grande Cinema e delle rassegne d’archivio Cineteca Milano.",
@@ -1133,28 +1163,6 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cineteca%20Milano%20Arlecchino%20Via%20San%20Pietro%20all%E2%80%99Orto%209+Milano",
       "sourceName": "cinetecamilano.it — Sala Arlecchino",
       "sourceUrl": "https://www.cinetecamilano.it/luogo/cineteca-milano-arlecchino/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-palazzo-reale-brueghel",
-      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
-      "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
-      "startTime": "2026-12-18T16:00:00.000Z",
-      "endTime": "2026-12-18T18:00:00.000Z",
-      "venueName": "Palazzo Reale Milano",
-      "neighborhood": "Piazza del Duomo",
-      "address": "Piazza del Duomo 12, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
-      "category": "mostre",
-      "eventType": "TEMPORARY_EXHIBITION",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
-      "sourceName": "palazzorealemilano.it — Mostra I Brueghel",
-      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
       "instagramUrl": null,
       "facebookUrl": null,
       "isSoldOut": false,
@@ -1294,28 +1302,6 @@
       "origin": "curated"
     },
     {
-      "id": "evt-manzoni-prosa",
-      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
-      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
-      "startTime": "2026-12-18T19:45:00.000Z",
-      "endTime": "2026-12-18T21:45:00.000Z",
-      "venueName": "Teatro Manzoni",
-      "neighborhood": "Quadrilatero / Montenapoleone",
-      "address": "Via Manzoni 42, Milano",
-      "isFree": false,
-      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
-      "sourceName": "teatromanzoni.it — Programma",
-      "sourceUrl": "https://www.teatromanzoni.it/programma/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "evt-anteo-anteprima",
       "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
       "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
@@ -1424,6 +1410,28 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "evt-tempio-futuro-perduto",
+      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
+      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
+      "startTime": "2026-12-18T22:30:00.000Z",
+      "endTime": "2026-12-19T02:00:00.000Z",
+      "venueName": "Tempio del Futuro Perduto",
+      "neighborhood": "Cenisio / Monumentale",
+      "address": "Via Luigi Nono 9, Milano",
+      "isFree": false,
+      "priceDetails": "Ingresso secondo programmazione serata",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
+      "sourceName": "zero.eu — Tempio del Futuro Perduto",
+      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1482,17 +1490,6 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-magnolia-clubnight",
-      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
-      "venueName": "Circolo Magnolia",
-      "sourceUrl": "https://www.circolomagnolia.it/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
       "id": "evt-gam-pellizza-volpedo",
       "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
       "venueName": "GAM — Galleria d’Arte Moderna",
@@ -1501,7 +1498,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1512,7 +1509,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1523,7 +1520,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-hangar-bicocca",
@@ -1534,7 +1531,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1545,7 +1542,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1556,7 +1553,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1567,7 +1564,139 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-blue-note-jazz",
+      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
+      "venueName": "Blue Note Milano",
+      "sourceUrl": "https://www.bluenotemilano.com/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-vivimilano-cinema-rassegna",
+      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
+      "venueName": "Cineteca Milano Arlecchino",
+      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-magnolia-clubnight",
+      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
+      "venueName": "Circolo Magnolia",
+      "sourceUrl": "https://www.circolomagnolia.it/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-palazzo-reale-dali",
+      "title": "Mostra Temporanea \"Dalí e la Moda\" a Palazzo Reale",
+      "venueName": "Palazzo Reale Milano",
+      "sourceUrl": "https://www.palazzorealemilano.it/-/dali-e-la-moda",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 502"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-gam-pellizza-volpedo",
+      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
+      "venueName": "GAM — Galleria d’Arte Moderna",
+      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-fondazione-prada-torre",
+      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
+      "venueName": "Fondazione Prada",
+      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-mudec-dialogo-arti",
+      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
+      "venueName": "MUDEC — Museo delle Culture",
+      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-hangar-bicocca",
+      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
+      "venueName": "Pirelli HangarBicocca",
+      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-palazzo-reale-brueghel",
+      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
+      "venueName": "Palazzo Reale Milano",
+      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 502"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "venueName": "Camera del Lavoro di Milano",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "venueName": "Casa delle Donne di Milano",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
+    },
+    {
+      "id": "evt-elfo-puccini-contemp",
+      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
+      "venueName": "Teatro Elfo Puccini",
+      "sourceUrl": "https://www.elfo.org/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
+      ],
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-manzoni-prosa",
@@ -1578,7 +1707,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1589,7 +1718,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1600,7 +1729,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1611,106 +1740,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-gam-pellizza-volpedo",
-      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
-      "venueName": "GAM — Galleria d’Arte Moderna",
-      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-fondazione-prada-torre",
-      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
-      "venueName": "Fondazione Prada",
-      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-mudec-dialogo-arti",
-      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
-      "venueName": "MUDEC — Museo delle Culture",
-      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-hangar-bicocca",
-      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
-      "venueName": "Pirelli HangarBicocca",
-      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "venueName": "Casa delle Donne di Milano",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-elfo-puccini-contemp",
-      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
-      "venueName": "Teatro Elfo Puccini",
-      "sourceUrl": "https://www.elfo.org/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-blue-note-jazz",
-      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
-      "venueName": "Blue Note Milano",
-      "sourceUrl": "https://www.bluenotemilano.com/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
-    },
-    {
-      "id": "evt-vivimilano-cinema-rassegna",
-      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
-      "venueName": "Cineteca Milano Arlecchino",
-      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
-      ],
-      "checkedAt": "2026-12-16T21:33:09.146Z"
+      "checkedAt": "2026-12-17T00:40:17.893Z"
     }
   ]
 }
