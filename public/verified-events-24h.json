@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:53:21.377Z",
+  "generatedAt": "2026-12-18T17:59:34.870Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,25 +7,25 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-18T10:53:21.377Z",
+      "checkedAt": "2026-12-18T17:59:34.870Z",
       "status": "ok",
-      "found": 26,
-      "published": 26
+      "found": 23,
+      "published": 23
     },
     {
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-18T10:53:21.377Z",
+      "checkedAt": "2026-12-18T17:59:34.870Z",
       "status": "ok",
-      "found": 23,
-      "published": 8
+      "found": 21,
+      "published": 6
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-18T10:53:21.377Z",
+      "checkedAt": "2026-12-18T17:59:34.870Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-18",
       "published": 0
@@ -34,245 +34,27 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-18T10:53:21.377Z",
-      "status": "ok",
-      "found": 5,
+      "checkedAt": "2026-12-18T17:59:34.870Z",
+      "status": "error",
+      "error": "fetch failed",
       "published": 0
     },
     {
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 34,
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "published": 39,
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     }
   ],
   "stats": {
     "approvedCount": 68,
-    "adapterEvents": 8,
-    "curatedEvents": 34,
-    "soldOutWithBadgeCount": 0,
-    "rejectedCount": 26
+    "adapterEvents": 6,
+    "curatedEvents": 39,
+    "soldOutWithBadgeCount": 1,
+    "rejectedCount": 25
   },
   "verifiedEvents": [
-    {
-      "id": "dice-6b2137b0f6736c0001de3c34",
-      "title": "Il corsetto",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-18T12:10:00.000Z",
-      "endTime": "2026-12-18T13:45:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/bvb5yv-il-corsetto-18th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "dice-6aec5d8a549c8f0001e5d497",
-      "title": "MEET Digital Culture Center",
-      "description": "🟠Il biglietto d'ingresso dà accesso a tutta la programmazione in corso di MEET 🌟 The Shape of Human Values (dal 29 ottobre a gennaio 2027) | Da giovedì a domenica – Lounge, Gallery, Immersive Room La mostra nasce per trasformare i nostri pensieri e...",
-      "startTime": "2026-12-18T13:30:00.000Z",
-      "endTime": "2026-12-18T18:30:00.000Z",
-      "venueName": "MEET Digital Culture Center",
-      "neighborhood": "Milano",
-      "address": "Viale Vittorio Veneto 2, 20124 Milano città metropolitana di Milano, Italia",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/kxp3nq-meet-digital-culture-center-18th-dec-meet-digital-culture-center-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202%2C%2020124%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
-      "instagramUrl": "https://www.instagram.com/explore/tags/meetdigitalculturecenter/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "cinemino-20261218-1430-il-rumore-delle-cose-nuove",
-      "title": "Il Rumore delle Cose Nuove",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA • Cinebau (ammessi i cani).",
-      "startTime": "2026-12-18T13:30:00.000Z",
-      "endTime": "2026-12-18T15:10:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "dice-6b2137e0b5dd1a0001ae8d73",
-      "title": "Un giorno senza donne",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-18T13:50:00.000Z",
-      "endTime": "2026-12-18T15:00:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/kx6ro8-un-giorno-senza-donne-18th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "dice-6b213801b5dd1a00016e1ebc",
-      "title": "Succederà questa notte",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-18T15:10:00.000Z",
-      "endTime": "2026-12-18T17:00:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/5w3gad-succeder-questa-notte-18th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "cinemino-20261218-1630-i-swear-pi-forte-di-me",
-      "title": "I Swear - È più forte di me",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
-      "startTime": "2026-12-18T15:30:00.000Z",
-      "endTime": "2026-12-18T17:10:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "evt-hangar-bicocca",
-      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
-      "description": "Ingresso gratuito alle mostre temporanee retrospettive di Luciano Fabro e Aki Sasamoto nelle Navate e nello Shed di Pirelli HangarBicocca.",
-      "startTime": "2026-12-18T15:30:00.000Z",
-      "endTime": "2026-12-18T18:00:00.000Z",
-      "venueName": "Pirelli HangarBicocca",
-      "neighborhood": "Bicocca",
-      "address": "Via Chiese 2, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso gratuito su prenotazione",
-      "category": "mostre",
-      "eventType": "TEMPORARY_EXHIBITION",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pirelli%20HangarBicocca%20Via%20Chiese%202+Milano",
-      "sourceName": "pirellihangarbicocca.org — Mostra Luciano Fabro",
-      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b2151df1b1cd10001ee576a",
-      "title": "Figure per l’apparire di un discorso",
-      "description": "Videoinstallazione di Lorenzo Letizia al Padiglione Chiaravalle Il 18 e 19 dicembre il Padiglione Chiaravalle ospita una videoinstallazione di Lorenzo Letizia, nata dalle azioni di Terzo Paesaggio intorno al pane, al suo farsi luogo di relazione e co...",
-      "startTime": "2026-12-18T16:00:00.000Z",
-      "endTime": "2026-12-18T18:30:00.000Z",
-      "venueName": "Padiglione Chiaravalle",
-      "neighborhood": "Milano",
-      "address": "Via S. Bernardo, 17, 20139 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/nyvo7q-figure-per-lapparire-di-un-discorso-18th-dec-padiglione-chiaravalle-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Padiglione%20Chiaravalle%20Via%20S.%20Bernardo%2C%2017%2C%2020139%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/explore/tags/padiglionechiaravalle/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
-      "id": "evt-palazzo-reale-brueghel",
-      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
-      "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
-      "startTime": "2026-12-18T16:00:00.000Z",
-      "endTime": "2026-12-18T18:00:00.000Z",
-      "venueName": "Palazzo Reale Milano",
-      "neighborhood": "Piazza del Duomo",
-      "address": "Piazza del Duomo 12, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
-      "category": "mostre",
-      "eventType": "TEMPORARY_EXHIBITION",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
-      "sourceName": "palazzorealemilano.it — Mostra I Brueghel",
-      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "dice-6b0058d8e94b770001411bac",
       "title": "Electronic Beer Fest",
@@ -285,7 +67,7 @@
       "isOutOfTown": false,
       "outOfTownLocation": null,
       "isFree": true,
-      "isSoldOut": false,
+      "isSoldOut": true,
       "priceDetails": "GRATIS",
       "category": "concerti",
       "eventType": "LIVE_CONCERT",
@@ -297,7 +79,7 @@
       "facebookUrl": null,
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+      "availabilityBadge": "SOLD OUT • POSTI ESAURITI"
     },
     {
       "id": "dice-6b2011ed1f80320001dce9e1",
@@ -324,28 +106,6 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
-      "id": "evt-feltrinelli-fondazione",
-      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
-      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
-      "startTime": "2026-12-18T17:30:00.000Z",
-      "endTime": "2026-12-18T19:15:00.000Z",
-      "venueName": "Fondazione Giangiacomo Feltrinelli",
-      "neighborhood": "Porta Volta",
-      "address": "Viale Pasubio 5, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Accesso libero con registrazione",
-      "category": "libri",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
-      "sourceName": "fondazionefeltrinelli.it — Partecipa",
-      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
     },
     {
       "id": "dice-6b212ea8392c8f0001988662",
@@ -1036,26 +796,52 @@
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "description": "Appuntamento gratuito nel Bar di Santeria Toscana 31 (circuito europeo Liveurope): interviste agli artisti emergenti, ascolto nuove uscite, live showcase e vinyl/DJ set (locale cashless).",
+      "id": "evt-biko-live-showcase",
+      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
+      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
       "startTime": "2026-12-18T21:00:00.000Z",
-      "endTime": "2026-12-18T23:30:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Free Entry",
+      "endTime": "2026-12-19T00:00:00.000Z",
+      "venueName": "Biko Milano",
+      "neighborhood": "Naviglio Pavese / Barona",
+      "address": "Via Ettore Ponti 40, Milano",
+      "isFree": false,
+      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
       "category": "concerti",
       "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
+      "sourceName": "zero.eu — ARCI Biko Milano",
+      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
       "instagramUrl": null,
       "facebookUrl": null,
       "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b0ee1afb752e0000127bb88",
+      "title": "SOLOHIT Dj set di Marco Manini",
+      "description": "L'ultimo venerdì prima di Natale in sala blu si canta. Marco Manini, per SOLO HIT pesca dalle hit di tutti i tempi, quelle che al primo ritornello ti fanno alzare la voce insieme a chi hai vicino, anche se fino a un minuto prima non vi conoscevate. N...",
+      "startTime": "2026-12-18T21:30:00.000Z",
+      "endTime": "2026-12-19T01:00:00.000Z",
+      "venueName": "mare culturale urbano - cascina torrette",
+      "neighborhood": "Milano",
+      "address": "Via Quinto Cenni 11, 20147 Milan Milan, Italy, Milano",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/2owlap-solohit-dj-set-di-marco-manini-18th-dec-mare-culturale-urbano-cascina-torrette-milan-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=mare%20culturale%20urbano%20-%20cascina%20torrette%20Via%20Quinto%20Cenni%2011%2C%2020147%20Milan%20Milan%2C%20Italy%2C%20Milano",
+      "instagramUrl": "https://www.instagram.com/explore/tags/mareculturaleurbanocascinatorrette/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
       "id": "dice-6af2e5510ffaf600011456e1",
@@ -1082,6 +868,28 @@
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "evt-tempio-futuro-perduto",
+      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
+      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
+      "startTime": "2026-12-18T22:30:00.000Z",
+      "endTime": "2026-12-19T02:00:00.000Z",
+      "venueName": "Tempio del Futuro Perduto",
+      "neighborhood": "Cenisio / Monumentale",
+      "address": "Via Luigi Nono 9, Milano",
+      "isFree": false,
+      "priceDetails": "Ingresso secondo programmazione serata",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
+      "sourceName": "zero.eu — Tempio del Futuro Perduto",
+      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
     },
     {
       "id": "evt-villa-necchi-fai",
@@ -1194,6 +1002,28 @@
       "origin": "adapter"
     },
     {
+      "id": "evt-torre-branca-sunset",
+      "title": "Rassegna Eventi, Talk & Installazioni Immersive al MEET",
+      "description": "Appuntamento pomeridiano dedicato alla cultura digitale, alle arti generative e alle installazioni immersive nella sede MEET di Porta Venezia.",
+      "startTime": "2026-12-19T15:00:00.000Z",
+      "endTime": "2026-12-19T16:30:00.000Z",
+      "venueName": "MEET Digital Culture Center",
+      "neighborhood": "Porta Venezia / Oberdan",
+      "address": "Viale Vittorio Veneto 2, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso gratuito agli incontri su registrazione",
+      "category": "libri",
+      "eventType": "PUBLIC_TALK",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202+Milano",
+      "sourceName": "meetcenter.it — Tutti gli Eventi",
+      "sourceUrl": "https://www.meetcenter.it/it/tutti-gli-eventi/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
       "id": "evt-hangar-bicocca",
       "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
       "description": "Ingresso gratuito alle mostre temporanee retrospettive di Luciano Fabro e Aki Sasamoto nelle Navate e nello Shed di Pirelli HangarBicocca.",
@@ -1260,6 +1090,54 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b11be3f87ead90001239d90",
+      "title": "Parallel Microclubbing - ep. XII / Zehn b2b Tomahs",
+      "description": "Line up. Fawave Robert di Cosmo Old Kiddo ZEHN B2B TOMAHS (REBUS) \"Il nostro stato emotivo è l'estasi. Il nostro nutrimento è l'amore. La nostra religione è la musica. La nostra politica è nessuna. La nostra società è un utopia (...)\" Vanni Santoni /...",
+      "startTime": "2026-12-19T17:00:00.000Z",
+      "endTime": "2026-12-20T01:00:00.000Z",
+      "venueName": "Bachelite cLab",
+      "neighborhood": "Milano",
+      "address": "Via Vertoiba, 3, 20137 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/qn25y9-parallel-microclubbing-ep-xii-zehn-b2b-tomahs-19th-dec-bachelite-clab-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bachelite%20cLab%20Via%20Vertoiba%2C%203%2C%2020137%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/bacheliteclab/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "description": "Appuntamento aperto nella sede di Via Marsala: gruppi tematici, biblioteca delle donne, sportello d’ascolto e iniziative culturali femministe.",
+      "startTime": "2026-12-19T17:15:00.000Z",
+      "endTime": "2026-12-19T18:55:00.000Z",
+      "venueName": "Casa delle Donne di Milano",
+      "neighborhood": "Garibaldi / Moscova",
+      "address": "Via Marsala 8, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "politica",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20delle%20Donne%20di%20Milano%20Via%20Marsala%208+Milano",
+      "sourceName": "casadonnemilano.it — Calendario Eventi",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
       "id": "evt-feltrinelli-fondazione",
       "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
       "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
@@ -1275,6 +1153,28 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
       "sourceName": "fondazionefeltrinelli.it — Partecipa",
       "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-triennale-design-talk",
+      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
+      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
+      "startTime": "2026-12-19T17:30:00.000Z",
+      "endTime": "2026-12-19T19:05:00.000Z",
+      "venueName": "Triennale Milano",
+      "neighborhood": "Parco Sempione / Cadorna",
+      "address": "Viale Emilio Alemagna 6, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
+      "sourceName": "zero.eu — Triennale di Milano",
+      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
       "instagramUrl": null,
       "facebookUrl": null,
       "isSoldOut": false,
@@ -1414,28 +1314,6 @@
       "origin": "curated"
     },
     {
-      "id": "evt-anteo-anteprima",
-      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
-      "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
-      "startTime": "2026-12-19T19:45:00.000Z",
-      "endTime": "2026-12-19T21:55:00.000Z",
-      "venueName": "Anteo Palazzo del Cinema",
-      "neighborhood": "Brera / Garibaldi",
-      "address": "Piazza Venticinque Aprile 8, Milano",
-      "isFree": false,
-      "priceDetails": "€9,50 Intero / €7,00 Amici del Cinema",
-      "category": "cinema",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anteo%20Palazzo%20del%20Cinema%20Piazza%20Venticinque%20Aprile%208+Milano",
-      "sourceName": "spaziocinema.info — Anteo Milano",
-      "sourceUrl": "https://www.spaziocinema.info/milano",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "evt-mexico-qa",
       "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
       "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
@@ -1500,28 +1378,6 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "adapter"
-    },
-    {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "description": "Appuntamento gratuito nel Bar di Santeria Toscana 31 (circuito europeo Liveurope): interviste agli artisti emergenti, ascolto nuove uscite, live showcase e vinyl/DJ set (locale cashless).",
-      "startTime": "2026-12-19T21:00:00.000Z",
-      "endTime": "2026-12-19T23:30:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Free Entry",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
     },
     {
       "id": "evt-biko-live-showcase",
@@ -1654,6 +1510,138 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "evt-torre-branca-sunset",
+      "title": "Rassegna Eventi, Talk & Installazioni Immersive al MEET",
+      "description": "Appuntamento pomeridiano dedicato alla cultura digitale, alle arti generative e alle installazioni immersive nella sede MEET di Porta Venezia.",
+      "startTime": "2026-12-20T15:00:00.000Z",
+      "endTime": "2026-12-20T16:30:00.000Z",
+      "venueName": "MEET Digital Culture Center",
+      "neighborhood": "Porta Venezia / Oberdan",
+      "address": "Viale Vittorio Veneto 2, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso gratuito agli incontri su registrazione",
+      "category": "libri",
+      "eventType": "PUBLIC_TALK",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202+Milano",
+      "sourceName": "meetcenter.it — Tutti gli Eventi",
+      "sourceUrl": "https://www.meetcenter.it/it/tutti-gli-eventi/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-hangar-bicocca",
+      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
+      "description": "Ingresso gratuito alle mostre temporanee retrospettive di Luciano Fabro e Aki Sasamoto nelle Navate e nello Shed di Pirelli HangarBicocca.",
+      "startTime": "2026-12-20T15:30:00.000Z",
+      "endTime": "2026-12-20T18:00:00.000Z",
+      "venueName": "Pirelli HangarBicocca",
+      "neighborhood": "Bicocca",
+      "address": "Via Chiese 2, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso gratuito su prenotazione",
+      "category": "mostre",
+      "eventType": "TEMPORARY_EXHIBITION",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pirelli%20HangarBicocca%20Via%20Chiese%202+Milano",
+      "sourceName": "pirellihangarbicocca.org — Mostra Luciano Fabro",
+      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-palazzo-reale-brueghel",
+      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
+      "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
+      "startTime": "2026-12-20T16:00:00.000Z",
+      "endTime": "2026-12-20T18:00:00.000Z",
+      "venueName": "Palazzo Reale Milano",
+      "neighborhood": "Piazza del Duomo",
+      "address": "Piazza del Duomo 12, Milano",
+      "isFree": false,
+      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
+      "category": "mostre",
+      "eventType": "TEMPORARY_EXHIBITION",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
+      "sourceName": "palazzorealemilano.it — Mostra I Brueghel",
+      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "description": "Appuntamento aperto nella sede di Via Marsala: gruppi tematici, biblioteca delle donne, sportello d’ascolto e iniziative culturali femministe.",
+      "startTime": "2026-12-20T17:15:00.000Z",
+      "endTime": "2026-12-20T18:55:00.000Z",
+      "venueName": "Casa delle Donne di Milano",
+      "neighborhood": "Garibaldi / Moscova",
+      "address": "Via Marsala 8, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "politica",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20delle%20Donne%20di%20Milano%20Via%20Marsala%208+Milano",
+      "sourceName": "casadonnemilano.it — Calendario Eventi",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-feltrinelli-fondazione",
+      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
+      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
+      "startTime": "2026-12-20T17:30:00.000Z",
+      "endTime": "2026-12-20T19:15:00.000Z",
+      "venueName": "Fondazione Giangiacomo Feltrinelli",
+      "neighborhood": "Porta Volta",
+      "address": "Viale Pasubio 5, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Accesso libero con registrazione",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
+      "sourceName": "fondazionefeltrinelli.it — Partecipa",
+      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-triennale-design-talk",
+      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
+      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
+      "startTime": "2026-12-20T17:30:00.000Z",
+      "endTime": "2026-12-20T19:05:00.000Z",
+      "venueName": "Triennale Milano",
+      "neighborhood": "Parco Sempione / Cadorna",
+      "address": "Viale Emilio Alemagna 6, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
+      "sourceName": "zero.eu — Triennale di Milano",
+      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1712,72 +1700,6 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-gam-pellizza-volpedo",
-      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
-      "venueName": "GAM — Galleria d’Arte Moderna",
-      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-fondazione-prada-torre",
-      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
-      "venueName": "Fondazione Prada",
-      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-mudec-dialogo-arti",
-      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
-      "venueName": "MUDEC — Museo delle Culture",
-      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "venueName": "Casa delle Donne di Milano",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-triennale-design-talk",
-      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
-      "venueName": "Triennale Milano",
-      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
       "id": "evt-elfo-puccini-contemp",
       "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
       "venueName": "Teatro Elfo Puccini",
@@ -1786,7 +1708,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1797,7 +1719,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1808,18 +1730,18 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
-      "id": "evt-biko-live-showcase",
-      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
-      "venueName": "Biko Milano",
-      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
+      "id": "evt-santeria-listening",
+      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
+      "venueName": "Santeria Toscana 31",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
       "verdict": "REJECTED_UNFAITHFUL_LINK",
       "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, party su 7)."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1830,18 +1752,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-tempio-futuro-perduto",
-      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
-      "venueName": "Tempio del Futuro Perduto",
-      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1852,7 +1763,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1863,7 +1774,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1874,7 +1785,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1883,31 +1794,20 @@
       "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
       "verdict": "REJECTED_UNFAITHFUL_LINK",
       "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: fetch failed"
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "venueName": "Casa delle Donne di Milano",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
-    },
-    {
-      "id": "evt-triennale-design-talk",
-      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
-      "venueName": "Triennale Milano",
-      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
+      "id": "evt-verso-talk",
+      "title": "Appuntamenti in Libreria: Presentazione Editoriale & Dialogo con gli Autori",
+      "venueName": "Libreria Verso",
+      "sourceUrl": "http://www.libreriaverso.com/appuntamenti/",
       "verdict": "REJECTED_UNFAITHFUL_LINK",
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1918,7 +1818,18 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-anteo-anteprima",
+      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
+      "venueName": "Anteo Palazzo del Cinema",
+      "sourceUrl": "https://www.spaziocinema.info/milano",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1929,7 +1840,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1940,7 +1851,18 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-santeria-listening",
+      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
+      "venueName": "Santeria Toscana 31",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, party su 7)."
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1951,7 +1873,62 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-18T10:53:21.377Z"
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-gam-pellizza-volpedo",
+      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
+      "venueName": "GAM — Galleria d’Arte Moderna",
+      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-fondazione-prada-torre",
+      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
+      "venueName": "Fondazione Prada",
+      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-mudec-dialogo-arti",
+      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
+      "venueName": "MUDEC — Museo delle Culture",
+      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "venueName": "Camera del Lavoro di Milano",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
+    },
+    {
+      "id": "evt-verso-talk",
+      "title": "Appuntamenti in Libreria: Presentazione Editoriale & Dialogo con gli Autori",
+      "venueName": "Libreria Verso",
+      "sourceUrl": "http://www.libreriaverso.com/appuntamenti/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-18T17:59:34.870Z"
     }
   ]
 }
