@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:56:02.871Z",
+  "generatedAt": "2026-12-26T22:32:20.873Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,25 +7,25 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-26T17:56:02.871Z",
+      "checkedAt": "2026-12-26T22:32:20.873Z",
       "status": "ok",
-      "found": 18,
-      "published": 18
+      "found": 14,
+      "published": 14
     },
     {
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-26T17:56:02.871Z",
+      "checkedAt": "2026-12-26T22:32:20.873Z",
       "status": "ok",
-      "found": 18,
-      "published": 6
+      "found": 16,
+      "published": 4
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-26T17:56:02.871Z",
+      "checkedAt": "2026-12-26T22:32:20.873Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-26",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-26T17:56:02.871Z",
+      "checkedAt": "2026-12-26T22:32:20.873Z",
       "status": "ok",
       "found": 8,
       "published": 0
@@ -44,441 +44,17 @@
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 38,
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     }
   ],
   "stats": {
-    "approvedCount": 62,
-    "adapterEvents": 6,
+    "approvedCount": 56,
+    "adapterEvents": 4,
     "curatedEvents": 38,
-    "soldOutWithBadgeCount": 1,
+    "soldOutWithBadgeCount": 0,
     "rejectedCount": 24
   },
   "verifiedEvents": [
-    {
-      "id": "cinemino-20261226-1900-i-swear-pi-forte-di-me",
-      "title": "I Swear - È più forte di me",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
-      "startTime": "2026-12-26T18:00:00.000Z",
-      "endTime": "2026-12-26T19:40:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "dice-6b2a3c03f3cf4d0001cab8f7",
-      "title": "Club Kid",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-26T18:20:00.000Z",
-      "endTime": "2026-12-26T20:30:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/2ow8do-club-kid-26th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-piccolo-strehler",
-      "title": "Stagione Piccolo Teatro Strehler — Spettacolo Serale in Largo Greppi",
-      "description": "Programmazione di prosa e regia internazionale sul palcoscenico progettato da Marco Zanuso a due passi da Lanza/Brera.",
-      "startTime": "2026-12-26T18:30:00.000Z",
-      "endTime": "2026-12-26T20:45:00.000Z",
-      "venueName": "Piccolo Teatro Strehler",
-      "neighborhood": "Lanza / Brera",
-      "address": "Largo Greppi 1, Milano",
-      "isFree": false,
-      "priceDetails": "€22,00 Platea / €16,00 Balconata",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccolo%20Teatro%20Strehler%20Largo%20Greppi%201+Milano",
-      "sourceName": "piccoloteatro.org — Teatro Strehler",
-      "sourceUrl": "https://www.piccoloteatro.org/it/theaters/piccolo-teatro-strehler",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-parenti-bagni",
-      "title": "Sinfonia di un incontro (con Milena Vukotic) & Cartellone Sala Grande",
-      "description": "In scena al Teatro Franco Parenti di Via Pier Lombardo: \"Sinfonia di un incontro\" con Milena Vukotic e gli spettacoli del cartellone serale.",
-      "startTime": "2026-12-26T19:30:00.000Z",
-      "endTime": "2026-12-26T21:20:00.000Z",
-      "venueName": "Teatro Franco Parenti",
-      "neighborhood": "Porta Romana",
-      "address": "Via Pier Lombardo 14, Milano",
-      "isFree": false,
-      "priceDetails": "€18,00 - €28,00 (Convenzione Invito a Teatro)",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Franco%20Parenti%20Via%20Pier%20Lombardo%2014+Milano",
-      "sourceName": "teatrofrancoparenti.it — Cartellone",
-      "sourceUrl": "https://teatrofrancoparenti.it/cartellone/spettacoli-teatro-milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-vivimilano-teatro-carcano",
-      "title": "Stagione Teatrale & Spettacolo Serale al Teatro Carcano — ViviMilano Corriere",
-      "description": "La selezione spettacoli di ViviMilano Corriere della Sera sul palcoscenico del Teatro Carcano di Corso di Porta Romana: prosa d’autore e produzioni contemporanee.",
-      "startTime": "2026-12-26T19:30:00.000Z",
-      "endTime": "2026-12-26T21:30:00.000Z",
-      "venueName": "Teatro Carcano",
-      "neighborhood": "Porta Romana",
-      "address": "Corso di Porta Romana 63, Milano",
-      "isFree": false,
-      "priceDetails": "€18,00 - €38,00 Biglietteria Carcano / ViviMilano",
-      "category": "teatro",
-      "eventType": "THEATER_PERFORMANCE",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Carcano%20Corso%20di%20Porta%20Romana%2063+Milano",
-      "sourceName": "vivimilano.corriere.it — Agenda Eventi",
-      "sourceUrl": "https://vivimilano.corriere.it/cosa-fare/teatro/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-manzoni-prosa",
-      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
-      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
-      "startTime": "2026-12-26T19:45:00.000Z",
-      "endTime": "2026-12-26T21:45:00.000Z",
-      "venueName": "Teatro Manzoni",
-      "neighborhood": "Quadrilatero / Montenapoleone",
-      "address": "Via Manzoni 42, Milano",
-      "isFree": false,
-      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
-      "sourceName": "teatromanzoni.it — Programma",
-      "sourceUrl": "https://www.teatromanzoni.it/programma/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-anteo-anteprima",
-      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
-      "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
-      "startTime": "2026-12-26T19:45:00.000Z",
-      "endTime": "2026-12-26T21:55:00.000Z",
-      "venueName": "Anteo Palazzo del Cinema",
-      "neighborhood": "Brera / Garibaldi",
-      "address": "Piazza Venticinque Aprile 8, Milano",
-      "isFree": false,
-      "priceDetails": "€9,50 Intero / €7,00 Amici del Cinema",
-      "category": "cinema",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anteo%20Palazzo%20del%20Cinema%20Piazza%20Venticinque%20Aprile%208+Milano",
-      "sourceName": "spaziocinema.info — Anteo Milano",
-      "sourceUrl": "https://www.spaziocinema.info/milano",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b2975b452b8330001769a88",
-      "title": "hi-fi électronique for sinners",
-      "description": "this saturday, our weekly rendez-vous électronique takes a darker turn four hours of underground electronic selection and signature cocktails from 9pm to 1am via ascanio sforza 47, milan table reservations: bar@lostidentity.it",
-      "startTime": "2026-12-26T20:00:00.000Z",
-      "endTime": "2026-12-27T00:00:00.000Z",
-      "venueName": "Lost Bar",
-      "neighborhood": "Milano",
-      "address": "Via Ascanio Sforza 47, 20136 Milano città metropolitana di Milano, Italia",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/lq89al-hi-fi-lectronique-for-sinners-26th-dec-lost-bar-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lost%20Bar%20Via%20Ascanio%20Sforza%2047%2C%2020136%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
-      "instagramUrl": "https://www.instagram.com/explore/tags/lostbar/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
-      "id": "dice-6b009993e94b7700017ee02a",
-      "title": "FORSE PERCHÉ SON VIVO",
-      "description": "FORSE PERCHÉ SON VIVO - parole e canzoni di Francesco Guccini. con Charlie Cinelli, Lorenzo Monguzzi e Alessandro Sipolo. FORSE PERCHÉ SON VIVO è un concerto-racconto dedicato a Francesco Guccini, le cui canzoni, fatte di storie di vita e amicizia, p...",
-      "startTime": "2026-12-26T20:00:00.000Z",
-      "endTime": "2026-12-27T00:00:00.000Z",
-      "venueName": "Bloom",
-      "neighborhood": "Milano",
-      "address": "Via Eugenio Curiel, 39, 20883 Mezzago MB, Italy, Milano",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": true,
-      "priceDetails": "€19.08",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/ekgyx6-forse-perch-son-vivo-26th-dec-bloom-mezzago-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bloom%20Via%20Eugenio%20Curiel%2C%2039%2C%2020883%20Mezzago%20MB%2C%20Italy%2C%20Milano",
-      "instagramUrl": "https://www.instagram.com/explore/tags/bloom/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "SOLD OUT • POSTI ESAURITI"
-    },
-    {
-      "id": "dice-6b24fbf06f747400015955b6",
-      "title": "Tombolata di natale",
-      "description": "Dimenticatevi le tombolate silenziose in sala parrocchiale, i conflitti e le sottotrame del Mercante in Fiera in famiglia, i cesti natalizi pieni di torroni industriali: al Circolo arriva la Tombolata di Natale, una serata di gioco comunitario, anedd...",
-      "startTime": "2026-12-26T20:00:00.000Z",
-      "endTime": "2026-12-27T00:00:00.000Z",
-      "venueName": "Circolo Gagarin",
-      "neighborhood": "Varese & Busto Arsizio",
-      "address": "Via Luigi Galvani, 2, 21052 Busto Arsizio VA, Italy",
-      "isOutOfTown": true,
-      "outOfTownLocation": "Varese & Busto Arsizio",
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/yyonpp-tombolata-di-natale-26th-dec-circolo-gagarin-busto-arsizio-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Circolo%20Gagarin%20Varese%20%26%20Busto%20Arsizio",
-      "instagramUrl": "https://www.instagram.com/explore/tags/circologagarin/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
-      "id": "evt-mexico-qa",
-      "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
-      "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
-      "startTime": "2026-12-26T20:00:00.000Z",
-      "endTime": "2026-12-26T22:05:00.000Z",
-      "venueName": "Cinema Mexico",
-      "neighborhood": "Zona Solari / Via Savona",
-      "address": "Via Savona 57, Milano",
-      "isFree": false,
-      "priceDetails": "€7,50 Intero / €6,00 Ridotto",
-      "category": "cinema",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Mexico%20Via%20Savona%2057+Milano",
-      "sourceName": "milanocinema.com — Cinema Mexico",
-      "sourceUrl": "https://milanocinema.com/cinema/mexico",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-santeria-live-teatro",
-      "title": "Mauro Ermanno Giovanardi — \"E poi scegliere con cura le parole\" Live & Spettacoli Teatro",
-      "description": "Live sul palco del Teatro di Santeria Toscana 31 in Viale Toscana: Mauro Ermanno Giovanardi presenta il nuovo album \"E poi scegliere con cura le parole\" tra racconti e canzoni.",
-      "startTime": "2026-12-26T20:00:00.000Z",
-      "endTime": "2026-12-26T22:00:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su santeria.milano.it / Ticketone / DICE",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b2a3c334f63d00001df352b",
-      "title": "I swear",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-26T20:30:00.000Z",
-      "endTime": "2026-12-26T22:30:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/m2x3qv-i-swear-26th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "cinemino-20261226-2130-il-caso-marie-claire",
-      "title": "Il Caso Marie-Claire",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
-      "startTime": "2026-12-26T20:30:00.000Z",
-      "endTime": "2026-12-26T22:10:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "dice-6b22cb94821f930001b8be5b",
-      "title": "Il Dopo Natale del Bache // Post Xmas party",
-      "description": "Sopravvissuti al Natale? Bene, ora si passa al peggio. Il 26 dicembre il giorno dopo le abbuffate, i parenti che chiedono \"allora, com'è il lavoro?\" e le frasi fatte sulle feste ha bisogno di una colonna sonora all'altezza. E chi meglio del Depo, sto...",
-      "startTime": "2026-12-26T21:00:00.000Z",
-      "endTime": "2026-12-27T02:00:00.000Z",
-      "venueName": "Bachelite cLab",
-      "neighborhood": "Milano",
-      "address": "Via Vertoiba, 3, 20137 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/qn2adp-il-dopo-natale-del-bache-post-xmas-party-26th-dec-bachelite-clab-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bachelite%20cLab%20Via%20Vertoiba%2C%203%2C%2020137%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/bacheliteclab/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
-      "id": "dice-6b1958c14db20000013ebb0e",
-      "title": "Video Killed The Radio Star",
-      "description": "Il nostro 80’s Party torna più nostalgico che mai, con dj set e videoclip originali per ritrovare quella musica, quelle immagini e un po’ di quell’atmosfera lì. Ci vediamo sotto lo schermo… e magari riesumate anche quel vecchio bomber dall’armadio! \ud83d...",
-      "startTime": "2026-12-26T21:00:00.000Z",
-      "endTime": "2026-12-27T01:00:00.000Z",
-      "venueName": "Daste",
-      "neighborhood": "Bergamo",
-      "address": "Via Daste e Spalenga, 13, 24125 Bergamo BG, Italy",
-      "isOutOfTown": true,
-      "outOfTownLocation": "Bergamo",
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€11.00",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/r3yx5w-video-killed-the-radio-star-26th-dec-daste-bergamo-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daste%20Bergamo",
-      "instagramUrl": "https://www.instagram.com/explore/tags/daste/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "description": "Appuntamento gratuito nel Bar di Santeria Toscana 31 (circuito europeo Liveurope): interviste agli artisti emergenti, ascolto nuove uscite, live showcase e vinyl/DJ set (locale cashless).",
-      "startTime": "2026-12-26T21:00:00.000Z",
-      "endTime": "2026-12-26T23:30:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Free Entry",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-biko-live-showcase",
-      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
-      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
-      "startTime": "2026-12-26T21:00:00.000Z",
-      "endTime": "2026-12-27T00:00:00.000Z",
-      "venueName": "Biko Milano",
-      "neighborhood": "Naviglio Pavese / Barona",
-      "address": "Via Ettore Ponti 40, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
-      "sourceName": "zero.eu — ARCI Biko Milano",
-      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "dice-6b2006023e8f3600010fd911",
       "title": "ALTERNATIVE XMAS PARTY / Black Hole Milano",
@@ -584,28 +160,6 @@
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
-      "id": "evt-tempio-futuro-perduto",
-      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
-      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
-      "startTime": "2026-12-26T22:30:00.000Z",
-      "endTime": "2026-12-27T02:00:00.000Z",
-      "venueName": "Tempio del Futuro Perduto",
-      "neighborhood": "Cenisio / Monumentale",
-      "address": "Via Luigi Nono 9, Milano",
-      "isFree": false,
-      "priceDetails": "Ingresso secondo programmazione serata",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
-      "sourceName": "zero.eu — Tempio del Futuro Perduto",
-      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
       "id": "dice-6b210f2868cf1600015bfda2",
       "title": "Nosleep \" Christmas edition \"",
       "description": "No Sleep — Prima data del format meneghino a Spazio Diaz · Milano Il format meneghino No Sleep sbarca a Spazio Diaz per la sua prima data dedicata alla tech house. Energia alta, bassi profondi e la community di sempre, pronti a non dormire. Line-up...",
@@ -618,7 +172,7 @@
       "outOfTownLocation": null,
       "isFree": false,
       "isSoldOut": false,
-      "priceDetails": "€11.30",
+      "priceDetails": "€16.95",
       "category": "concerti",
       "eventType": "LIVE_CONCERT",
       "source": "DICE",
@@ -1030,6 +584,32 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b2a3ed7707f5900011c9db9",
+      "title": "Fjord",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-27T18:00:00.000Z",
+      "endTime": "2026-12-27T20:30:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/aavp97-fjord-27th-dec-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
       "id": "cinemino-20261227-1900-il-caso-marie-claire",
       "title": "Il Caso Marie-Claire",
       "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
@@ -1072,6 +652,32 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b119f24ac203b0001f98c0b",
+      "title": "La Metallata di Natale w/ Blak Saagan, Hyperwülff, Rise Above Dead & Mangiafuoco",
+      "description": "Per accedere agli eventi in questo locale è necessaria la tessera ARCI. Per aderire ad ARCI visita il sito https://www.circolomagnolia.it/tessera-arci/ ARCI membership card is required to access the events in this venue, check the website for more in...",
+      "startTime": "2026-12-27T19:00:00.000Z",
+      "endTime": "2026-12-27T22:30:00.000Z",
+      "venueName": "Circolo Magnolia (Indoor)",
+      "neighborhood": "Milano",
+      "address": "Via Circonvallazione Idroscalo, 41, 20090 Novegro-Tregarezzo MI, Italy, Milano",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€10.00",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/kx6x5l-la-metallata-di-natale-w-blak-saagan-hyperwlff-rise-above-dead-mangiafuoco-27th-dec-circolo-magnolia-indoor-segrate-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Circolo%20Magnolia%20(Indoor)%20Via%20Circonvallazione%20Idroscalo%2C%2041%2C%2020090%20Novegro-Tregarezzo%20MI%2C%20Italy%2C%20Milano",
+      "instagramUrl": "https://www.instagram.com/circolomagnolia/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
       "id": "evt-parenti-bagni",
@@ -1226,6 +832,32 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b2a3f8b253a5e000131e8fc",
+      "title": "Club Kid",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-27T20:40:00.000Z",
+      "endTime": "2026-12-27T22:45:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/bvb8wx-club-kid-27th-dec-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
       "id": "evt-santeria-listening",
@@ -1490,6 +1122,226 @@
       "isSoldOut": false,
       "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
       "origin": "curated"
+    },
+    {
+      "id": "evt-piccolo-strehler",
+      "title": "Stagione Piccolo Teatro Strehler — Spettacolo Serale in Largo Greppi",
+      "description": "Programmazione di prosa e regia internazionale sul palcoscenico progettato da Marco Zanuso a due passi da Lanza/Brera.",
+      "startTime": "2026-12-28T18:30:00.000Z",
+      "endTime": "2026-12-28T20:45:00.000Z",
+      "venueName": "Piccolo Teatro Strehler",
+      "neighborhood": "Lanza / Brera",
+      "address": "Largo Greppi 1, Milano",
+      "isFree": false,
+      "priceDetails": "€22,00 Platea / €16,00 Balconata",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccolo%20Teatro%20Strehler%20Largo%20Greppi%201+Milano",
+      "sourceName": "piccoloteatro.org — Teatro Strehler",
+      "sourceUrl": "https://www.piccoloteatro.org/it/theaters/piccolo-teatro-strehler",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-parenti-bagni",
+      "title": "Sinfonia di un incontro (con Milena Vukotic) & Cartellone Sala Grande",
+      "description": "In scena al Teatro Franco Parenti di Via Pier Lombardo: \"Sinfonia di un incontro\" con Milena Vukotic e gli spettacoli del cartellone serale.",
+      "startTime": "2026-12-28T19:30:00.000Z",
+      "endTime": "2026-12-28T21:20:00.000Z",
+      "venueName": "Teatro Franco Parenti",
+      "neighborhood": "Porta Romana",
+      "address": "Via Pier Lombardo 14, Milano",
+      "isFree": false,
+      "priceDetails": "€18,00 - €28,00 (Convenzione Invito a Teatro)",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Franco%20Parenti%20Via%20Pier%20Lombardo%2014+Milano",
+      "sourceName": "teatrofrancoparenti.it — Cartellone",
+      "sourceUrl": "https://teatrofrancoparenti.it/cartellone/spettacoli-teatro-milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-vivimilano-teatro-carcano",
+      "title": "Stagione Teatrale & Spettacolo Serale al Teatro Carcano — ViviMilano Corriere",
+      "description": "La selezione spettacoli di ViviMilano Corriere della Sera sul palcoscenico del Teatro Carcano di Corso di Porta Romana: prosa d’autore e produzioni contemporanee.",
+      "startTime": "2026-12-28T19:30:00.000Z",
+      "endTime": "2026-12-28T21:30:00.000Z",
+      "venueName": "Teatro Carcano",
+      "neighborhood": "Porta Romana",
+      "address": "Corso di Porta Romana 63, Milano",
+      "isFree": false,
+      "priceDetails": "€18,00 - €38,00 Biglietteria Carcano / ViviMilano",
+      "category": "teatro",
+      "eventType": "THEATER_PERFORMANCE",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Carcano%20Corso%20di%20Porta%20Romana%2063+Milano",
+      "sourceName": "vivimilano.corriere.it — Agenda Eventi",
+      "sourceUrl": "https://vivimilano.corriere.it/cosa-fare/teatro/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-manzoni-prosa",
+      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
+      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
+      "startTime": "2026-12-28T19:45:00.000Z",
+      "endTime": "2026-12-28T21:45:00.000Z",
+      "venueName": "Teatro Manzoni",
+      "neighborhood": "Quadrilatero / Montenapoleone",
+      "address": "Via Manzoni 42, Milano",
+      "isFree": false,
+      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
+      "sourceName": "teatromanzoni.it — Programma",
+      "sourceUrl": "https://www.teatromanzoni.it/programma/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-anteo-anteprima",
+      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
+      "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
+      "startTime": "2026-12-28T19:45:00.000Z",
+      "endTime": "2026-12-28T21:55:00.000Z",
+      "venueName": "Anteo Palazzo del Cinema",
+      "neighborhood": "Brera / Garibaldi",
+      "address": "Piazza Venticinque Aprile 8, Milano",
+      "isFree": false,
+      "priceDetails": "€9,50 Intero / €7,00 Amici del Cinema",
+      "category": "cinema",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anteo%20Palazzo%20del%20Cinema%20Piazza%20Venticinque%20Aprile%208+Milano",
+      "sourceName": "spaziocinema.info — Anteo Milano",
+      "sourceUrl": "https://www.spaziocinema.info/milano",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-mexico-qa",
+      "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
+      "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
+      "startTime": "2026-12-28T20:00:00.000Z",
+      "endTime": "2026-12-28T22:05:00.000Z",
+      "venueName": "Cinema Mexico",
+      "neighborhood": "Zona Solari / Via Savona",
+      "address": "Via Savona 57, Milano",
+      "isFree": false,
+      "priceDetails": "€7,50 Intero / €6,00 Ridotto",
+      "category": "cinema",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Mexico%20Via%20Savona%2057+Milano",
+      "sourceName": "milanocinema.com — Cinema Mexico",
+      "sourceUrl": "https://milanocinema.com/cinema/mexico",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-santeria-live-teatro",
+      "title": "Mauro Ermanno Giovanardi — \"E poi scegliere con cura le parole\" Live & Spettacoli Teatro",
+      "description": "Live sul palco del Teatro di Santeria Toscana 31 in Viale Toscana: Mauro Ermanno Giovanardi presenta il nuovo album \"E poi scegliere con cura le parole\" tra racconti e canzoni.",
+      "startTime": "2026-12-28T20:00:00.000Z",
+      "endTime": "2026-12-28T22:00:00.000Z",
+      "venueName": "Santeria Toscana 31",
+      "neighborhood": "Viale Toscana / Bocconi",
+      "address": "Viale Toscana 31, Milano",
+      "isFree": false,
+      "priceDetails": "Biglietti su santeria.milano.it / Ticketone / DICE",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
+      "sourceName": "santeria.milano.it — Eventi",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-santeria-listening",
+      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
+      "description": "Appuntamento gratuito nel Bar di Santeria Toscana 31 (circuito europeo Liveurope): interviste agli artisti emergenti, ascolto nuove uscite, live showcase e vinyl/DJ set (locale cashless).",
+      "startTime": "2026-12-28T21:00:00.000Z",
+      "endTime": "2026-12-28T23:30:00.000Z",
+      "venueName": "Santeria Toscana 31",
+      "neighborhood": "Viale Toscana / Bocconi",
+      "address": "Viale Toscana 31, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Free Entry",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
+      "sourceName": "santeria.milano.it — Eventi",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-biko-live-showcase",
+      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
+      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
+      "startTime": "2026-12-28T21:00:00.000Z",
+      "endTime": "2026-12-29T00:00:00.000Z",
+      "venueName": "Biko Milano",
+      "neighborhood": "Naviglio Pavese / Barona",
+      "address": "Via Ettore Ponti 40, Milano",
+      "isFree": false,
+      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
+      "sourceName": "zero.eu — ARCI Biko Milano",
+      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-tempio-futuro-perduto",
+      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
+      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
+      "startTime": "2026-12-28T22:30:00.000Z",
+      "endTime": "2026-12-29T02:00:00.000Z",
+      "venueName": "Tempio del Futuro Perduto",
+      "neighborhood": "Cenisio / Monumentale",
+      "address": "Via Luigi Nono 9, Milano",
+      "isFree": false,
+      "priceDetails": "Ingresso secondo programmazione serata",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
+      "sourceName": "zero.eu — Tempio del Futuro Perduto",
+      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1548,61 +1400,6 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-base-vernissage",
-      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
-      "venueName": "BASE Milano",
-      "sourceUrl": "https://base.milano.it/agenda/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
-    },
-    {
-      "id": "evt-elfo-puccini-contemp",
-      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
-      "venueName": "Teatro Elfo Puccini",
-      "sourceUrl": "https://www.elfo.org/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
-      ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
-    },
-    {
-      "id": "evt-blue-note-jazz",
-      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
-      "venueName": "Blue Note Milano",
-      "sourceUrl": "https://www.bluenotemilano.com/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
-      ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
-    },
-    {
-      "id": "evt-vivimilano-cinema-rassegna",
-      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
-      "venueName": "Cineteca Milano Arlecchino",
-      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
-      ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
-    },
-    {
-      "id": "evt-magnolia-clubnight",
-      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
-      "venueName": "Circolo Magnolia",
-      "sourceUrl": "https://www.circolomagnolia.it/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
-      ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
-    },
-    {
       "id": "evt-gam-pellizza-volpedo",
       "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
       "venueName": "GAM — Galleria d’Arte Moderna",
@@ -1611,7 +1408,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1622,7 +1419,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1633,7 +1430,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1644,7 +1441,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1655,7 +1452,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-base-vernissage",
@@ -1666,7 +1463,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1677,7 +1474,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1688,7 +1485,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1699,7 +1496,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1710,7 +1507,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1721,7 +1518,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1732,7 +1529,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1743,7 +1540,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1754,7 +1551,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1765,7 +1562,62 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-26T17:56:02.871Z"
+      "checkedAt": "2026-12-26T22:32:20.873Z"
+    },
+    {
+      "id": "evt-base-vernissage",
+      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
+      "venueName": "BASE Milano",
+      "sourceUrl": "https://base.milano.it/agenda/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-26T22:32:20.873Z"
+    },
+    {
+      "id": "evt-elfo-puccini-contemp",
+      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
+      "venueName": "Teatro Elfo Puccini",
+      "sourceUrl": "https://www.elfo.org/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
+      ],
+      "checkedAt": "2026-12-26T22:32:20.873Z"
+    },
+    {
+      "id": "evt-blue-note-jazz",
+      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
+      "venueName": "Blue Note Milano",
+      "sourceUrl": "https://www.bluenotemilano.com/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
+      ],
+      "checkedAt": "2026-12-26T22:32:20.873Z"
+    },
+    {
+      "id": "evt-vivimilano-cinema-rassegna",
+      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
+      "venueName": "Cineteca Milano Arlecchino",
+      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
+      ],
+      "checkedAt": "2026-12-26T22:32:20.873Z"
+    },
+    {
+      "id": "evt-magnolia-clubnight",
+      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
+      "venueName": "Circolo Magnolia",
+      "sourceUrl": "https://www.circolomagnolia.it/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+      ],
+      "checkedAt": "2026-12-26T22:32:20.873Z"
     }
   ]
 }
