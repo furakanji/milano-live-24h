@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:13:11.720Z",
+  "generatedAt": "2026-12-29T02:06:46.826Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,7 +7,7 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-28T23:13:11.720Z",
+      "checkedAt": "2026-12-29T02:06:46.826Z",
       "status": "ok",
       "found": 8,
       "published": 8
@@ -16,16 +16,16 @@
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-28T23:13:11.720Z",
+      "checkedAt": "2026-12-29T02:06:46.826Z",
       "status": "ok",
-      "found": 8,
-      "published": 4
+      "found": 35,
+      "published": 5
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-28T23:13:11.720Z",
+      "checkedAt": "2026-12-29T02:06:46.826Z",
       "status": "error",
       "error": "HTTP 403 per 2026-12-29",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-28T23:13:11.720Z",
+      "checkedAt": "2026-12-29T02:06:46.826Z",
       "status": "ok",
       "found": 8,
       "published": 0
@@ -44,12 +44,12 @@
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 40,
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     }
   ],
   "stats": {
-    "approvedCount": 52,
-    "adapterEvents": 4,
+    "approvedCount": 53,
+    "adapterEvents": 5,
     "curatedEvents": 40,
     "soldOutWithBadgeCount": 0,
     "rejectedCount": 24
@@ -902,6 +902,28 @@
       "origin": "curated"
     },
     {
+      "id": "cinemino-20261230-1430-il-caso-marie-claire",
+      "title": "Il Caso Marie-Claire",
+      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA • Cinebau (ammessi i cani).",
+      "startTime": "2026-12-30T13:30:00.000Z",
+      "endTime": "2026-12-30T15:10:00.000Z",
+      "venueName": "Il Cinemino",
+      "neighborhood": "Porta Romana / Via Seneca",
+      "address": "Via Seneca 6, Milano",
+      "isFree": false,
+      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
+      "category": "cinema",
+      "eventType": "CINEMA_SCREENING",
+      "sourceName": "ilcinemino.it/programmazione",
+      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "adapter"
+    },
+    {
       "id": "evt-torre-branca-sunset",
       "title": "Rassegna Eventi, Talk & Installazioni Immersive al MEET",
       "description": "Appuntamento pomeridiano dedicato alla cultura digitale, alle arti generative e alle installazioni immersive nella sede MEET di Porta Venezia.",
@@ -1296,7 +1318,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1307,7 +1329,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1318,7 +1340,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1329,7 +1351,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1340,7 +1362,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-base-vernissage",
@@ -1351,7 +1373,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1362,7 +1384,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1373,7 +1395,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1384,7 +1406,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1395,7 +1417,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1406,7 +1428,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1417,7 +1439,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1428,7 +1450,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1439,7 +1461,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -1450,7 +1472,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-base-vernissage",
@@ -1461,7 +1483,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1472,7 +1494,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1483,7 +1505,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1494,7 +1516,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1505,7 +1527,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2026-12-28T23:13:11.720Z"
+      "checkedAt": "2026-12-29T02:06:46.826Z"
     }
   ]
 }
