@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:05:40.607Z",
+  "generatedAt": "2026-12-31T00:13:20.393Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,16 +7,16 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2026-12-30T20:05:40.607Z",
+      "checkedAt": "2026-12-31T00:13:20.393Z",
       "status": "ok",
-      "found": 15,
-      "published": 14
+      "found": 24,
+      "published": 21
     },
     {
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2026-12-30T20:05:40.607Z",
+      "checkedAt": "2026-12-31T00:13:20.393Z",
       "status": "ok",
       "found": 27,
       "published": 4
@@ -25,16 +25,16 @@
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2026-12-30T20:05:40.607Z",
+      "checkedAt": "2026-12-31T00:13:20.393Z",
       "status": "error",
-      "error": "HTTP 403 per 2026-12-30",
+      "error": "HTTP 403 per 2026-12-31",
       "published": 0
     },
     {
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2026-12-30T20:05:40.607Z",
+      "checkedAt": "2026-12-31T00:13:20.393Z",
       "status": "ok",
       "found": 13,
       "published": 0
@@ -44,87 +44,17 @@
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
       "published": 40,
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     }
   ],
   "stats": {
-    "approvedCount": 58,
+    "approvedCount": 65,
     "adapterEvents": 4,
     "curatedEvents": 40,
     "soldOutWithBadgeCount": 0,
-    "rejectedCount": 25
+    "rejectedCount": 27
   },
   "verifiedEvents": [
-    {
-      "id": "dice-6b2ae67a86faa70001e4acac",
-      "title": "Wild Horse Nine",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2026-12-30T20:40:00.000Z",
-      "endTime": "2026-12-30T22:50:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/r3y98w-wild-horse-nine-30th-dec-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-biko-live-showcase",
-      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
-      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
-      "startTime": "2026-12-30T21:00:00.000Z",
-      "endTime": "2026-12-31T00:00:00.000Z",
-      "venueName": "Biko Milano",
-      "neighborhood": "Naviglio Pavese / Barona",
-      "address": "Via Ettore Ponti 40, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
-      "sourceName": "zero.eu — ARCI Biko Milano",
-      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-tempio-futuro-perduto",
-      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
-      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
-      "startTime": "2026-12-30T22:30:00.000Z",
-      "endTime": "2026-12-31T02:00:00.000Z",
-      "venueName": "Tempio del Futuro Perduto",
-      "neighborhood": "Cenisio / Monumentale",
-      "address": "Via Luigi Nono 9, Milano",
-      "isFree": false,
-      "priceDetails": "Ingresso secondo programmazione serata",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
-      "sourceName": "zero.eu — Tempio del Futuro Perduto",
-      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "dice-6b32564f021fce0001bc2828",
       "title": "Un giorno senza donne",
@@ -542,32 +472,6 @@
       "origin": "curated"
     },
     {
-      "id": "dice-6b2996edb472d1000164ef14",
-      "title": "hi-fi new year's eve",
-      "description": "first new year’s eve at lost bar electronic gems and global sounds on the hi-fi, all night long bring the people you want around you at midnight via ascanio sforza 47, milan table reservations: bar@lostidentity.it",
-      "startTime": "2026-12-31T18:00:00.000Z",
-      "endTime": "2027-01-01T02:00:00.000Z",
-      "venueName": "Lost Bar",
-      "neighborhood": "Milano",
-      "address": "Via Ascanio Sforza 47, 20136 Milano città metropolitana di Milano, Italia",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": true,
-      "isSoldOut": false,
-      "priceDetails": "GRATIS",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/pgy9o8-hi-fi-new-years-eve-31st-dec-lost-bar-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lost%20Bar%20Via%20Ascanio%20Sforza%2047%2C%2020136%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
-      "instagramUrl": "https://www.instagram.com/explore/tags/lostbar/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
-    },
-    {
       "id": "dice-6b2ab138fe354700011e84db",
       "title": "CAPODANNO",
       "description": "Passiamo il CAPODANNO insieme? ⭐️ Qui il mega programma dell’ultimo dell’anno: H19:00 Apriamo! H20:00 Cenone di Capodanno (posti al completo) H21:00 Stand Up Comedy con Queerpanic! ospite Laura Pusceddu H22:30 - 04:00 DJ Set con LaRoboterie, Dalila e...",
@@ -588,6 +492,32 @@
       "sourceUrl": "https://dice.fm/event/lq8bbp-capodanno-31st-dec-la-redazione-milano-milan-tickets",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=La%20Redazione%20Milano%20Via%20Jean%20Jaures%2022%2C%2020125%20Milan%20Milan%2C%20Italy%2C%20Milano",
       "instagramUrl": "https://www.instagram.com/explore/tags/laredazionemilano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
+      "id": "dice-6b2996edb472d1000164ef14",
+      "title": "hi-fi new year's eve",
+      "description": "first new year’s eve at lost bar electronic gems and global sounds on the hi-fi, all night long bring the people you want around you at midnight via ascanio sforza 47, milan table reservations: bar@lostidentity.it",
+      "startTime": "2026-12-31T18:00:00.000Z",
+      "endTime": "2027-01-01T02:00:00.000Z",
+      "venueName": "Lost Bar",
+      "neighborhood": "Milano",
+      "address": "Via Ascanio Sforza 47, 20136 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/pgy9o8-hi-fi-new-years-eve-31st-dec-lost-bar-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lost%20Bar%20Via%20Ascanio%20Sforza%2047%2C%2020136%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/lostbar/",
       "facebookUrl": null,
       "origin": "dice_crawler",
       "sourceBadge": "DICE Live",
@@ -948,6 +878,58 @@
       "origin": "adapter"
     },
     {
+      "id": "dice-6b29a80ea8f9ff0001d7995e",
+      "title": "Quando la moglie è in vacanza",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2026-12-31T20:50:00.000Z",
+      "endTime": "2026-12-31T22:45:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/2owk67-quando-la-moglie-in-vacanza-31st-dec-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b195cf4ca29bd0001f2cccb",
+      "title": "MALEDETTO CAPODANNO - PURO PERREO",
+      "description": "Anche quest’anno il 31 dicembre torna MALEDETTO CAPODANNO, il capodanno perfetto per chi non vuole organizzare niente ma pretende comunque di fare qualcosa di bello. El 2026 se va, pero el perreo se queda✨🍑 L’ultima noche caliente, non potevamo che...",
+      "startTime": "2026-12-31T21:00:00.000Z",
+      "endTime": "2027-01-01T01:00:00.000Z",
+      "venueName": "Ostello Bello Milano Duomo",
+      "neighborhood": "Milano",
+      "address": "Via Medici, 4, 20123 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/vv3mal-maledetto-capodanno-puro-perreo-31st-dec-ostello-bello-milano-duomo-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ostello%20Bello%20Milano%20Duomo%20Via%20Medici%2C%204%2C%2020123%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/explore/tags/ostellobellomilanoduomo/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
+    },
+    {
       "id": "evt-biko-live-showcase",
       "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
       "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
@@ -968,6 +950,162 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b28123cb6bec100011d2f73",
+      "title": "FEAT NEW YEAR PARTY",
+      "description": "ONE LAST DANCE. ✶ Chiudiamo il 2026 come piace a noi: musica e drink in mano. Il 31 dicembre FEAT\\ festeggia il nuovo anno con LOSSLESS in console per il nostro New Year Party. Ci vediamo per l’ultimo brindisi dell’anno. E per il primo ballo del pros...",
+      "startTime": "2026-12-31T21:30:00.000Z",
+      "endTime": "2027-01-01T00:30:00.000Z",
+      "venueName": "Feat*Barona",
+      "neighborhood": "Milano",
+      "address": "Via Bonaventura Zumbini 39, 20143 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€30.00",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/8ve8nv-feat-new-year-party-31st-dec-featbarona-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Feat*Barona%20Via%20Bonaventura%20Zumbini%2039%2C%2020143%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/featbarona/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b191359b23dd00001738528",
+      "title": "Gran Galà di Capodanno: Time Travel Night [1986-2026]",
+      "description": "GRAN GALÀ DI CAPODANNO TIME TRAVEL NIGHT @ CIRCOLO ARCI BELLEZZA 1986-2026: 4 Decenni in 4 Ore MILANO \\_ 31.12.2026 | DALLE H.22.30 Ingresso Riservato ai Soci Arci \\[ARCI MEMBERSHIP CARD IS MANDATORY\\] https://www.arcibellezza.it/tesseramento/",
+      "startTime": "2026-12-31T21:30:00.000Z",
+      "endTime": "2027-01-01T02:00:00.000Z",
+      "venueName": "ARCI Bellezza",
+      "neighborhood": "Milano",
+      "address": "Via Giovanni Bellezza, 16a, 20136 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€19.55",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/vv3meg-gran-gal-di-capodanno-time-travel-night-1986-2026-31st-dec-arci-bellezza-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ARCI%20Bellezza%20Via%20Giovanni%20Bellezza%2C%2016a%2C%2020136%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/arcibellezza/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b05ae4d9e57fd0001eab896",
+      "title": "il capodanno a mare",
+      "description": "Il 2026 è stato l’anno dei dieci anni di mare. Lo chiudiamo come piace a noi: in cascina, ballando fino a tardi, insieme. Il conto alla rovescia lo facciamo con N.A.I.P., che ci farà ballare in corte dalle 23:00 all’1:00. A giugno era con noi a feste...",
+      "startTime": "2026-12-31T21:30:00.000Z",
+      "endTime": "2027-01-01T03:30:00.000Z",
+      "venueName": "mare culturale urbano - cascina torrette",
+      "neighborhood": "Milano",
+      "address": "Via Quinto Cenni 11, 20147 Milan Milan, Italy, Milano",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€16.35",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/w8362p-il-capodanno-a-mare-31st-dec-mare-culturale-urbano-cascina-torrette-milan-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=mare%20culturale%20urbano%20-%20cascina%20torrette%20Via%20Quinto%20Cenni%2011%2C%2020147%20Milan%20Milan%2C%20Italy%2C%20Milano",
+      "instagramUrl": "https://www.instagram.com/explore/tags/mareculturaleurbanocascinatorrette/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b1322d84af55c000150a8f6",
+      "title": "VICE CLUB New Year's Eve Party | Capodanno Milano",
+      "description": "THE VICE CLUB – NYE 2027 PARTY 🍒 Per l'ultima notte dell'anno, Salone14 si trasforma in The Vice Club: due sale, due DJ e una notte di guilty pleasures, giochi, magia e tentazioni ispirate ai sette vizi capitali. . DJ set con DJ Dedi e DongoID . Vis...",
+      "startTime": "2026-12-31T22:00:00.000Z",
+      "endTime": "2027-01-01T03:00:00.000Z",
+      "venueName": "SALONE 14 @ Yellowsquare",
+      "neighborhood": "Milano",
+      "address": "Via Serviliano Lattuada, 14, 20135 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€15.00",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/yyov3a-vice-club-new-years-eve-party-capodanno-milano-31st-dec-salone-14-yellowsquare-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=SALONE%2014%20%40%20Yellowsquare%20Via%20Serviliano%20Lattuada%2C%2014%2C%2020135%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/yellowsquaremilano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6aff1be5baf8e10001293507",
+      "title": "3SOME di CAPODANNO VOL. 3",
+      "description": "Ti giuro amore, un amore eterno, nella nostra fantasia d’inverno. Sagome che brillano nel buio, questa notte non è un guaio, musica elettronica che ci fa innamorare, non so più qual è il mio bicchiere, ma che c’importa siamo felici, complici per scel...",
+      "startTime": "2026-12-31T22:00:00.000Z",
+      "endTime": "2027-01-01T02:00:00.000Z",
+      "venueName": "Daste",
+      "neighborhood": "Bergamo",
+      "address": "Via Daste e Spalenga, 13, 24125 Bergamo BG, Italy",
+      "isOutOfTown": true,
+      "outOfTownLocation": "Bergamo",
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/nyl993-3some-di-capodanno-vol-3-31st-dec-daste-bergamo-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daste%20Bergamo",
+      "instagramUrl": "https://www.instagram.com/explore/tags/daste/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6b2a674bd942710001097376",
+      "title": "CAPODANNO IN AGORÀ",
+      "description": "CAPODANNO IN AGORÀ Il conto alla rovescia è iniziato! Torna il mitico Capodanno all'Agorà! Salutiamo insieme l'anno che se ne va e accogliamo quello nuovo con una notte di musica, brindisi e tanta voglia di ballare! A farci compagnia in consolle ci s...",
+      "startTime": "2026-12-31T22:00:00.000Z",
+      "endTime": "2026-12-31T22:45:00.000Z",
+      "venueName": "Circolo Agorà",
+      "neighborhood": "Milano",
+      "address": "Via Monte Grappa 27, 20095 Cusano Milanino città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": true,
+      "isSoldOut": false,
+      "priceDetails": "GRATIS",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/okevrg-capodanno-in-agor-31st-dec-circolo-agor-cusano-milanino-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Circolo%20Agor%C3%A0%20Via%20Monte%20Grappa%2027%2C%2020095%20Cusano%20Milanino%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/circoloagor/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE"
     },
     {
       "id": "evt-tempio-futuro-perduto",
@@ -1386,6 +1524,50 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "evt-biko-live-showcase",
+      "title": "JAZZMI / Live Showcase & Club Set al Circolo ARCI Biko",
+      "description": "Live concert e selezione musicale black/jazz/electronic sul palco di Via Ettore Ponti 40. Ingresso riservato ai soci ARCI con prevendita su DICE.",
+      "startTime": "2027-01-01T21:00:00.000Z",
+      "endTime": "2027-01-02T00:00:00.000Z",
+      "venueName": "Biko Milano",
+      "neighborhood": "Naviglio Pavese / Barona",
+      "address": "Via Ettore Ponti 40, Milano",
+      "isFree": false,
+      "priceDetails": "Biglietti su DICE (+ tessera ARCI)",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Biko%20Milano%20Via%20Ettore%20Ponti%2040+Milano",
+      "sourceName": "zero.eu — ARCI Biko Milano",
+      "sourceUrl": "https://zero.eu/it/eventi/383162-jazzmi-momoko-gill-arci-biko,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-tempio-futuro-perduto",
+      "title": "Rassegna Notturna Musica Elettronica & Arti Performative al Tempio del Futuro Perduto",
+      "description": "Programmazione notturna tra clubbing, arti performative e mostre indipendenti negli spazi della Fabbrica del Vapore / Via Luigi Nono 9 recensita da Zero Milano.",
+      "startTime": "2027-01-01T22:30:00.000Z",
+      "endTime": "2027-01-02T02:00:00.000Z",
+      "venueName": "Tempio del Futuro Perduto",
+      "neighborhood": "Cenisio / Monumentale",
+      "address": "Via Luigi Nono 9, Milano",
+      "isFree": false,
+      "priceDetails": "Ingresso secondo programmazione serata",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempio%20del%20Futuro%20Perduto%20Via%20Luigi%20Nono%209+Milano",
+      "sourceName": "zero.eu — Tempio del Futuro Perduto",
+      "sourceUrl": "https://zero.eu/it/luoghi/103058-tempio-del-futuro-perduto,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1452,139 +1634,29 @@
       "rejectionReasons": [
         "Gate 5 (Consistenza Temporale): Anno non corrispondente: il titolo fa riferimento all'anno 2027, mentre l'evento è programmato per il 2026."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "venueName": "Santeria Toscana 31",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "id": "dice-6b22bebade6daf00011a2451",
+      "title": "New Year Party 2027",
+      "venueName": "AiMi Club Milano",
+      "sourceUrl": "https://dice.fm/event/g75lq2-new-year-party-2027-31st-dec-aimi-club-milano-segrate-tickets",
+      "verdict": "REJECTED",
       "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
+        "Gate 5 (Consistenza Temporale): Anno non corrispondente: il titolo fa riferimento all'anno 2027, mentre l'evento è programmato per il 2026."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
-      "id": "evt-magnolia-clubnight",
-      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
-      "venueName": "Circolo Magnolia",
-      "sourceUrl": "https://www.circolomagnolia.it/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "id": "dice-6b324997fbfc860001d34fca",
+      "title": "Nye 2027 at Republic Uptown Party",
+      "venueName": "Republic Club",
+      "sourceUrl": "https://dice.fm/event/69dwq2-nye-2027-at-republic-uptown-party-31st-dec-republic-club-milan-tickets",
+      "verdict": "REJECTED",
       "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+        "Gate 5 (Consistenza Temporale): Anno non corrispondente: il titolo fa riferimento all'anno 2027, mentre l'evento è programmato per il 2026."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-gam-pellizza-volpedo",
-      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
-      "venueName": "GAM — Galleria d’Arte Moderna",
-      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-fondazione-prada-torre",
-      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
-      "venueName": "Fondazione Prada",
-      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-mudec-dialogo-arti",
-      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
-      "venueName": "MUDEC — Museo delle Culture",
-      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-base-vernissage",
-      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
-      "venueName": "BASE Milano",
-      "sourceUrl": "https://base.milano.it/agenda/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-elfo-puccini-contemp",
-      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
-      "venueName": "Teatro Elfo Puccini",
-      "sourceUrl": "https://www.elfo.org/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-blue-note-jazz",
-      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
-      "venueName": "Blue Note Milano",
-      "sourceUrl": "https://www.bluenotemilano.com/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-vivimilano-cinema-rassegna",
-      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
-      "venueName": "Cineteca Milano Arlecchino",
-      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "venueName": "Santeria Toscana 31",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
-    },
-    {
-      "id": "evt-magnolia-clubnight",
-      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
-      "venueName": "Circolo Magnolia",
-      "sourceUrl": "https://www.circolomagnolia.it/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
-      ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1595,7 +1667,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1606,7 +1678,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1617,7 +1689,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1628,7 +1700,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-base-vernissage",
@@ -1639,7 +1711,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1650,7 +1722,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1661,7 +1733,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1672,7 +1744,139 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2026-12-30T20:05:40.607Z"
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-santeria-listening",
+      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
+      "venueName": "Santeria Toscana 31",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-magnolia-clubnight",
+      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
+      "venueName": "Circolo Magnolia",
+      "sourceUrl": "https://www.circolomagnolia.it/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-gam-pellizza-volpedo",
+      "title": "Mostra Temporanea \"Pellizza da Volpedo (1868-1907). I capolavori\" alla GAM",
+      "venueName": "GAM — Galleria d’Arte Moderna",
+      "sourceUrl": "https://www.gam-milano.com/mostre/200/pellizza-da-volpedo-i-capolavori",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-fondazione-prada-torre",
+      "title": "Progetti Espositivi Temporanei Podium & Torre + Rassegna Cinema Godard",
+      "venueName": "Fondazione Prada",
+      "sourceUrl": "https://www.fondazioneprada.org/calendario/?period=current&tmpl=1",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-mudec-dialogo-arti",
+      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
+      "venueName": "MUDEC — Museo delle Culture",
+      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "venueName": "Camera del Lavoro di Milano",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-base-vernissage",
+      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
+      "venueName": "BASE Milano",
+      "sourceUrl": "https://base.milano.it/agenda/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-elfo-puccini-contemp",
+      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
+      "venueName": "Teatro Elfo Puccini",
+      "sourceUrl": "https://www.elfo.org/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-blue-note-jazz",
+      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
+      "venueName": "Blue Note Milano",
+      "sourceUrl": "https://www.bluenotemilano.com/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-vivimilano-cinema-rassegna",
+      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
+      "venueName": "Cineteca Milano Arlecchino",
+      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-santeria-listening",
+      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
+      "venueName": "Santeria Toscana 31",
+      "sourceUrl": "https://www.santeria.milano.it/eventi/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
+    },
+    {
+      "id": "evt-magnolia-clubnight",
+      "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
+      "venueName": "Circolo Magnolia",
+      "sourceUrl": "https://www.circolomagnolia.it/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
+      ],
+      "checkedAt": "2026-12-31T00:13:20.393Z"
     }
   ]
 }
