@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:18:40.134Z",
+  "generatedAt": "2027-01-01T20:41:33.919Z",
   "agentVersion": "3.0.0-live-feed",
   "schedule": "3 volte al giorno (05:00, 13:00, 19:00 UTC)",
   "sources": [
@@ -7,25 +7,25 @@
       "id": "dice-milan",
       "venueName": "DICE.fm Milano (Real-Time Crawler)",
       "url": "https://dice.fm/browse/milano-5d68e89f7f285e094f60b00e",
-      "checkedAt": "2027-01-01T13:18:40.134Z",
+      "checkedAt": "2027-01-01T20:41:33.919Z",
       "status": "ok",
-      "found": 7,
-      "published": 7
+      "found": 9,
+      "published": 9
     },
     {
       "id": "cinemino",
       "venueName": "Il Cinemino",
       "url": "https://www.ilcinemino.it/programmazione/",
-      "checkedAt": "2027-01-01T13:18:40.134Z",
+      "checkedAt": "2027-01-01T20:41:33.919Z",
       "status": "ok",
-      "found": 23,
-      "published": 7
+      "found": 21,
+      "published": 5
     },
     {
       "id": "milanocinema",
       "venueName": "Cinema di Milano (milanocinema.com)",
       "url": "https://milanocinema.com/",
-      "checkedAt": "2027-01-01T13:18:40.134Z",
+      "checkedAt": "2027-01-01T20:41:33.919Z",
       "status": "error",
       "error": "HTTP 403 per 2027-01-01",
       "published": 0
@@ -34,7 +34,7 @@
       "id": "verso",
       "venueName": "Libreria Verso",
       "url": "http://www.libreriaverso.com/appuntamenti/",
-      "checkedAt": "2027-01-01T13:18:40.134Z",
+      "checkedAt": "2027-01-01T20:41:33.919Z",
       "status": "ok",
       "found": 13,
       "published": 0
@@ -43,430 +43,18 @@
       "id": "curated",
       "venueName": "Venue senza adapter (dati curati verificati)",
       "status": "curated",
-      "published": 38,
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "published": 34,
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     }
   ],
   "stats": {
-    "approvedCount": 52,
-    "adapterEvents": 7,
-    "curatedEvents": 38,
+    "approvedCount": 48,
+    "adapterEvents": 5,
+    "curatedEvents": 34,
     "soldOutWithBadgeCount": 0,
-    "rejectedCount": 26
+    "rejectedCount": 24
   },
   "verifiedEvents": [
-    {
-      "id": "dice-6b327c9f66a7dd0001a8dc51",
-      "title": "La gabbianella e il gatto - cinecircolino",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2027-01-01T13:40:00.000Z",
-      "endTime": "2027-01-01T15:00:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/2ow62a-la-gabbianella-e-il-gatto-cinecircolino-1st-jan-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-torre-branca-sunset",
-      "title": "Rassegna Eventi, Talk & Installazioni Immersive al MEET",
-      "description": "Appuntamento pomeridiano dedicato alla cultura digitale, alle arti generative e alle installazioni immersive nella sede MEET di Porta Venezia.",
-      "startTime": "2027-01-01T15:00:00.000Z",
-      "endTime": "2027-01-01T16:30:00.000Z",
-      "venueName": "MEET Digital Culture Center",
-      "neighborhood": "Porta Venezia / Oberdan",
-      "address": "Viale Vittorio Veneto 2, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso gratuito agli incontri su registrazione",
-      "category": "libri",
-      "eventType": "PUBLIC_TALK",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202+Milano",
-      "sourceName": "meetcenter.it — Tutti gli Eventi",
-      "sourceUrl": "https://www.meetcenter.it/it/tutti-gli-eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b327cef21435500018f86b5",
-      "title": "I swear",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2027-01-01T15:10:00.000Z",
-      "endTime": "2027-01-01T17:15:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/yyoel2-i-swear-1st-jan-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "cinemino-20270101-1700-succeder-questa-notte",
-      "title": "Succederà Questa Notte",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — doppiato ITA.",
-      "startTime": "2027-01-01T16:00:00.000Z",
-      "endTime": "2027-01-01T17:40:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "evt-palazzo-reale-brueghel",
-      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
-      "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
-      "startTime": "2027-01-01T16:00:00.000Z",
-      "endTime": "2027-01-01T18:00:00.000Z",
-      "venueName": "Palazzo Reale Milano",
-      "neighborhood": "Piazza del Duomo",
-      "address": "Piazza del Duomo 12, Milano",
-      "isFree": false,
-      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
-      "category": "mostre",
-      "eventType": "TEMPORARY_EXHIBITION",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
-      "sourceName": "palazzorealemilano.it — Mostra I Brueghel",
-      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-casa-donne-milano",
-      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
-      "description": "Appuntamento aperto nella sede di Via Marsala: gruppi tematici, biblioteca delle donne, sportello d’ascolto e iniziative culturali femministe.",
-      "startTime": "2027-01-01T17:15:00.000Z",
-      "endTime": "2027-01-01T18:55:00.000Z",
-      "venueName": "Casa delle Donne di Milano",
-      "neighborhood": "Garibaldi / Moscova",
-      "address": "Via Marsala 8, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso libero",
-      "category": "politica",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20delle%20Donne%20di%20Milano%20Via%20Marsala%208+Milano",
-      "sourceName": "casadonnemilano.it — Calendario Eventi",
-      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b327d9166a7dd0001613ce6",
-      "title": "The debut",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2027-01-01T17:20:00.000Z",
-      "endTime": "2027-01-01T19:15:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/x9edbe-the-debut-1st-jan-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-feltrinelli-fondazione",
-      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
-      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
-      "startTime": "2027-01-01T17:30:00.000Z",
-      "endTime": "2027-01-01T19:15:00.000Z",
-      "venueName": "Fondazione Giangiacomo Feltrinelli",
-      "neighborhood": "Porta Volta",
-      "address": "Viale Pasubio 5, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Accesso libero con registrazione",
-      "category": "libri",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
-      "sourceName": "fondazionefeltrinelli.it — Partecipa",
-      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-triennale-design-talk",
-      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
-      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
-      "startTime": "2027-01-01T17:30:00.000Z",
-      "endTime": "2027-01-01T19:05:00.000Z",
-      "venueName": "Triennale Milano",
-      "neighborhood": "Parco Sempione / Cadorna",
-      "address": "Viale Emilio Alemagna 6, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
-      "category": "libri",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
-      "sourceName": "zero.eu — Triennale di Milano",
-      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
-    },
-    {
-      "id": "cinemino-20270101-1900-i-swear-pi-forte-di-me",
-      "title": "I Swear - È più forte di me",
-      "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA.",
-      "startTime": "2027-01-01T18:00:00.000Z",
-      "endTime": "2027-01-01T19:40:00.000Z",
-      "venueName": "Il Cinemino",
-      "neighborhood": "Porta Romana / Via Seneca",
-      "address": "Via Seneca 6, Milano",
-      "isFree": false,
-      "priceDetails": "€9,00 Intero / €7,00 Ridotto + Tessera",
-      "category": "cinema",
-      "eventType": "CINEMA_SCREENING",
-      "sourceName": "ilcinemino.it/programmazione",
-      "sourceUrl": "https://www.ilcinemino.it/programmazione/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Il%20Cinemino%20Via%20Seneca%206%2C%20Milano+Milano",
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "adapter"
-    },
-    {
-      "id": "evt-piccolo-strehler",
-      "title": "Stagione Piccolo Teatro Strehler — Spettacolo Serale in Largo Greppi",
-      "description": "Programmazione di prosa e regia internazionale sul palcoscenico progettato da Marco Zanuso a due passi da Lanza/Brera.",
-      "startTime": "2027-01-01T18:30:00.000Z",
-      "endTime": "2027-01-01T20:45:00.000Z",
-      "venueName": "Piccolo Teatro Strehler",
-      "neighborhood": "Lanza / Brera",
-      "address": "Largo Greppi 1, Milano",
-      "isFree": false,
-      "priceDetails": "€22,00 Platea / €16,00 Balconata",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccolo%20Teatro%20Strehler%20Largo%20Greppi%201+Milano",
-      "sourceName": "piccoloteatro.org — Teatro Strehler",
-      "sourceUrl": "https://www.piccoloteatro.org/it/theaters/piccolo-teatro-strehler",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "dice-6b327167a54468000100aad3",
-      "title": "Werwulf",
-      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
-      "startTime": "2027-01-01T19:20:00.000Z",
-      "endTime": "2027-01-01T21:30:00.000Z",
-      "venueName": "Cinema Beltrade",
-      "neighborhood": "Milano",
-      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
-      "isOutOfTown": false,
-      "outOfTownLocation": null,
-      "isFree": false,
-      "isSoldOut": false,
-      "priceDetails": "€€ / Biglietti su DICE",
-      "category": "cinema",
-      "eventType": "LIVE_CONCERT",
-      "source": "DICE",
-      "sourceName": "DICE.fm Milano",
-      "sourceUrl": "https://dice.fm/event/kx6d3o-werwulf-1st-jan-cinema-beltrade-milano-tickets",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
-      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
-      "facebookUrl": null,
-      "origin": "dice_crawler",
-      "sourceBadge": "DICE Live",
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
-    },
-    {
-      "id": "evt-parenti-bagni",
-      "title": "Sinfonia di un incontro (con Milena Vukotic) & Cartellone Sala Grande",
-      "description": "In scena al Teatro Franco Parenti di Via Pier Lombardo: \"Sinfonia di un incontro\" con Milena Vukotic e gli spettacoli del cartellone serale.",
-      "startTime": "2027-01-01T19:30:00.000Z",
-      "endTime": "2027-01-01T21:20:00.000Z",
-      "venueName": "Teatro Franco Parenti",
-      "neighborhood": "Porta Romana",
-      "address": "Via Pier Lombardo 14, Milano",
-      "isFree": false,
-      "priceDetails": "€18,00 - €28,00 (Convenzione Invito a Teatro)",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Franco%20Parenti%20Via%20Pier%20Lombardo%2014+Milano",
-      "sourceName": "teatrofrancoparenti.it — Cartellone",
-      "sourceUrl": "https://teatrofrancoparenti.it/cartellone/spettacoli-teatro-milano/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-vivimilano-teatro-carcano",
-      "title": "Stagione Teatrale & Spettacolo Serale al Teatro Carcano — ViviMilano Corriere",
-      "description": "La selezione spettacoli di ViviMilano Corriere della Sera sul palcoscenico del Teatro Carcano di Corso di Porta Romana: prosa d’autore e produzioni contemporanee.",
-      "startTime": "2027-01-01T19:30:00.000Z",
-      "endTime": "2027-01-01T21:30:00.000Z",
-      "venueName": "Teatro Carcano",
-      "neighborhood": "Porta Romana",
-      "address": "Corso di Porta Romana 63, Milano",
-      "isFree": false,
-      "priceDetails": "€18,00 - €38,00 Biglietteria Carcano / ViviMilano",
-      "category": "teatro",
-      "eventType": "THEATER_PERFORMANCE",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Carcano%20Corso%20di%20Porta%20Romana%2063+Milano",
-      "sourceName": "vivimilano.corriere.it — Agenda Eventi",
-      "sourceUrl": "https://vivimilano.corriere.it/cosa-fare/teatro/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-manzoni-prosa",
-      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
-      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
-      "startTime": "2027-01-01T19:45:00.000Z",
-      "endTime": "2027-01-01T21:45:00.000Z",
-      "venueName": "Teatro Manzoni",
-      "neighborhood": "Quadrilatero / Montenapoleone",
-      "address": "Via Manzoni 42, Milano",
-      "isFree": false,
-      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
-      "category": "teatro",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
-      "sourceName": "teatromanzoni.it — Programma",
-      "sourceUrl": "https://www.teatromanzoni.it/programma/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-anteo-anteprima",
-      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
-      "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
-      "startTime": "2027-01-01T19:45:00.000Z",
-      "endTime": "2027-01-01T21:55:00.000Z",
-      "venueName": "Anteo Palazzo del Cinema",
-      "neighborhood": "Brera / Garibaldi",
-      "address": "Piazza Venticinque Aprile 8, Milano",
-      "isFree": false,
-      "priceDetails": "€9,50 Intero / €7,00 Amici del Cinema",
-      "category": "cinema",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anteo%20Palazzo%20del%20Cinema%20Piazza%20Venticinque%20Aprile%208+Milano",
-      "sourceName": "spaziocinema.info — Anteo Milano",
-      "sourceUrl": "https://www.spaziocinema.info/milano",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-mexico-qa",
-      "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
-      "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
-      "startTime": "2027-01-01T20:00:00.000Z",
-      "endTime": "2027-01-01T22:05:00.000Z",
-      "venueName": "Cinema Mexico",
-      "neighborhood": "Zona Solari / Via Savona",
-      "address": "Via Savona 57, Milano",
-      "isFree": false,
-      "priceDetails": "€7,50 Intero / €6,00 Ridotto",
-      "category": "cinema",
-      "eventType": "SPECIAL_EVENT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Mexico%20Via%20Savona%2057+Milano",
-      "sourceName": "milanocinema.com — Cinema Mexico",
-      "sourceUrl": "https://milanocinema.com/cinema/mexico",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-santeria-live-teatro",
-      "title": "Mauro Ermanno Giovanardi — \"E poi scegliere con cura le parole\" Live & Spettacoli Teatro",
-      "description": "Live sul palco del Teatro di Santeria Toscana 31 in Viale Toscana: Mauro Ermanno Giovanardi presenta il nuovo album \"E poi scegliere con cura le parole\" tra racconti e canzoni.",
-      "startTime": "2027-01-01T20:00:00.000Z",
-      "endTime": "2027-01-01T22:00:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su santeria.milano.it / Ticketone / DICE",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
     {
       "id": "cinemino-20270101-2130-un-talento-per-il-crimine",
       "title": "Un Talento per il Crimine",
@@ -722,6 +310,58 @@
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
+      "id": "dice-6b328001f9c5d30001c96df1",
+      "title": "Un giorno senza donne",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2027-01-02T13:20:00.000Z",
+      "endTime": "2027-01-02T14:30:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/vv3d66-un-giorno-senza-donne-2nd-jan-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
+      "id": "dice-6aec63d77953a200011f4adb",
+      "title": "MEET Digital Culture Center",
+      "description": "🟠Il biglietto d'ingresso dà accesso a tutta la programmazione in corso di MEET 🌟 The Shape of Human Values (dal 29 ottobre a gennaio 2027) | Da giovedì a domenica – Lounge, Gallery, Immersive Room La mostra nasce per trasformare i nostri pensieri e...",
+      "startTime": "2027-01-02T13:30:00.000Z",
+      "endTime": "2027-01-02T18:30:00.000Z",
+      "venueName": "MEET Digital Culture Center",
+      "neighborhood": "Milano",
+      "address": "Viale Vittorio Veneto 2, 20124 Milano città metropolitana di Milano, Italia",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/g7opd6-meet-digital-culture-center-2nd-jan-meet-digital-culture-center-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202%2C%2020124%20Milano%20citt%C3%A0%20metropolitana%20di%20Milano%2C%20Italia",
+      "instagramUrl": "https://www.instagram.com/explore/tags/meetdigitalculturecenter/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
       "id": "cinemino-20270102-1430-un-talento-per-il-crimine",
       "title": "Un Talento per il Crimine",
       "description": "Proiezione al Cinemino (Via Seneca 6, Milano) — v.o. sott. ITA • Cinebau (ammessi i cani).",
@@ -744,26 +384,30 @@
       "origin": "adapter"
     },
     {
-      "id": "evt-torre-branca-sunset",
-      "title": "Rassegna Eventi, Talk & Installazioni Immersive al MEET",
-      "description": "Appuntamento pomeridiano dedicato alla cultura digitale, alle arti generative e alle installazioni immersive nella sede MEET di Porta Venezia.",
-      "startTime": "2027-01-02T15:00:00.000Z",
-      "endTime": "2027-01-02T16:30:00.000Z",
-      "venueName": "MEET Digital Culture Center",
-      "neighborhood": "Porta Venezia / Oberdan",
-      "address": "Viale Vittorio Veneto 2, Milano",
-      "isFree": true,
-      "priceDetails": "GRATIS • Ingresso gratuito agli incontri su registrazione",
-      "category": "libri",
-      "eventType": "PUBLIC_TALK",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=MEET%20Digital%20Culture%20Center%20Viale%20Vittorio%20Veneto%202+Milano",
-      "sourceName": "meetcenter.it — Tutti gli Eventi",
-      "sourceUrl": "https://www.meetcenter.it/it/tutti-gli-eventi/",
-      "instagramUrl": null,
-      "facebookUrl": null,
+      "id": "dice-6b32804466a7dd0001c96c9e",
+      "title": "Club Kid",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2027-01-02T14:40:00.000Z",
+      "endTime": "2027-01-02T16:45:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
       "isSoldOut": false,
-      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
-      "origin": "curated"
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/bvbokm-club-kid-2nd-jan-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
       "id": "cinemino-20270102-1700-i-swear-pi-forte-di-me",
@@ -808,6 +452,32 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "dice-6b3280681a66e100016559c3",
+      "title": "I swear",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2027-01-02T16:50:00.000Z",
+      "endTime": "2027-01-02T19:00:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/lq8dvr-i-swear-2nd-jan-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
     },
     {
       "id": "evt-casa-donne-milano",
@@ -920,6 +590,32 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b328092f9c5d30001f31f62",
+      "title": "The debut",
+      "description": "Evento dal vivo in programma a Milano presso Cinema Beltrade. Biglietti e dettagli ufficiali su DICE.fm.",
+      "startTime": "2027-01-02T19:20:00.000Z",
+      "endTime": "2027-01-02T21:00:00.000Z",
+      "venueName": "Cinema Beltrade",
+      "neighborhood": "Milano",
+      "address": "Via Nino Oxilia, 10, 20127 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€€ / Biglietti su DICE",
+      "category": "cinema",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/69dkmb-the-debut-2nd-jan-cinema-beltrade-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Beltrade%20Via%20Nino%20Oxilia%2C%2010%2C%2020127%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/cinemabeltrade/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
       "id": "evt-parenti-bagni",
       "title": "Sinfonia di un incontro (con Milena Vukotic) & Cartellone Sala Grande",
       "description": "In scena al Teatro Franco Parenti di Via Pier Lombardo: \"Sinfonia di un incontro\" con Milena Vukotic e gli spettacoli del cartellone serale.",
@@ -1008,6 +704,32 @@
       "origin": "curated"
     },
     {
+      "id": "dice-6b082a9e3dc572000141ee3e",
+      "title": "VALERIO LUNDINI & I VAZZANIKKI Tombolata Musicale di Buon 2027",
+      "description": "Da anni Valerio Lundini & i VazzaNikki, grazie al loro femminismo puro e sincero, sono attivi nel rivalutare la festa dell’epifania e la figura della Vecchia, detta anche Befana…ma anche tutte le Feste Natalizie! Nel pieno spirito tradizionale si mos...",
+      "startTime": "2027-01-02T20:00:00.000Z",
+      "endTime": "2027-01-02T22:30:00.000Z",
+      "venueName": "Santeria Toscana 31",
+      "neighborhood": "Milano",
+      "address": "Viale Toscana, 31, 20136 Milano MI, Italy",
+      "isOutOfTown": false,
+      "outOfTownLocation": null,
+      "isFree": false,
+      "isSoldOut": false,
+      "priceDetails": "€25.00",
+      "category": "concerti",
+      "eventType": "LIVE_CONCERT",
+      "source": "DICE",
+      "sourceName": "DICE.fm Milano",
+      "sourceUrl": "https://dice.fm/event/x9v3pe-valerio-lundini-i-vazzanikki-tombolata-musicale-di-buon-2027-2nd-jan-santeria-toscana-31-milano-tickets",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2C%2031%2C%2020136%20Milano%20MI%2C%20Italy",
+      "instagramUrl": "https://www.instagram.com/santeriamilano/",
+      "facebookUrl": null,
+      "origin": "dice_crawler",
+      "sourceBadge": "DICE Live",
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI"
+    },
+    {
       "id": "evt-mexico-qa",
       "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
       "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
@@ -1023,28 +745,6 @@
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Mexico%20Via%20Savona%2057+Milano",
       "sourceName": "milanocinema.com — Cinema Mexico",
       "sourceUrl": "https://milanocinema.com/cinema/mexico",
-      "instagramUrl": null,
-      "facebookUrl": null,
-      "isSoldOut": false,
-      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
-      "origin": "curated"
-    },
-    {
-      "id": "evt-santeria-live-teatro",
-      "title": "Mauro Ermanno Giovanardi — \"E poi scegliere con cura le parole\" Live & Spettacoli Teatro",
-      "description": "Live sul palco del Teatro di Santeria Toscana 31 in Viale Toscana: Mauro Ermanno Giovanardi presenta il nuovo album \"E poi scegliere con cura le parole\" tra racconti e canzoni.",
-      "startTime": "2027-01-02T20:00:00.000Z",
-      "endTime": "2027-01-02T22:00:00.000Z",
-      "venueName": "Santeria Toscana 31",
-      "neighborhood": "Viale Toscana / Bocconi",
-      "address": "Viale Toscana 31, Milano",
-      "isFree": false,
-      "priceDetails": "Biglietti su santeria.milano.it / Ticketone / DICE",
-      "category": "concerti",
-      "eventType": "LIVE_CONCERT",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santeria%20Toscana%2031%20Viale%20Toscana%2031+Milano",
-      "sourceName": "santeria.milano.it — Eventi",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
       "instagramUrl": null,
       "facebookUrl": null,
       "isSoldOut": false,
@@ -1226,6 +926,226 @@
       "isSoldOut": false,
       "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
       "origin": "curated"
+    },
+    {
+      "id": "evt-palazzo-reale-brueghel",
+      "title": "Mostra Temporanea \"I Brueghel. Le dinastie del talento\" a Palazzo Reale",
+      "description": "Grande esposizione temporanea a Palazzo Reale (fino al 31 gennaio 2027) dedicata ai capolavori della celebre dinastia di pittori fiamminghi tra Cinque e Seicento.",
+      "startTime": "2027-01-03T16:00:00.000Z",
+      "endTime": "2027-01-03T18:00:00.000Z",
+      "venueName": "Palazzo Reale Milano",
+      "neighborhood": "Piazza del Duomo",
+      "address": "Piazza del Duomo 12, Milano",
+      "isFree": false,
+      "priceDetails": "€15,00 Intero / €13,00 Ridotto",
+      "category": "mostre",
+      "eventType": "TEMPORARY_EXHIBITION",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palazzo%20Reale%20Milano%20Piazza%20del%20Duomo%2012+Milano",
+      "sourceName": "palazzorealemilano.it — Mostra I Brueghel",
+      "sourceUrl": "https://www.palazzorealemilano.it/-/brueghel",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-casa-donne-milano",
+      "title": "Letture, Gruppi di Lavoro & Incontri Pubblici alla Casa delle Donne",
+      "description": "Appuntamento aperto nella sede di Via Marsala: gruppi tematici, biblioteca delle donne, sportello d’ascolto e iniziative culturali femministe.",
+      "startTime": "2027-01-03T17:15:00.000Z",
+      "endTime": "2027-01-03T18:55:00.000Z",
+      "venueName": "Casa delle Donne di Milano",
+      "neighborhood": "Garibaldi / Moscova",
+      "address": "Via Marsala 8, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero",
+      "category": "politica",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20delle%20Donne%20di%20Milano%20Via%20Marsala%208+Milano",
+      "sourceName": "casadonnemilano.it — Calendario Eventi",
+      "sourceUrl": "https://www.casadonnemilano.it/calendario-eventi-nella-casa/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-feltrinelli-fondazione",
+      "title": "Partecipa: Public Talk, Archivi Digitali & Cittadinanza Attiva",
+      "description": "Incontro pubblico e tavola rotonda nella sede di Viale Pasubio progettata da Herzog & de Meuron con ricercatori, docenti e giornalisti.",
+      "startTime": "2027-01-03T17:30:00.000Z",
+      "endTime": "2027-01-03T19:15:00.000Z",
+      "venueName": "Fondazione Giangiacomo Feltrinelli",
+      "neighborhood": "Porta Volta",
+      "address": "Viale Pasubio 5, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Accesso libero con registrazione",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fondazione%20Giangiacomo%20Feltrinelli%20Viale%20Pasubio%205+Milano",
+      "sourceName": "fondazionefeltrinelli.it — Partecipa",
+      "sourceUrl": "https://fondazionefeltrinelli.it/partecipa-home/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-triennale-design-talk",
+      "title": "Triennale Milano: Talk, Esposizioni & Rassegna Salone d’Onore",
+      "description": "Programma serale negli spazi del Palazzo dell’Arte in Viale Alemagna tra design contemporaneo, architettura, arti performative e musica.",
+      "startTime": "2027-01-03T17:30:00.000Z",
+      "endTime": "2027-01-03T19:05:00.000Z",
+      "venueName": "Triennale Milano",
+      "neighborhood": "Parco Sempione / Cadorna",
+      "address": "Viale Emilio Alemagna 6, Milano",
+      "isFree": true,
+      "priceDetails": "GRATIS • Ingresso libero agli incontri pubblici",
+      "category": "libri",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Triennale%20Milano%20Viale%20Emilio%20Alemagna%206+Milano",
+      "sourceName": "zero.eu — Triennale di Milano",
+      "sourceUrl": "https://zero.eu/it/luoghi/4032-triennale-di-milano,milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "INGRESSO LIBERO • DISPONIBILE",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-piccolo-strehler",
+      "title": "Stagione Piccolo Teatro Strehler — Spettacolo Serale in Largo Greppi",
+      "description": "Programmazione di prosa e regia internazionale sul palcoscenico progettato da Marco Zanuso a due passi da Lanza/Brera.",
+      "startTime": "2027-01-03T18:30:00.000Z",
+      "endTime": "2027-01-03T20:45:00.000Z",
+      "venueName": "Piccolo Teatro Strehler",
+      "neighborhood": "Lanza / Brera",
+      "address": "Largo Greppi 1, Milano",
+      "isFree": false,
+      "priceDetails": "€22,00 Platea / €16,00 Balconata",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Piccolo%20Teatro%20Strehler%20Largo%20Greppi%201+Milano",
+      "sourceName": "piccoloteatro.org — Teatro Strehler",
+      "sourceUrl": "https://www.piccoloteatro.org/it/theaters/piccolo-teatro-strehler",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-parenti-bagni",
+      "title": "Sinfonia di un incontro (con Milena Vukotic) & Cartellone Sala Grande",
+      "description": "In scena al Teatro Franco Parenti di Via Pier Lombardo: \"Sinfonia di un incontro\" con Milena Vukotic e gli spettacoli del cartellone serale.",
+      "startTime": "2027-01-03T19:30:00.000Z",
+      "endTime": "2027-01-03T21:20:00.000Z",
+      "venueName": "Teatro Franco Parenti",
+      "neighborhood": "Porta Romana",
+      "address": "Via Pier Lombardo 14, Milano",
+      "isFree": false,
+      "priceDetails": "€18,00 - €28,00 (Convenzione Invito a Teatro)",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Franco%20Parenti%20Via%20Pier%20Lombardo%2014+Milano",
+      "sourceName": "teatrofrancoparenti.it — Cartellone",
+      "sourceUrl": "https://teatrofrancoparenti.it/cartellone/spettacoli-teatro-milano/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-vivimilano-teatro-carcano",
+      "title": "Stagione Teatrale & Spettacolo Serale al Teatro Carcano — ViviMilano Corriere",
+      "description": "La selezione spettacoli di ViviMilano Corriere della Sera sul palcoscenico del Teatro Carcano di Corso di Porta Romana: prosa d’autore e produzioni contemporanee.",
+      "startTime": "2027-01-03T19:30:00.000Z",
+      "endTime": "2027-01-03T21:30:00.000Z",
+      "venueName": "Teatro Carcano",
+      "neighborhood": "Porta Romana",
+      "address": "Corso di Porta Romana 63, Milano",
+      "isFree": false,
+      "priceDetails": "€18,00 - €38,00 Biglietteria Carcano / ViviMilano",
+      "category": "teatro",
+      "eventType": "THEATER_PERFORMANCE",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Carcano%20Corso%20di%20Porta%20Romana%2063+Milano",
+      "sourceName": "vivimilano.corriere.it — Agenda Eventi",
+      "sourceUrl": "https://vivimilano.corriere.it/cosa-fare/teatro/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-manzoni-prosa",
+      "title": "Programma Stagione Teatrale di Prosa & Commedia al Teatro Manzoni",
+      "description": "Spettacolo serale sul palcoscenico storico di Via Manzoni 42 con le compagnie protagoniste del cartellone di prosa.",
+      "startTime": "2027-01-03T19:45:00.000Z",
+      "endTime": "2027-01-03T21:45:00.000Z",
+      "venueName": "Teatro Manzoni",
+      "neighborhood": "Quadrilatero / Montenapoleone",
+      "address": "Via Manzoni 42, Milano",
+      "isFree": false,
+      "priceDetails": "€25,00 - €36,00 Poltronissima / Galleria",
+      "category": "teatro",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro%20Manzoni%20Via%20Manzoni%2042+Milano",
+      "sourceName": "teatromanzoni.it — Programma",
+      "sourceUrl": "https://www.teatromanzoni.it/programma/",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-anteo-anteprima",
+      "title": "Programmazione Serale in Lingua Originale (v.o. sott. ita) — Sala Excelsior & Rubino",
+      "description": "Proiezioni serali in versione originale sottotitolata e anteprime con ospiti presso Anteo Palazzo del Cinema in Piazza XXV Aprile.",
+      "startTime": "2027-01-03T19:45:00.000Z",
+      "endTime": "2027-01-03T21:55:00.000Z",
+      "venueName": "Anteo Palazzo del Cinema",
+      "neighborhood": "Brera / Garibaldi",
+      "address": "Piazza Venticinque Aprile 8, Milano",
+      "isFree": false,
+      "priceDetails": "€9,50 Intero / €7,00 Amici del Cinema",
+      "category": "cinema",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anteo%20Palazzo%20del%20Cinema%20Piazza%20Venticinque%20Aprile%208+Milano",
+      "sourceName": "spaziocinema.info — Anteo Milano",
+      "sourceUrl": "https://www.spaziocinema.info/milano",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
+    },
+    {
+      "id": "evt-mexico-qa",
+      "title": "Cinema d’Essai & Proiezione Serale in Sala al Cinema Mexico",
+      "description": "Programmazione storica d’autore nella sala monoschermo indipendente di Via Savona 57, punto di riferimento del cinema indipendente a Milano.",
+      "startTime": "2027-01-03T20:00:00.000Z",
+      "endTime": "2027-01-03T22:05:00.000Z",
+      "venueName": "Cinema Mexico",
+      "neighborhood": "Zona Solari / Via Savona",
+      "address": "Via Savona 57, Milano",
+      "isFree": false,
+      "priceDetails": "€7,50 Intero / €6,00 Ridotto",
+      "category": "cinema",
+      "eventType": "SPECIAL_EVENT",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Cinema%20Mexico%20Via%20Savona%2057+Milano",
+      "sourceName": "milanocinema.com — Cinema Mexico",
+      "sourceUrl": "https://milanocinema.com/cinema/mexico",
+      "instagramUrl": null,
+      "facebookUrl": null,
+      "isSoldOut": false,
+      "availabilityBadge": "PRENOTABILE • POSTI DISPONIBILI",
+      "origin": "curated"
     }
   ],
   "rejectedCandidatesLog": [
@@ -1284,94 +1204,6 @@
       "checkedAt": "2026-11-09T08:30:00Z"
     },
     {
-      "id": "evt-mudec-dialogo-arti",
-      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
-      "venueName": "MUDEC — Museo delle Culture",
-      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-hangar-bicocca",
-      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
-      "venueName": "Pirelli HangarBicocca",
-      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-lafeltrinelli-duomo",
-      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
-      "venueName": "Camera del Lavoro di Milano",
-      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-base-vernissage",
-      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
-      "venueName": "BASE Milano",
-      "sourceUrl": "https://base.milano.it/agenda/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-elfo-puccini-contemp",
-      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
-      "venueName": "Teatro Elfo Puccini",
-      "sourceUrl": "https://www.elfo.org/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-blue-note-jazz",
-      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
-      "venueName": "Blue Note Milano",
-      "sourceUrl": "https://www.bluenotemilano.com/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-vivimilano-cinema-rassegna",
-      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
-      "venueName": "Cineteca Milano Arlecchino",
-      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "venueName": "Santeria Toscana 31",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
       "id": "evt-magnolia-clubnight",
       "title": "Live Tour & Club Night al Circolo Magnolia — Idroscalo",
       "venueName": "Circolo Magnolia",
@@ -1380,7 +1212,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1391,7 +1223,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1402,7 +1234,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-mudec-dialogo-arti",
@@ -1413,7 +1245,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-hangar-bicocca",
@@ -1424,7 +1256,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-lafeltrinelli-duomo",
@@ -1435,7 +1267,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-base-vernissage",
@@ -1446,7 +1278,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-elfo-puccini-contemp",
@@ -1457,7 +1289,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-blue-note-jazz",
@@ -1468,7 +1300,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-vivimilano-cinema-rassegna",
@@ -1479,18 +1311,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
-    },
-    {
-      "id": "evt-santeria-listening",
-      "title": "Fuori Ovunque | Weekly Release Party & Liveurope Showcase / DJ Set",
-      "venueName": "Santeria Toscana 31",
-      "sourceUrl": "https://www.santeria.milano.it/eventi/",
-      "verdict": "REJECTED_UNFAITHFUL_LINK",
-      "rejectionReasons": [
-        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: fuori, liveurope su 7)."
-      ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-magnolia-clubnight",
@@ -1501,7 +1322,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.circolomagnolia.it/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Tour & Club Night al Circolo Magnolia — Idroscalo\"."
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-gam-pellizza-volpedo",
@@ -1512,7 +1333,7 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     },
     {
       "id": "evt-fondazione-prada-torre",
@@ -1523,7 +1344,84 @@
       "rejectionReasons": [
         "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
       ],
-      "checkedAt": "2027-01-01T13:18:40.134Z"
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-mudec-dialogo-arti",
+      "title": "Mostre Temporanee in Corso al MUDEC — Museo delle Culture",
+      "venueName": "MUDEC — Museo delle Culture",
+      "sourceUrl": "https://www.mudec.it/mostre-in-corso-2/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 403"
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-hangar-bicocca",
+      "title": "Mostre Temporanee: Luciano Fabro \"Abitare lo spazio\" & Aki Sasamoto \"XYZ\"",
+      "venueName": "Pirelli HangarBicocca",
+      "sourceUrl": "https://pirellihangarbicocca.org/mostra/luciano-fabro/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-lafeltrinelli-duomo",
+      "title": "Stagione Culturale 2026 alla Camera del Lavoro: Libri, Lavoro & Diritti",
+      "venueName": "Camera del Lavoro di Milano",
+      "sourceUrl": "https://www.cgil.milano.it/stagione-culturale-2026/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Impossibile raggiungere l'URL sorgente: The operation was aborted due to timeout"
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-base-vernissage",
+      "title": "Agenda BASE Milano: Progetti Culturali, Design & Music Room in Ex Ansaldo",
+      "venueName": "BASE Milano",
+      "sourceUrl": "https://base.milano.it/agenda/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): La pagina sorgente ha risposto con errore HTTP 503"
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-elfo-puccini-contemp",
+      "title": "Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder",
+      "venueName": "Teatro Elfo Puccini",
+      "sourceUrl": "https://www.elfo.org/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.elfo.org/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Stagione Teatro Contemporaneo — Sala Shakespeare, Bausch e Fassbinder\"."
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-blue-note-jazz",
+      "title": "Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri",
+      "venueName": "Blue Note Milano",
+      "sourceUrl": "https://www.bluenotemilano.com/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): L'URL associato (https://www.bluenotemilano.com/) è una homepage generica e non riporta il permalink con i dettagli specifici dell'evento \"Live Jazz, Soul & Blues — First Set (Ore 21:00) in Via Borsieri\"."
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
+    },
+    {
+      "id": "evt-vivimilano-cinema-rassegna",
+      "title": "Cineforum d’Autore & Proiezione della Settimana — Selezione ViviMilano",
+      "venueName": "Cineteca Milano Arlecchino",
+      "sourceUrl": "https://vivimilano.corriere.it/cinema/",
+      "verdict": "REJECTED_UNFAITHFUL_LINK",
+      "rejectionReasons": [
+        "Gate 4 (Fedeltà Link Sorgente): Nessuna traccia sufficiente del titolo dell'evento nel contenuto della pagina (parole chiave trovate: vivimilano su 6)."
+      ],
+      "checkedAt": "2027-01-01T20:41:33.919Z"
     }
   ]
 }
